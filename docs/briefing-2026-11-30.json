@@ -1,0 +1,381 @@
+{
+  "top_stories": [
+    {
+      "priority": "high",
+      "headline": "Trump-Xi-Putin summit fallout: Ukraine sidelined, Iran and arms control on the table",
+      "one_liner": "A three-leader format that excluded Kyiv could reshape how Ukraine, Iran and nuclear arms control get negotiated.",
+      "detail": "Today's searches returned no coverage dated Nov 29-30, so this item rests on mid-November reporting and is not a last-24-hours development. Asharq Al-Awsat reported on the historic US-China-Russia leaders' meeting in Shenzhen, with the Ukraine war on the agenda. A Geopolitical Daily newsletter noted that Ukraine was left out of the format. Middle Eastern outlets stressed Iran and nuclear arms control as agenda items.\n\nForeign Policy reported on Nov 10 that US-mediated Russia-Ukraine talks were making little headway, with the old sticking points still unresolved. Europe has reportedly named its own negotiators, which suggests it is hedging against a deal made over its head.\n\nPerspectives differ on whether the summit is a route to a settlement or a way to sideline Kyiv and Europe. These are aggregator and regional summaries, so treat the details as unverified until they are confirmed by Reuters, the FT or the WSJ.\n\nWatch for any follow-on readouts, European reactions, and whether Ukraine talks resume in a new format.",
+      "sector": "Geopolitics",
+      "sources": [
+        {
+          "name": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/node/5343062"
+        },
+        {
+          "name": "Geopolitical Daily",
+          "url": "https://buttondown.com/geodaily/archive/three-leaders-one-table-no-ukraine-geopolitical/"
+        },
+        {
+          "name": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/11/10/us-russia-ukraine-peace-talks-progress-cease-fire-donbas/?source=newscura"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Fed in a tightening stance as oil and inflation drive markets",
+      "one_liner": "The Fed has hiked this year and warned of more, so this week's data and next week's meeting matter for rates.",
+      "detail": "I could not find a market wrap for Nov 30, so this is background from earlier reporting and not a verified read on today's moves. Reuters-syndicated reports show the Fed raised rates in September and warned that more hikes may be needed to control prices. Oil has swung with the Iran conflict, hitting about $120 a barrel in April.\n\nAs of late October, stocks were rising when oil eased and falling when it spiked. Bond yields have been near multi-year highs after inflation accelerated.\n\nWatch this week's jobs and manufacturing data, oil prices, and positioning ahead of the December FOMC meeting. Check live market data for today's levels.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "Kitco / Reuters",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-10-27/sp-500-nasdaq-advance-oil-eases-ahead-fed-decision"
+        },
+        {
+          "name": "BusinessDay / Reuters",
+          "url": "https://www.businessday.co.za/markets/2026-09-17-wall-st-rises-as-lower-oil-prices-offset-fed-rate-hike/"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "Federal preemption of state AI laws still depends on Congress",
+      "one_liner": "The executive order and the White House framework can't override state AI laws without legislation.",
+      "detail": "I found no new AI-policy action this week. The December 2025 executive order set up a DOJ AI Litigation Task Force and directed recommendations for a federal preemption law. In March 2026 the White House sent Congress a light-touch framework urging it to preempt state AI laws it sees as burdensome.\n\nAnalysts note that the executive branch cannot itself preempt state law, and critics such as the ACLU call the order unconstitutional. Federal AI legislation has so far fallen short in Congress.\n\nWatch for a preemption bill, the December legislative calendar and any court challenges to the order.",
+      "sector": "AI Regulation & Governance",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/03/20/white-house-ai-legislative-framework-congress/"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/tech/tech-news/trump-signs-executive-order-seeking-ban-state-laws-ai-rcna248741"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/white-house-urges-congress-to-take-a-light-touch-on-ai-regulations-in-new-legislative-blueprint"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": false,
+      "summary": "Searches returned no verified items dated in the last 24 hours. Background: Alibaba has unveiled a new AI accelerator to reduce reliance on Nvidia, and the EU has presented Chips Act 2.0."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "No new action this week. The federal preemption push against state AI laws remains stalled in Congress, and the executive order faces legal criticism."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "Coverage centers on the mid-November US-China-Russia summit, which excluded Ukraine. Ukraine talks are stalled, Europe has named its own negotiators, and Iran-related tensions continue."
+    },
+    {
+      "name": "China",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "No verified Nov 30 wrap was found. The backdrop is a Fed that has hiked and warned of more, high bond yields and oil-driven volatility."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": false,
+      "summary": "No Nov 30 reporting found. Oil remains sensitive to the Iran conflict."
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Tue 1",
+      "event": "US ISM Manufacturing PMI, normally released on the first business day of the month (date not verified)",
+      "tag": "data"
+    },
+    {
+      "day": "Wed 2",
+      "event": "ADP private payrolls and ISM Services, typical early-week schedule (not verified)",
+      "tag": "data"
+    },
+    {
+      "day": "Thu 3",
+      "event": "Weekly jobless claims, typical Thursday release (not verified)",
+      "tag": "data"
+    },
+    {
+      "day": "Fri 4",
+      "event": "US November jobs report, typically the first Friday of the month (not verified)",
+      "tag": "data"
+    },
+    {
+      "day": "Fri 4",
+      "event": "Fed communications blackout ahead of the December FOMC meeting, expected around Dec 8-9 (not verified)",
+      "tag": "policy"
+    },
+    {
+      "day": "This week",
+      "event": "Watch for follow-up from the Trump-Xi-Putin summit and Ukraine negotiation developments",
+      "tag": "critical"
+    }
+  ],
+  "deep_dive": {
+    "topic": "OPEC+ Defers 2027 Quotas as Iraq Threatens Exit",
+    "headline": "OPEC+ Decides Not to Decide, and Iraq Is Holding the Door Open",
+    "standfirst": "After losing the UAE, OPEC+ pushed its 2027 quota baselines to June, so a fight over capacity now sits on top of a war-disrupted oil market that is heading for a large surplus.",
+    "body": "On Sunday, November 29, OPEC+ ministers met to set the production baselines that will govern 2027 quotas. They failed to do so. The group endorsed its \"maximum sustainable capacity\" assessments only as a reference. It let some members consult independent consultants through the end of March 2027 and pushed the actual decision to a June 6 meeting, earlier if markets allow. Existing quotas are set to roll over unchanged through the first quarter. A separate meeting of the seven core voluntary-cut members, which are Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman, flagged attacks on energy infrastructure and what they called unprecedented shipping and insurance costs.\n\nThe immediate cause was a dispute over capacity numbers. Iraq and Kazakhstan argued that their assessed capacities were too low. Baghdad reportedly rejected an assessment below 5 million barrels a day, says it can produce 5.2 million, and has been negotiating to raise its ceiling. Reuters reported that Iraq warned it could leave the group if its allocation isn't raised. Baselines matter because they decide who gets to pump how much once the market is oversupplied. A lower baseline means a lower share of any future cut.\n\nThe backdrop is unusual. The UAE left OPEC and OPEC+ on May 1, an exit that came as the US-Iran war was reshaping Gulf energy. Since February 28 the Strait of Hormuz has been severely disrupted, and most members are pumping below their targets. The quotas are therefore partly fictional today. The capacity argument is about who holds market share after the war, not about how much anyone is producing now. The Emirates' departure showed that a member with spare capacity and a grievance will leave. That is why Rystad's Jorge Leon said the group \"can ill afford another membership crisis.\"\n\nThere are competing readings. The first is that deferral is prudent. Capacity estimates are hard to verify when export routes are disrupted. Fixing 2027 baselines now would lock in numbers that could be badly wrong if Hormuz reopens or if more infrastructure is hit. Waiting until June, after consultant reviews finish in March, gives Riyadh time to broker side deals with Baghdad and Astana quietly instead of in public.\n\nThe second reading is that this is avoidance with a price. Leon called the outcome \"a decision not to decide\" and noted that OPEC+ cannot postpone market reality. He expects the group to enter 2027 underproducing its quotas by more than 2 million barrels a day while the market is oversupplied by about 1.5 million. Rystad projects a global surplus of roughly 5 million barrels a day in 2027, about 5% of world demand, even if Gulf supplies only partly recover. If that happens, the group would need deep cuts, and cuts are exactly what a baseline dispute makes hard to negotiate. Analysts at Global Risk Management make a similar point, that a large surplus may force production cuts.\n\nA third reading focuses on prices. Brent settled at $95.44 on Friday, November 27, and oil was reportedly heading for a monthly drop of about 20%. That is still high by historical standards. It reflects a war premium, not OPEC discipline. Because the premium rests on the Gulf supply disruption and not on OPEC+ policy, the group has little influence over it. If a ceasefire or a reopened strait removes the premium, the market could swing quickly from scarcity to glut, and a group with no agreed baselines would be negotiating cuts in the middle of that swing.\n\nWhat to watch: first, whether Iraq's threat becomes a formal move or stays leverage. Any sign that Baghdad is preparing to exit, or that Kazakhstan is following, would be much more serious than the postponement. Second, the March consultant results, which will show whether capacity numbers move toward the countries that disputed them. Third, Hormuz itself. Traffic recovery, insurance rates and any ceasefire talks will determine how fast the surplus arrives. Fourth, the Saudi response. Riyadh has historically absorbed the cost of cohesion, and it is unclear whether it will do so a second time. The June 6 meeting is the formal deadline, but the market could force the issue earlier if Brent falls toward the $70s.",
+    "why_today": "OPEC+ ministers met yesterday, November 29, and failed to set 2027 quotas, which leaves a membership dispute and an expected 2027 oil glut unresolved on the first trading day after the meeting.",
+    "sources": [
+      {
+        "name": "MLQ.ai (Reuters-based)",
+        "url": "https://mlq.ai/news/opec-puts-off-2027-quota-baselines-until-june-as-capacity-row-drags-on/"
+      },
+      {
+        "name": "Upstox",
+        "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138/"
+      },
+      {
+        "name": "Star Advertiser (Reuters)",
+        "url": "https://www.staradvertiser.com/2026/11/01/breaking-news/opec-keeps-december-oil-output-targets-steady-as-iran-war-disrupt-flows/"
+      },
+      {
+        "name": "The Private Banker",
+        "url": "https://leprivatebanker.com/2026/11/26/opec-weighs-rolling-over-current-oil-quotas-into-nov-29-ministerial-as-iran-war-clouds-2027-baselines/"
+      }
+    ]
+  },
+  "pattern_watch": [
+    {
+      "title": "Oil Is the Summit's Hidden Agenda",
+      "subtitle": "Speculative: energy prices, not Ukraine, may decide who gives ground at the Shenzhen table",
+      "categories": [
+        "Geopolitics",
+        "Energy",
+        "Markets"
+      ],
+      "content": "Speculative: The three-leader format got coverage for Ukraine and Iran, but the item that moves money is oil. Crude hit about $120 a barrel in April on Iran-related disruption, and any understanding among Washington, Beijing and Moscow is worth more to the Kremlin in barrels and price floors than in promises. My read is that Moscow trades Ukraine concessions for guaranteed buyers and a stable price band, while Beijing absorbs discounted crude and backs an Iran framework in public without paying much for it.\n\nThe Fed is the second-order victim. The central bank has already hiked and warned it may need to do more, so an oil shock feeds headline inflation at exactly the wrong moment. A quiet energy deal that caps prices would be the most dovish thing that could happen to the December FOMC without a single rate cut. Markets are treating the oil swings as noise. I think that is the wrong call: the bond market is already pricing a higher-for-longer regime, and a summit-driven price floor would collide with it.\n\nThe tell to watch is Europe. It has named its own negotiators, which reads as hedging against a deal struck over its head. If European gas and crude contracts start shifting toward Russian-adjacent supply within months of the summit, the 'sidelined Kyiv' story becomes an energy story, and the Fed's December decision looks less like a domestic call and more like a commodity-driven one."
+    },
+    {
+      "title": "Preemption Is Dead, and Export Controls Are the Real AI Law",
+      "subtitle": "Speculative: Washington is fighting over state AI laws while the chip race gets decided elsewhere",
+      "categories": [
+        "AI Regulation & Governance",
+        "Frontier Tech / AI",
+        "China"
+      ],
+      "content": "Speculative: The White House's push to preempt state AI laws is stalled in Congress, and the December executive order cannot preempt state law on its own. Critics already call it unconstitutional. My take is that federal preemption will not pass in any form that matters, and the industry lobbying around it is a sideshow. The rules that actually shape the AI race are export licenses for advanced chips, handled by the Commerce Department, where the terms are negotiated case by case rather than debated in public.\n\nAlibaba's new AI accelerator is the clearest signal of where this goes. Every restriction on Nvidia hardware functions as a subsidy for domestic substitutes in China, and the effect compounds: a chip that is merely adequate in 2026 becomes a serious training platform once a few generations of software tooling catch up. The EU's Chips Act 2.0 looks like a sideshow next to that. Europe is funding fabs while the decisive contest is over software stacks and who controls the accelerators in cloud data centers.\n\nThe sharp prediction: state AI laws will become the de facto US AI regulation by default, because the federal vacuum will not hold. Meanwhile the national-security layer, meaning export licensing, chip location verification and cloud access rules, will quietly do the heavy lifting. Anyone betting on a clean federal preemption statute by year-end is betting on the wrong lever."
+    },
+    {
+      "title": "Arms Control Without New START Is an AI Negotiation in Disguise",
+      "subtitle": "Speculative: if nuclear talks return to the table, AI in command-and-control is the likeliest item to slip in",
+      "categories": [
+        "Defense & Security",
+        "Geopolitics",
+        "AI Regulation & Governance"
+      ],
+      "content": "Speculative: Arms control is on the summit agenda, and the post-New START landscape has no treaty-level limits left to anchor it. Any reset will have to cover new categories, and the category most likely to get a quiet line is AI in nuclear command, control and early warning. Washington and Beijing have both said humans should stay in the loop, but neither has a verification method, and Moscow has every reason to trade on the ambiguity. This is the one AI governance question that federal preemption fights in Congress cannot touch, because it sits in national security channels rather than the regulatory ones.\n\nThe Ukraine sidelining matters here too. If Kyiv and Brussels are not in the room, the first AI-related nuclear commitment could be a bilateral US-China or US-Russia statement with no enforcement and no European veto. That would be the first time a major AI safety norm was set in a format designed to exclude most of the states that write AI rules.\n\nMy bold call: within 18 months, the most binding AI rule the US government agrees to will be a nuclear-command provision negotiated by a handful of officials, not a state-preemption statute passed by Congress. The defense establishment will get there first because it has always had the clearest case for restraint."
+    },
+    {
+      "title": "Hiking Into an AI Capex Boom Is the Trade Nobody Is Pricing",
+      "subtitle": "Speculative: the Fed's tightening lands on data-center debt first, and digital finance absorbs the shock",
+      "categories": [
+        "Markets",
+        "Frontier Tech / AI",
+        "Digital Finance"
+      ],
+      "content": "Speculative: The Fed raised rates in September and has warned more may be needed, while bond yields sit near multi-year highs. Against that backdrop, the AI buildout is being financed more and more with debt rather than free cash flow, through data-center project loans, private credit and leases on accelerators. Alibaba's accelerator and the push for domestic chips show that the capex cycle is global and that no one wants to be the buyer left holding older hardware. My view is that the market is still valuing AI infrastructure as if the cost of capital were falling, when the Fed is doing the opposite.\n\nThe first place stress shows up will not be the big cloud names with fortress balance sheets. It will be the leveraged middle tier: private data-center developers, GPU-backed lending vehicles and fintech platforms that lend against compute contracts. Digital finance firms that marketed these loans as low-risk because the collateral is scarce could see haircuts on hardware values rise quickly if oil-driven inflation keeps rates elevated into 2027.\n\nThe contrarian bet is that the Fed holds, the AI boom keeps spending, and the crack appears in private credit before it appears in equities. Anyone watching only stock indexes is watching the wrong instrument. Track spreads on data-center-backed debt and the price of older accelerators in secondary markets."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "mixed",
+      "signal": "strong",
+      "latest_title": "Stan Druckenmiller Says He's \"Taking a Break\" From Stocks",
+      "url": "https://247wallst.com/investing/2026/11/18/stan-druckenmiller-says-hes-taking-a-break-from-stocks/",
+      "summary": "At the TomorrowX conference in Austin (about Nov 17), he said he is pulling back from stocks and that Duquesne is roughly flat equities and short copper. He said he has rarely had less clarity on the next 12 months. This comes from secondary reports, and they disagree on some details.",
+      "connection": "His caution fits today's AI-led selloff and the Dow's move past 50,000. It also fits the whipsaw in chip stocks."
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "mixed",
+      "signal": "strong",
+      "latest_title": "Burry Substack post on Nvidia (Nov 10)",
+      "url": "https://www.ibtimes.co.uk/michael-burry-nvidia-short-term-trade-long-term-warning-1831723",
+      "summary": "In a Nov 10 Substack post, he said Nvidia could be a short-term trade after its drop but that its edge will shrink within five years. Other coverage reports he holds Nvidia puts. It also reports his claims that customers are paying more slowly and that depreciation accounting inflates industry earnings. These come from secondary reports.",
+      "connection": "This bears directly on the Nvidia and Jensen Huang CEO turmoil and the chip-stock whipsaw. It also bears on the AI-trade selloff."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "The Individual Exception",
+      "url": "https://stratechery.com/2026/the-individual-exception/",
+      "summary": "He argues that Jensen Huang has been granted an exception from managerial oversight and that, in the age of AI, he won't be the last. A separate piece on Amazon earnings says Amazon is willing to give up margin to serve the frontier, and it also covers the chip question and agents.",
+      "connection": "The first piece speaks directly to Huang's reinstatement as Nvidia CEO. The Amazon piece ties to custom chips and AI compute economics."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "Weekly Dose of Optimism #220",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-220",
+      "summary": "A roundup of optimistic tech and science news. It covers SpaceX reusability, a leukemia vaccine and a pancreatic pill, Tesla Powercore, and Earth AI's gold discovery.",
+      "connection": "It offers a counterweight to the AI-selloff mood. It also touches on energy and applied tech."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "OpenClaw for executives: Automate every 1% annoyance | Ankit Maheshwari (Innovaccer)",
+      "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate",
+      "summary": "Innovaccer CTO Ankit Maheshwari shows the OpenClaw agent assistant he runs on a Mac Mini. A separate interview covers what makes a great PM in the AI era, with juniors as a secret weapon.",
+      "connection": "Both pieces are about agents and AI's effect on work. That ties to the labor and workforce theme."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}
