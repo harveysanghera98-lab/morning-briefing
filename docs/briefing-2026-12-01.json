@@ -1,0 +1,362 @@
+{
+  "top_stories": [
+    {
+      "priority": "urgent",
+      "headline": "Hormuz standoff escalates: tankers hit by mines, US blockade holds",
+      "one_liner": "Nine months into the Iran war, the Strait of Hormuz is still contested, and any change to it moves oil, inflation and the Fed's rate path.",
+      "detail": "Iran's IRGC Navy said on Nov 29 that two tankers that transited without Tehran's permission were hit by sea mines. A tracker reported a third explosion, and UKMTO has warned of further attacks. CENTCOM said it destroyed an Iranian unmanned surface vessel that was trying to lay mines. It also said it is maintaining its blockade of Iranian ports in the Persian Gulf and the Sea of Oman.\n\nIran's army chief Amir Hatami said shipping restrictions will continue until Washington accepts Tehran's conditions for a peace deal. Foreign minister Araghchi said the strait could reopen within two days, but only if the US meets Iran's demands, including lifting the blockade. Trump has claimed the US is taking more oil through the strait than before the war. Other reporting puts Hormuz flows at roughly half of pre-war levels. These are claims from the parties involved and are not independently verified. The outlets I retrieved are CBS, ABC and Fox, not the FT, WSJ or Reuters, so treat the details as provisional.\n\nQatar is urging a return to US-Iran talks. Oil was around $84 at Monday's close, so markets are pricing some de-escalation. A mine strike on a large tanker, or a breakthrough in talks, would move that quickly.\n\nWatch for the next UKMTO advisories, any resumption of talks via Qatar, and whether the blockade is eased as part of a deal.",
+      "sector": "Geopolitics",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-blockade-strait-of-hormuz-ship-attacks/"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/world/us-forces-destroy-iranian-sea-drone-attempting-lay-mines-strait-hormuz-military-says"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "AI and chip stocks rebound, but November is the worst month since 2008 for some indexes",
+      "one_liner": "A late-month tech rally lifted Wall Street on Monday, but the monthly losses show how fragile AI-led sentiment is.",
+      "detail": "US stocks rose on Monday, Nov 30, led by tech. Reported closes were S&P 500 at 7,344.73 (+0.65%), Nasdaq at 24,479.21 (+1.45%) and Dow at 50,823.73 (+0.1%). Broadcom, Micron, Seagate and Western Digital led the gains. AP, via the Toledo Blade, described it as Wall Street's first two-day winning streak in three weeks.\n\nFor the month, the S&P 500 fell about 3.1% and the Nasdaq about 3.8-3.9%. Motley Fool framed this as the worst November since 2008. Other sources describe it as the worst month since March, so the comparison depends on how it is measured. The S&P 500 is still roughly 6% below its record high.\n\nThe backdrop is a Fed that has been raising rates this year because of energy-driven inflation. Oil near $84 and gold near $3,665 were also reported. These numbers come from secondary aggregators and AP, not Reuters or the FT.\n\nWatch this week's jobs data for the rate path, and whether the AI hardware rebound holds through early December.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "Toledo Blade (AP)",
+          "url": "https://www.toledoblade.com/business/stock-market/2026/11/30/more-gains-tech-stocks-send-wall-street-first-2-day-winning-streak/stories/20261130091"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "Compute and chip sovereignty push: Alibaba accelerator, US quantum funding, Anthropic-Microsoft chips",
+      "one_liner": "Several signals point to diversification away from Nvidia and to a government push for quantum-related manufacturing.",
+      "detail": "Searches surfaced several items with unclear publication dates, so confidence is low. Alibaba Cloud's T-Head unit unveiled the Zhenwu M890 AI accelerator, framed as reducing reliance on Nvidia amid tightening export controls. A separate report, citing The Information, said Anthropic is considering using Microsoft's AI chips.\n\nCommerce has also announced planned CHIPS R&D awards of more than $2B aimed at quantum computing and related semiconductor manufacturing. Nvidia's CUDA-Q is being used to help Google Quantum AI simulate device physics.\n\nThese are not confirmed as news from the last 24 hours, and none comes from the FT, WSJ or Reuters. Check them before relying on them.",
+      "sector": "Frontier Tech / AI",
+      "sources": [
+        {
+          "name": "Semiconductor Engineering",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-160/"
+        },
+        {
+          "name": "Computer Weekly",
+          "url": "https://www.computerweekly.com/news/Chips-and-processor-hardware"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "Chip and storage stocks (Broadcom, Micron, Seagate, Western Digital) led Monday's rally. Reports, with unclear dates, point to Alibaba's Zhenwu M890 accelerator, US CHIPS quantum awards of more than $2B, and Anthropic weighing Microsoft chips."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": false,
+      "summary": "No verified new developments. The White House's March framework still calls for federal preemption of state AI laws, and Congress remains divided."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "Hormuz remains contested. Iran says two tankers hit mines, CENTCOM destroyed a mine-laying drone vessel and the US blockade of Iranian ports continues. Qatar is pushing for talks to resume."
+    },
+    {
+      "name": "China",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "On Monday the S&P 500 rose 0.65% to 7,344.73, the Nasdaq rose 1.45% and the Dow rose 0.1%. For November the S&P fell about 3.1% and the Nasdaq about 3.8%. Oil was near $84 and gold near $3,665."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": true,
+      "summary": "Oil was around $84 as Hormuz flows were reported at roughly half of pre-war levels. Mine incidents and the blockade keep the supply risk high."
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": true,
+      "summary": "CENTCOM destroyed an Iranian unmanned surface vessel attempting to lay mines in Hormuz. The US naval blockade of Iranian ports continues."
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Tue 1",
+      "event": "US ISM Manufacturing PMI for November (typical first-business-day release; unverified)",
+      "tag": "data"
+    },
+    {
+      "day": "Wed 2",
+      "event": "ADP private payrolls and JOLTS job openings (typical schedule; unverified)",
+      "tag": "data"
+    },
+    {
+      "day": "Wed 2",
+      "event": "Fed speakers and Beige Book (typical pre-FOMC schedule; unverified)",
+      "tag": "policy"
+    },
+    {
+      "day": "Thu 3",
+      "event": "Weekly jobless claims and ISM Services PMI (typical schedule; unverified)",
+      "tag": "data"
+    },
+    {
+      "day": "Fri 4",
+      "event": "US November jobs report, a key input to the Fed's rate path (typical first-Friday release; unverified)",
+      "tag": "critical"
+    },
+    {
+      "day": "Daily",
+      "event": "Hormuz shipping and US-Iran diplomacy: UKMTO advisories, CENTCOM updates, Qatar mediation",
+      "tag": "defense"
+    },
+    {
+      "day": "Daily",
+      "event": "AI and chip stocks: whether the Monday rebound holds after the worst November in years",
+      "tag": "tech"
+    }
+  ],
+  "deep_dive": null,
+  "pattern_watch": [
+    {
+      "title": "Qatar's Real Leverage Is Helium, Not Oil",
+      "subtitle": "Speculative: the Hormuz talks are partly about chip fabs, and nobody in the oil headlines is saying so.",
+      "categories": [
+        "Geopolitics",
+        "Frontier Tech / AI",
+        "Energy"
+      ],
+      "content": "Speculative. The briefing treats Qatar as a mediator urging talks to resume. The more interesting question is what Doha gives up if the strait stays shut. Qatar is a major LNG exporter, and from background knowledge it also supplies a large share of the world's helium, which fabs use in lithography and cooling. Helium is a poor headline commodity, so it rarely gets priced, but a sustained Gulf disruption can squeeze semiconductor supply chains much faster than the oil market reacts. My bold call: the people negotiating over Hormuz should be watching Micron, TSMC and the helium spot market as closely as Brent.\n\nWhy this matters for the AI trade: the rebound in Broadcom, Micron, Seagate and Western Digital on Monday assumes a smooth supply chain. If helium and energy costs rise together while the Fed is already leaning hawkish on energy-driven inflation, the hardware names are exposed in a way the S&P headline does not show. A bet that AI capex keeps growing is also, quietly, a bet that the Gulf stays open.\n\nWhat would confirm this: reports of helium allocation or price spikes at fabs, Qatar linking its mediation to LNG or industrial export terms, or chipmakers adding helium-related risk language to filings. What would kill it: a quick Hormuz reopening with no supply effects. Treat this as a hypothesis built on background knowledge, not on anything in today's briefing."
+    },
+    {
+      "title": "The AI Selloff Is a Fed Story Wearing a Tech Costume",
+      "subtitle": "Speculative: November's Nasdaq drop was driven by oil-fed rate fears, and the chip bounce depends on one jobs report.",
+      "categories": [
+        "Markets",
+        "Energy",
+        "US Policy & Power"
+      ],
+      "content": "Speculative. The briefing reports the Nasdaq down about 3.8 to 3.9 percent in November, while Motley Fool calls it the worst November since 2008. The coverage frames this as AI sentiment being fragile. I think that is the wrong diagnosis. The Fed has been raising rates this year because of energy-driven inflation, with oil near $84 and gold near $3,665. Long-duration growth stocks, which is most of what the Nasdaq is, get hit hardest when the rate path moves up. AI is the narrative the market uses to justify the valuations, but the discount rate is what moved them.\n\nThe Monday rebound in Broadcom, Micron and the storage names looks like a bet that the jobs data this week softens the Fed. That is a macro trade in a tech costume. If the data comes in hot, expect the same names to give back the rally, and expect analysts to blame AI demand rather than rates. The administration's energy and Hormuz decisions are now effectively rate policy, which makes Washington a bigger driver of tech multiples than any chip roadmap.\n\nWhat would confirm this: AI hardware stocks moving inversely to Treasury yields on jobs and CPI days, and the Fed explicitly citing energy as the reason for hikes. What would falsify it: AI names outperforming through a hot inflation print. Mark this speculative. It is an interpretation of the briefing's numbers, not a finding."
+    },
+    {
+      "title": "Nvidia's Moat Is Cracking at Inference, and Export Controls Are Speeding It Up",
+      "subtitle": "Speculative: Alibaba's accelerator, Anthropic's Microsoft talks and the CHIPS quantum money point to the same shift.",
+      "categories": [
+        "China",
+        "Frontier Tech / AI",
+        "US Policy & Power"
+      ],
+      "content": "Speculative, and the briefing itself says these items have unclear dates and low confidence. Still, the pattern is worth a bold take. Alibaba's T-Head unit unveiled the Zhenwu M890, which is explicitly framed as reducing reliance on Nvidia under tighter export controls. Separately, a report citing The Information says Anthropic is weighing Microsoft's AI chips. Put those next to each other and the story is not about one chip. It is that the two biggest pools of AI demand outside US hyperscalers, China's cloud market and frontier labs, are both looking for non-Nvidia silicon, for different reasons.\n\nMy wrong-on-purpose call: the real threat to Nvidia is inference, not training. Inference is more price-sensitive, more repetitive and easier to port across architectures. Every export control that makes Nvidia parts scarce in China pushes Alibaba to build for inference on domestic silicon, and that silicon then becomes a template for everyone else's cost-cutting. Commerce's planned CHIPS R&D awards of more than $2 billion for quantum and semiconductor manufacturing look, from here, like an attempt to win the next generation rather than defend the current one, and quantum is a long-dated bet that does nothing for this year's inference bill.\n\nWhat would confirm this: Alibaba publishing inference benchmarks against Nvidia parts, Anthropic or another lab announcing a production deployment on Microsoft's chips, or Nvidia's China revenue falling while its US inference share holds. What would falsify it: those reports fading without follow-through. Check the dates on all three items before acting on any of them."
+    },
+    {
+      "title": "A Cheap Sea Mine Is Beating a Carrier Strike Group's Budget Logic",
+      "subtitle": "Speculative: the Hormuz mine war is a procurement signal, and the winners are autonomous surface drones, not destroyers.",
+      "categories": [
+        "Defense & Security",
+        "Geopolitics",
+        "Markets"
+      ],
+      "content": "Speculative. The briefing says CENTCOM destroyed an Iranian unmanned surface vessel that was trying to lay mines in Hormuz, while the US blockade of Iranian ports continues and IRGC claims say two tankers were hit by mines. The strategic point is simple. A mine-laying drone boat costs a small fraction of a warship, and the US has to spend heavily on escort, detection and interception to keep a chokepoint open. That asymmetry is the story. A navy built around billion-dollar hulls is being forced to fight a campaign of cheap, expendable, autonomous systems, and the Pentagon's current budget logic does not reward that.\n\nMy bold call: the next major defense contract fight will not be about carriers or fighters. It will be about counter-mine autonomy, uncrewed surface vessels and AI-assisted detection, and the companies already building those, such as Anduril and the autonomy startups in its orbit, get a disproportionate share of new money. Markets should treat that as a sector call, not a one-off war headline. The same logic applies to insurers and tanker operators, who will price mine risk into every Gulf transit and feed the oil price directly. A mine is also a tax on oil that never appears in OPEC's decisions.\n\nWhat would confirm this: emergency supplemental funding for counter-mine systems, UKMTO advisories continuing after the blockade is eased, or war-risk insurance premiums for Gulf transits rising sharply. What would falsify it: a deal that reopens the strait and quiets the mine threat without new procurement. Speculative throughout, and the incident reports are still unverified."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "mixed",
+      "signal": "strong",
+      "latest_title": "Stan Druckenmiller Says He's \"Taking a Break\" From Stocks",
+      "url": "https://247wallst.com/investing/2026/11/18/stan-druckenmiller-says-hes-taking-a-break-from-stocks/",
+      "summary": "At the TomorrowX conference in Austin (about Nov 17), he said he is pulling back from stocks and that Duquesne is roughly flat equities and short copper. He said he has rarely had less clarity on the next 12 months. This comes from secondary reports, and they disagree on some details.",
+      "connection": "His caution fits today's AI-led selloff and the Dow's move past 50,000. It also fits the whipsaw in chip stocks."
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "mixed",
+      "signal": "strong",
+      "latest_title": "Burry Substack post on Nvidia (Nov 10)",
+      "url": "https://www.ibtimes.co.uk/michael-burry-nvidia-short-term-trade-long-term-warning-1831723",
+      "summary": "In a Nov 10 Substack post, he said Nvidia could be a short-term trade after its drop but that its edge will shrink within five years. Other coverage reports he holds Nvidia puts. It also reports his claims that customers are paying more slowly and that depreciation accounting inflates industry earnings. These come from secondary reports.",
+      "connection": "This bears directly on the Nvidia and Jensen Huang CEO turmoil and the chip-stock whipsaw. It also bears on the AI-trade selloff."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "The Individual Exception",
+      "url": "https://stratechery.com/2026/the-individual-exception/",
+      "summary": "He argues that Jensen Huang has been granted an exception from managerial oversight and that, in the age of AI, he won't be the last. A separate piece on Amazon earnings says Amazon is willing to give up margin to serve the frontier, and it also covers the chip question and agents.",
+      "connection": "The first piece speaks directly to Huang's reinstatement as Nvidia CEO. The Amazon piece ties to custom chips and AI compute economics."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "Weekly Dose of Optimism #220",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-220",
+      "summary": "A roundup of optimistic tech and science news. It covers SpaceX reusability, a leukemia vaccine and a pancreatic pill, Tesla Powercore, and Earth AI's gold discovery.",
+      "connection": "It offers a counterweight to the AI-selloff mood. It also touches on energy and applied tech."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "OpenClaw for executives: Automate every 1% annoyance | Ankit Maheshwari (Innovaccer)",
+      "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate",
+      "summary": "Innovaccer CTO Ankit Maheshwari shows the OpenClaw agent assistant he runs on a Mac Mini. A separate interview covers what makes a great PM in the AI era, with juniors as a secret weapon.",
+      "connection": "Both pieces are about agents and AI's effect on work. That ties to the labor and workforce theme."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}
