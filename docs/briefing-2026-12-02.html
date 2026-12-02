@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Briefing — Wednesday, December 02, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 0 24px 80px;
+    color: #111827; background: #fff; line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Header ─────────────────────────────────────────────── */
+  .header { padding-top: 40px; margin-bottom: 32px; }
+  .header-label {
+    font-size: 10px; font-weight: 600; letter-spacing: 0.12em;
+    color: #9CA3AF; text-transform: uppercase; margin-bottom: 8px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .header h1 {
+    font-size: 30px; font-weight: 700; color: #111827;
+    font-family: 'Source Serif 4', Georgia, serif;
+    line-height: 1.2; margin-bottom: 14px;
+  }
+  .status-bar {
+    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  .status-urgent {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; font-weight: 600; color: #DC2626;
+    background: #FEE2E2; padding: 4px 12px; border-radius: 4px;
+  }
+  .pulse-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: #DC2626;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+  .status-count { font-size: 12px; color: #6B7280; }
+
+  /* ── Tabs ────────────────────────────────────────────────── */
+  .tabs {
+    display: flex; gap: 2px; border-bottom: 1px solid #E5E7EB;
+    margin-bottom: 28px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  }
+  .tab {
+    padding: 10px 16px; font-size: 13px; font-weight: 500; color: #6B7280;
+    background: none; border: none; border-bottom: 2px solid transparent;
+    cursor: pointer; font-family: inherit; margin-bottom: -1px;
+    white-space: nowrap; transition: color 0.15s ease;
+  }
+  .tab:hover { color: #374151; }
+  .tab.active { font-weight: 700; color: #111827; border-bottom-color: #111827; }
+  .arc-nav-link {
+    margin-left: auto; padding: 9px 0 9px 12px;
+    font-size: 12px; color: #6B7280; text-decoration: none;
+    white-space: nowrap; display: flex; align-items: center; gap: 5px;
+    flex-shrink: 0; transition: color 0.15s ease;
+  }
+  .arc-nav-link:hover { color: #374151; }
+  .arc-nav-link svg { width: 13px; height: 13px; }
+  .section { display: none; }
+  .section.active { display: block; }
+  .hint { font-size: 13px; color: #6B7280; margin-bottom: 20px; }
+
+  /* ── Story cards ─────────────────────────────────────────── */
+  .story {
+    border: 1.5px solid #D1D5DB; border-radius: 10px;
+    padding: 20px 24px; margin-bottom: 16px;
+    cursor: pointer; background: #FAFAFA;
+    transition: border-color 0.2s ease, background 0.2s ease;
+    overflow: hidden;
+  }
+  .story:hover { border-color: #9CA3AF; }
+  .story.expanded-urgent  { background: #FEF2F2; border-color: #DC2626; }
+  .story.expanded-high    { background: #FFFBEB; border-color: #D97706; }
+  .story.expanded-tracking{ background: #F9FAFB; border-color: #6B7280; }
+  .story-top { display: flex; align-items: flex-start; gap: 16px; }
+  .story-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    margin-top: 13px; flex-shrink: 0;
+  }
+  .dot-urgent   { background: #DC2626; }
+  .dot-high     { background: #D97706; }
+  .dot-tracking { background: #6B7280; }
+  .story-content { flex: 1; min-width: 0; }
+  .story-meta {
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 8px; flex-wrap: wrap;
+  }
+  .priority-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.08em;
+    padding: 2px 8px; border-radius: 3px; text-transform: uppercase;
+  }
+  .tag-urgent   { color: #991B1B; background: #FEE2E2; border: 1px solid #FECACA; }
+  .tag-high     { color: #92400E; background: #FEF3C7; border: 1px solid #FDE68A; }
+  .tag-tracking { color: #374151; background: #F3F4F6; border: 1px solid #D1D5DB; }
+  .sector-label {
+    font-size: 9px; font-weight: 500; color: #9CA3AF;
+    letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  .story h3 {
+    font-size: 17px; font-weight: 700; color: #111827;
+    margin: 0 0 6px; line-height: 1.3;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .story .one-liner { font-size: 13.5px; color: #4B5563; line-height: 1.5; }
+  .chevron {
+    font-size: 18px; color: #9CA3AF; margin-top: 8px; flex-shrink: 0;
+    transition: transform 0.25s ease;
+  }
+  .story.expanded .chevron { transform: rotate(180deg); }
+  .story-detail {
+    max-height: 0; overflow: hidden; transition: max-height 0.5s ease;
+  }
+  .story.expanded .story-detail { max-height: 3000px; }
+  .story-detail-inner {
+    margin-top: 20px; padding-top: 18px;
+    border-top: 1px solid rgba(0,0,0,0.07);
+  }
+  .story-detail p {
+    font-size: 14px; color: #1F2937; line-height: 1.8;
+    margin-bottom: 16px; padding-left: 24px;
+  }
+  .story-detail p:last-child { margin-bottom: 4px; }
+
+  /* ── Sector items ────────────────────────────────────────── */
+  .sector-item {
+    padding: 14px 18px; border-radius: 8px; cursor: pointer;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+    transition: border-color 0.2s ease, background 0.2s ease;
+    margin-bottom: 8px;
+  }
+  .sector-item:hover { border-color: #9CA3AF; background: #F9FAFB; }
+  .sector-item.expanded { background: #EFF6FF; border-color: #3B82F6; }
+  .sector-top { display: flex; align-items: center; gap: 14px; }
+  .sector-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+  .sector-dot.active { background: #10B981; }
+  .sector-dot.quiet  { background: transparent; border: 1.5px solid #D1D5DB; }
+  .sector-name { font-size: 13.5px; font-weight: 600; color: #1F2937; }
+  .sector-summary {
+    font-size: 13.5px; color: #374151; line-height: 1.75;
+    margin: 12px 0 2px 23px; display: none;
+  }
+  .sector-item.expanded .sector-summary { display: block; }
+
+  /* ── Week ahead ──────────────────────────────────────────── */
+  .week-item {
+    display: flex; align-items: center; gap: 20px;
+    padding: 14px 20px; border-radius: 8px; margin-bottom: 8px;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+  }
+  .week-item.critical { background: #FEF2F2; border-color: #FECACA; }
+  .week-day {
+    font-size: 12px; font-weight: 700; color: #374151;
+    font-family: 'JetBrains Mono', monospace; min-width: 72px; flex-shrink: 0;
+  }
+  .week-event { font-size: 13.5px; color: #1F2937; flex: 1; line-height: 1.4; }
+  .week-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.06em;
+    padding: 3px 10px; border-radius: 3px; text-transform: uppercase; flex-shrink: 0;
+  }
+
+  /* ── Pattern cards ───────────────────────────────────────── */
+  .pattern {
+    padding: 22px 26px; border-radius: 10px; cursor: pointer;
+    background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+    border: 1px solid #334155; margin-bottom: 16px;
+    transition: border-color 0.2s ease; overflow: hidden;
+  }
+  .pattern:hover { border-color: #475569; }
+  .pattern.expanded { border-color: #64748B; }
+  .pattern-top {
+    display: flex; align-items: flex-start;
+    justify-content: space-between; gap: 16px;
+  }
+  .pattern-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.12em;
+    color: #94A3B8; margin-bottom: 8px; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .pattern h3 {
+    font-size: 18px; font-weight: 700; margin: 0 0 6px;
+    font-family: 'Source Serif 4', Georgia, serif; color: #F1F5F9;
+  }
+  .pattern .subtitle {
+    font-size: 13.5px; color: #94A3B8; font-weight: 500;
+    margin-bottom: 10px; line-height: 1.5;
+  }
+  .pattern-cats { display: flex; gap: 6px; flex-wrap: wrap; }
+  .pattern-cat {
+    font-size: 9px; font-weight: 600; letter-spacing: 0.04em;
+    color: #CBD5E1; background: #334155; padding: 2px 8px; border-radius: 3px;
+  }
+  .pattern .chevron { color: #64748B; flex-shrink: 0; }
+  .pattern.expanded .chevron { transform: rotate(180deg); }
+  .pattern-detail {
+    max-height: 0; overflow: hidden; transition: max-height 0.5s ease;
+  }
+  .pattern.expanded .pattern-detail { max-height: 2000px; }
+  .pattern-detail-inner {
+    margin-top: 18px; border-top: 1px solid #1E293B; padding-top: 18px;
+  }
+  .pattern-detail p {
+    font-size: 14px; color: #CBD5E1; line-height: 1.8; margin-bottom: 16px;
+  }
+  .pattern-detail p:last-child { margin-bottom: 4px; }
+
+  /* ── Deep Dive ───────────────────────────────────────────── */
+  .deep-dive { padding: 4px 0 0; }
+  .deep-dive-kicker {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
+    color: #6366F1; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; margin-bottom: 16px;
+  }
+  .deep-dive-kicker-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: #6366F1;
+  }
+  .deep-dive h2 {
+    font-size: 26px; font-weight: 700; color: #111827; line-height: 1.25;
+    font-family: 'Source Serif 4', Georgia, serif; margin-bottom: 14px;
+  }
+  .deep-dive .standfirst {
+    font-size: 16px; color: #374151; line-height: 1.6; font-weight: 500;
+    margin-bottom: 24px; padding-bottom: 24px;
+    border-bottom: 1px solid #E5E7EB;
+  }
+  .deep-dive-why {
+    font-size: 12.5px; color: #6B7280; font-style: italic;
+    margin-bottom: 28px; padding: 12px 16px;
+    background: #F5F3FF; border-left: 3px solid #6366F1;
+    border-radius: 0 6px 6px 0; line-height: 1.5;
+  }
+  .deep-dive .body p {
+    font-size: 15.5px; color: #1F2937; line-height: 1.85; margin-bottom: 22px;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .deep-dive .body p:last-child { margin-bottom: 0; }
+
+  /* ── Signal Scan ─────────────────────────────────────────── */
+  .sig-card {
+    padding: 14px 18px; border-radius: 8px; margin-bottom: 8px;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+    transition: border-color 0.15s ease;
+  }
+  .sig-card:not(.sig-quiet):hover { border-color: #D1D5DB; }
+  .sig-quiet { opacity: 0.45; }
+  .sig-header {
+    display: flex; align-items: center;
+    justify-content: space-between; margin-bottom: 7px;
+  }
+  .sig-left { display: flex; align-items: center; gap: 10px; }
+  .sig-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .sig-strong { background: #10B981; }
+  .sig-light  { background: #F59E0B; }
+  .sig-none   { background: #D1D5DB; }
+  .sig-name {
+    font-size: 13.5px; font-weight: 700; color: #111827; margin-right: 5px;
+  }
+  .sig-handle {
+    font-size: 11px; color: #9CA3AF;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .sig-source-badge {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.08em;
+    color: #6B7280; background: #F3F4F6; border: 1px solid #E5E7EB;
+    padding: 2px 7px; border-radius: 3px; text-transform: uppercase;
+  }
+  .sig-title {
+    display: block; font-size: 13.5px; font-weight: 600; color: #111827;
+    text-decoration: none; margin-bottom: 5px; line-height: 1.35;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .sig-title:hover { color: #3B82F6; }
+  .sig-summary {
+    font-size: 13px; color: #374151; line-height: 1.65; margin-bottom: 5px;
+  }
+  .sig-connection { font-size: 12px; color: #6366F1; font-style: italic; }
+  .sig-quiet-section { margin-top: 20px; }
+  .sig-quiet-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.10em;
+    color: #D1D5DB; text-transform: uppercase; margin-bottom: 8px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* ── Sources ─────────────────────────────────────────────── */
+  .story-sources, .deep-dive-sources {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 16px; padding-top: 14px;
+    border-top: 1px solid rgba(0,0,0,0.06);
+  }
+  .deep-dive-sources { margin-top: 28px; padding-top: 22px; border-top: 1px solid #E5E7EB; }
+  .sources-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.10em;
+    color: #9CA3AF; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; flex-shrink: 0;
+  }
+  .sources-list { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .source-link {
+    font-size: 12px; color: #3B82F6; text-decoration: none;
+    border-bottom: 1px solid #BFDBFE; line-height: 1.3; transition: color 0.15s;
+  }
+  .source-link:hover { color: #1D4ED8; border-bottom-color: #93C5FD; }
+  .source-sep { font-size: 11px; color: #D1D5DB; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-label">DAILY INTELLIGENCE BRIEFING</div>
+  <h1>Wednesday, December 02, 2026</h1>
+  <div class="status-bar">
+    <span class="status-urgent"><span class="pulse-dot"></span>&nbsp;1 URGENT</span>
+    <span class="status-count">7 of 11 sectors active</span>
+  </div>
+</div>
+
+<div class="tabs">
+  <button class="tab active" onclick="showSection('stories', this)">Top Stories</button>
+  <button class="tab" onclick="showSection('sectors', this)">Sector Scan</button>
+  <button class="tab" onclick="showSection('week', this)">Week Ahead</button>
+  <button class="tab" onclick="showSection('patterns', this)">Pattern Watch</button>
+  <button class="tab" onclick="showSection('deepdive', this)">Deep Dive</button>
+  <button class="tab" onclick="showSection('signals', this)">Signal Scan</button>
+  <a class="arc-nav-link" href="./archive.html">
+    Archive
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></svg>
+  </a>
+</div>
+
+<div id="stories" class="section active">
+  <p class="hint">Click any story to expand the full analysis.</p>
+  
+    <div class="story" data-priority="urgent" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-urgent"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-urgent">URGENT</span>
+            <span class="sector-label">Geopolitics</span>
+          </div>
+          <h3>Hormuz tankers hit mines as Iran threatens economic war</h3>
+          <div class="one-liner">Mine strikes in the Strait of Hormuz and Iranian threats against US-linked energy and data-center assets raise the odds of renewed US-Iran conflict and an energy price spike.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Iran's IRGC Navy said three oil tankers struck naval mines while leaving the Strait of Hormuz on a route Iran considers unauthorized. One caught fire. Mohsen Rezaei, secretary of Iran's Supreme National Security Council, warned of the 'greatest economic crisis of the century' if Trump restarts the war. He also threatened US data centers under construction in the Middle East and said Iran will try to break the US maritime blockade, which was reimposed four months ago.</p>
+<p>AP reports that Netanyahu asked the Trump administration for permission to strike Iran this week and was rebuffed. Washington reportedly withheld assurances it would help defend Israel against a counterattack. European officials also reportedly opposed strikes because they fear a winter energy price spike.</p>
+<p>Why it matters: Hormuz carries a large share of global seaborne oil. Any further incident would hit energy markets, shipping insurance and the AI-infrastructure buildout in the Gulf. The sources I could retrieve are aggregator summaries (Just Security's Early Edition, Democracy Now), so the underlying AP and Reuters reporting is worth checking directly. Watch for more mine incidents, US blockade enforcement, and any Israeli unilateral move.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.justsecurity.org/166351/early-edition-december-1-2026/" target="_blank" rel="noopener">Just Security (Early Edition, Dec 1)</a><span class="source-sep">·</span><a class="source-link" href="https://www.democracynow.org/2026/12/1/headlines" target="_blank" rel="noopener">Democracy Now (citing AP)</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="high" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-high"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-high">HIGH</span>
+            <span class="sector-label">Frontier Tech / AI</span>
+          </div>
+          <h3>Anthropic delays next model's pretraining; says its models found encryption flaws</h3>
+          <div class="one-liner">A leading lab is voluntarily pausing frontier training over safety and security concerns, a rare move.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Anthropic CEO Dario Amodei said the company will delay pretraining of its next model. Just Security's roundup says until at least January 2027. Democracy Now says by at least six weeks. The two summaries differ on the length. Anthropic also said an unreleased model found flaws in two next-generation encryption standards. Another summary says the finding is a new theoretical attack method with no practical consequences for current systems.</p>
+<p>Separately, Sam Altman and Greg Brockman proposed limits on how far AI should surpass human intelligence. Mustafa Suleyman said AI companies should stop developing models they can't reliably control. UK Prime Minister Andy Burnham said AI was used in a recent cyberattack on the UK pension and benefits agency, and warned of an AI 'tipping point'.</p>
+<p>Why it matters: A pause by a top lab, plus the cyber-capability findings, feeds the safety-governance debate and could shape compute demand and competitive dynamics. Watch for responses from OpenAI and Google DeepMind, and any policy reaction from Washington or London. I could only retrieve secondary summaries, so verify against primary reporting.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.justsecurity.org/166351/early-edition-december-1-2026/" target="_blank" rel="noopener">Just Security (Early Edition, Dec 1)</a><span class="source-sep">·</span><a class="source-link" href="https://www.democracynow.org/2026/12/1/headlines" target="_blank" rel="noopener">Democracy Now</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="high" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-high"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-high">HIGH</span>
+            <span class="sector-label">US Policy & Power</span>
+          </div>
+          <h3>Jensen Huang faces Congress over China chip-export questions</h3>
+          <div class="one-liner">Nvidia's CEO is questioned behind closed doors by the House today and testifies publicly before the Senate Banking Committee Thursday.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Per Democracy Now, Huang is giving a closed-door House interview about his relationship with a businesswoman accused of working with Chinese intelligence. Lawmakers want to know whether she helped send Nvidia chips to China in violation of export controls. He testifies publicly before the Senate Banking Committee on Thursday.</p>
+<p>Just Security reports that House Intelligence Committee leaders were dropped from the questioning. House Foreign Affairs Chairman Brian Mast expects Huang to invoke executive privilege.</p>
+<p>Why it matters: Export-control enforcement is central to US-China tech policy, and Nvidia is the bellwether of the AI trade. Watch Thursday's Senate hearing for any new enforcement or licensing signals.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.democracynow.org/2026/12/1/headlines" target="_blank" rel="noopener">Democracy Now</a><span class="source-sep">·</span><a class="source-link" href="https://www.justsecurity.org/166351/early-edition-december-1-2026/" target="_blank" rel="noopener">Just Security (Early Edition, Dec 1)</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="high" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-high"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-high">HIGH</span>
+            <span class="sector-label">Defense & Security</span>
+          </div>
+          <h3>Russia strikes Kyiv as Witkoff and Kushner brief the Senate</h3>
+          <div class="one-liner">Daytime attacks killed several people while US envoys prepare new talks and Europe hardens its Baltic posture.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Russian drone and missile attacks on Kyiv and other cities killed at least four to five people and wounded more than 20. Special Envoys Steve Witkoff and Jared Kushner were set to brief Senate Foreign Relations Committee members in closed sessions ahead of new negotiations.</p>
+<p>Poland reportedly would send troops to the Baltic states if Russia attacked, without waiting for NATO Article 5. Estonia closed its southern border crossings with Russia for at least six months after suspected Russian-linked sabotage. The Zaporizhzhia nuclear plant has run on backup diesel generators since Nov. 25. The IAEA says it is at least the 28th loss of cooling-system power, and Russia's nuclear chief proposed a repair ceasefire.</p>
+<p>Watch for the date and format of the next talks and any nuclear-safety ceasefire.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.justsecurity.org/166351/early-edition-december-1-2026/" target="_blank" rel="noopener">Just Security (Early Edition, Dec 1)</a><span class="source-sep">·</span><a class="source-link" href="https://www.democracynow.org/2026/12/1/headlines" target="_blank" rel="noopener">Democracy Now</a></div></div></div>
+      </div>
+    </div>
+</div>
+
+<div id="sectors" class="section">
+  <p class="hint">Green dot = real news today. Click to expand.</p>
+  
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Frontier Tech / AI</span>
+      </div>
+      <div class="sector-summary">Anthropic is delaying pretraining of its next model and says an unreleased model found flaws in encryption standards. Altman and Brockman proposed limits on AI surpassing human intelligence, and Suleyman urged a halt on uncontrollable models. Coverage came from secondary summaries only.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Applied Tech & Industry</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">US Policy & Power</span>
+      </div>
+      <div class="sector-summary">Huang faces House questioning today and a Senate Banking hearing Thursday. Senate Democrats vote on a new leader, with Van Hollen challenging Schumer. RFK Jr. named Sara Brenner acting FDA commissioner.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">AI Regulation & Governance</span>
+      </div>
+      <div class="sector-summary">The FBI launched 'Countershift', running to March 2027, to help businesses and utilities defend against AI-enabled cyberattacks. Burnham warned of an AI 'tipping point' after an AI-assisted attack on UK benefits systems. The lab safety statements add pressure for governance.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Geopolitics</span>
+      </div>
+      <div class="sector-summary">Hormuz mine strikes and Iranian threats dominate. The US reportedly rebuffed Netanyahu's request to strike Iran. Kim Jong Un is on a state visit to Beijing. Democracy Now reports ABC says the US has studied airstrike plans for Cuba, and the WHO is urging an end to the US fuel blockade.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">China</span>
+      </div>
+      <div class="sector-summary">Kim Jong Un met Xi in Beijing on his first state visit. A US advisory warned that six Chinese State Council decrees raise business risk, including reprisal for complying with US sanctions. A USCC report says China is eroding the US undersea advantage.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Markets</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Digital Finance</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Energy</span>
+      </div>
+      <div class="sector-summary">Tanker mine strikes in Hormuz and Iran's threats raise winter energy-price risk. Europeans reportedly opposed Israeli strikes on that basis. Zaporizhzhia has been on diesel backup power since Nov. 25.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Defense & Security</span>
+      </div>
+      <div class="sector-summary">Russian strikes hit Kyiv. Greece suspects Chinese hackers in a Foreign Ministry breach, and Canada found AI-tool-linked unauthorized network activity. A US Caribbean boat strike killed six, with at least 246 dead in such strikes per Pentagon figures.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Labor & Workforce</span>
+      </div>
+      
+    </div>
+</div>
+
+<div id="week" class="section">
+  
+    <div class="week-item">
+      <span class="week-day">Wed 2</span>
+      <span class="week-event">Senate Democrats hold a secret-ballot vote for majority leader (Van Hollen vs. Schumer)</span>
+      <span class="week-tag" style="color:#fff;background:#6366F1">policy</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Wed 2</span>
+      <span class="week-event">Jensen Huang closed-door House interview on export-control questions</span>
+      <span class="week-tag" style="color:#fff;background:#6366F1">policy</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Thu 3</span>
+      <span class="week-event">Huang testifies publicly before the Senate Banking Committee</span>
+      <span class="week-tag" style="color:#fff;background:#6366F1">policy</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Thu 3</span>
+      <span class="week-event">Nidal Hasan execution date, postponed by a federal judge</span>
+      <span class="week-tag" style="color:#fff;background:#6B7280">other</span>
+    </div>
+    <div class="week-item critical">
+      <span class="week-day">Thu 3</span>
+      <span class="week-event">Witkoff and Kushner follow-up on Russia-Ukraine negotiations, with new talks expected</span>
+      <span class="week-tag" style="color:#fff;background:#DC2626">critical</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Fri 4</span>
+      <span class="week-event">US November jobs report (date unverified)</span>
+      <span class="week-tag" style="color:#fff;background:#059669">data</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">This week</span>
+      <span class="week-event">Strait of Hormuz and US blockade developments, with a possible Israeli strike decision on Iran</span>
+      <span class="week-tag" style="color:#fff;background:#7C3AED">defense</span>
+    </div>
+    <div class="week-item critical">
+      <span class="week-day">This week</span>
+      <span class="week-event">Zaporizhzhia nuclear plant power status and IAEA updates</span>
+      <span class="week-tag" style="color:#fff;background:#DC2626">critical</span>
+    </div>
+</div>
+
+<div id="patterns" class="section">
+  <p class="hint">Speculative analysis connecting dots across sectors. Click to expand.</p>
+  
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>The Gulf Data Center Is the Hostage</h3>
+          <div class="subtitle">Hormuz mines and Rezaei's threats make Gulf AI campuses the cheapest target in the energy war (speculative)</div>
+          <div class="pattern-cats"><span class="pattern-cat">Energy</span><span class="pattern-cat">Geopolitics</span><span class="pattern-cat">Frontier Tech / AI</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: the market is pricing Hormuz as an oil story, but the sharper exposure is the AI buildout in the Gulf. Mohsen Rezaei named US data centers under construction in the Middle East in the same breath as the mine strikes and the blockade. That is not a throwaway line. Iran does not need to hit a Gulf campus to win. It only needs to make insurers, lenders and hyperscaler boards price a physical threat into every megawatt built there. Expect the first casualty to be the financing, not the concrete.</p>
+<p>Speculative: the Anthropic pretraining delay and the Gulf compute story are connected in a way nobody is saying out loud. A lab that voluntarily slows frontier training is also a lab that can afford to wait for cheaper, safer compute. If Gulf capacity gets repriced by war-risk premiums and a winter energy spike, the winners are the US and European campuses with boring power contracts, and the losers are the sovereign-AI projects that were announced with Gulf money attached. My call: by mid-2027 at least one major Gulf AI project is quietly re-sited or rebranded, and the official reason will be grid constraints, not Iran.</p>
+<p>Speculative: the Europeans who reportedly blocked Israeli strikes did it for winter gas prices, which tells you who is actually steering this. Washington rebuffed Netanyahu, but the real brake is Brussels worrying about heating bills. Watch whether the Gulf AI announcements go quiet before any kinetic event. Silence from Abu Dhabi and Riyadh would be the signal.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Huang's Hearing Is a Sanctions Bargaining Chip</h3>
+          <div class="subtitle">Nvidia's China exposure is becoming the currency in a three-way deal between Washington, Beijing and Pyongyang (speculative)</div>
+          <div class="pattern-cats"><span class="pattern-cat">US Policy & Power</span><span class="pattern-cat">China</span><span class="pattern-cat">Frontier Tech / AI</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative and deliberately provocative: the Huang story is not really about one businesswoman and a closed-door House interview. It is about whether export controls on AI chips can still be enforced when the people who sell the chips are the ones being asked to explain the leakage. Brian Mast expects Huang to invoke executive privilege. That is a tell. If the White House is shielding the chip relationship, then Thursday's Senate Banking hearing is less an enforcement hearing than a negotiation over what licences look like after the next summit.</p>
+<p>Speculative: put the China pieces side by side. Six State Council decrees raise business risk, including reprisal for complying with US sanctions. Kim Jong Un just sat down with Xi on a first state visit. A USCC report says China is eroding the US undersea advantage. Beijing is building a legal architecture that punishes Western firms for obeying Western rules, and Nvidia is the most visible company caught between the two legal systems. My wrong-but-useful take: Nvidia will quietly accept tighter sales limits in exchange for a licensing carve-out that Beijing reads as a concession. Both governments will call it a win.</p>
+<p>Speculative: the markets angle is that a privilege fight and a licence deal are both bullish for Nvidia in the short run and bearish for the enforcement credibility of the export regime. If you are long the AI trade, the risk is not a ban. It is a regime where the rules are negotiable company by company, which is what happens when the enforcers stop being able to say no.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Seabed and Baltic: The Hybrid Sabotage Rehearsal</h3>
+          <div class="subtitle">Hormuz mine strikes, Estonian sabotage and China's undersea push point to the next target set: cables and pipelines (speculative)</div>
+          <div class="pattern-cats"><span class="pattern-cat">Defense & Security</span><span class="pattern-cat">Energy</span><span class="pattern-cat">China</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: three stories look unrelated until you put them on the same map. Three tankers hit mines leaving Hormuz on a route Iran did not authorize. Estonia shut its southern Russian border crossings for at least six months after suspected Russian-linked sabotage. A USCC report says China is eroding the US undersea advantage. Mines, sabotage and seabed capability are one toolkit, and it is being tested on shipping lanes and infrastructure where attribution is slow and deniable. The Baltic is the lab. Hormuz is the field test.</p>
+<p>Speculative and blunt: Poland reportedly would move troops into the Baltic states without waiting for Article 5. That is not a deterrence posture. It is a bet that the next sabotage incident will be attributed fast enough to justify the response. I think that bet loses. Hybrid attacks are designed to sit under the threshold where collective defense triggers, and the most likely next move is a cable or pipeline cut in the Baltic or the Gulf that is blamed on an anchor or a fishing boat. Insurers will reprice the North Sea and Gulf routes before any government does.</p>
+<p>Speculative: the energy angle is that winter price risk is now partly a seabed risk. The Europeans who oppose strikes on Iran are worried about heating bills, but the bills spike just as easily from a cut interconnector as from a missile. The US advantage in undersea surveillance is the thing that would detect this, so the USCC warning is not a think-tank footnote. It is the early-warning system going dark.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>The Pause Is the Marketing: AI Labs and the Cyber Arms Race</h3>
+          <div class="subtitle">Anthropic's pretraining delay, the FBI's Countershift program and AI-linked breaches are one positioning play for governance (speculative)</div>
+          <div class="pattern-cats"><span class="pattern-cat">Frontier Tech / AI</span><span class="pattern-cat">AI Regulation & Governance</span><span class="pattern-cat">Defense & Security</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative and cynical on purpose: a lab that announces a pretraining delay while saying its unreleased model found flaws in next-generation encryption standards has done two things at once. It has signalled restraint to regulators, and it has signalled capability to the people who buy cyber products. Reporting on the encryption finding conflicts. One summary calls it a serious flaw class, another calls it a theoretical attack with no practical consequence. Treat the ambiguity as the point. The safest frame for a governance fight is a model that is dangerous enough to pause and not dangerous enough to stop anyone else.</p>
+<p>Speculative: the government response is already lining up behind the cyber frame. The FBI's Countershift runs to March 2027 to help businesses and utilities defend against AI-enabled attacks. Burnham cited AI in the attack on the UK pension and benefits agency and talked about a tipping point. Greece suspects Chinese hackers in a Foreign Ministry breach, and Canada found unauthorized activity linked to AI tools. Every one of these incidents strengthens the argument for mandatory security standards on frontier models and for defence procurement that buys from the labs. My wrong take: the pause is not a brake. It is a way to get an exclusive seat at the table when the cyber-defence contracts get written.</p>
+<p>Speculative: watch OpenAI and Google DeepMind. If they do not match the pause within a quarter, the restraint is a competitive move, not a safety one. Suleyman's call to stop building uncontrollable models and the Altman and Brockman proposal to cap how far AI surpasses human intelligence will sound identical in press releases. The test is whether either one would survive a deal that gave a rival a cyber-capability lead.</p></div>
+      </div>
+    </div>
+</div>
+
+<div id="deepdive" class="section">
+  
+  <div class="deep-dive">
+    <div class="deep-dive-kicker">
+      <span class="deep-dive-kicker-dot"></span>TODAY'S DEEP DIVE
+    </div>
+    <h2>Kim Goes to Beijing, and Denuclearization Drops Out of the Script</h2>
+    <div class="standfirst">The first state visit by a North Korean leader to China in 44 years, held two weeks after Xi hosted Trump and Putin, shows Pyongyang trading on great-power competition. It also shows that denuclearization is no longer a shared goal.</div>
+    <div class="deep-dive-why">Kim's talks with Xi took place on December 1 and North Korean state media reported the outcome on December 2, leaving the omission of denuclearization fresh and unexplained.</div>
+    <div class="body"><p>On December 1, Kim Jong Un held talks with Xi Jinping at the Great Hall of the People. Chinese state media said the talks lasted about two hours and were followed by a welcome ceremony and a banquet. Beijing called it a state visit. That is the first for a North Korean leader since Kim Il-sung went in 1982, even though Kim has travelled to China several times before. According to KCNA, the two sides agreed to strengthen political relations and to jointly defend each country's sovereignty, security and development interests through close strategic communication and more high-level visits. Neither side mentioned denuclearization of the Korean Peninsula. Reports said Kim pledged to prioritize ties with China, and Xi voiced firm support for the North Korean regime.</p>
+<p>The timing matters. Two weeks ago Xi hosted Donald Trump and Vladimir Putin in Shenzhen. Trump has said he wants to resume in-person diplomacy with Kim. Xi has now shown that the route to Pyongyang runs through Beijing. He has met all three of the leaders who could shape the peninsula's future within a fortnight. Whatever Trump may want from Kim, he now has to factor in that Kim has just been publicly embraced by the one country that supplies most of North Korea's economic lifeline.</p>
+<p>The history explains why the omission is a signal. For years China formally endorsed denuclearization. It backed UN sanctions after the 2006 and 2017 tests, even as it enforced them unevenly. That language was a diplomatic fig leaf, but it gave Washington, Seoul and Tokyo something to work with. Dropping it, at the highest level and on a ceremonial occasion, suggests Beijing is treating the North's nuclear status as settled. Pyongyang's closer military ties with Moscow since 2022 have already weakened the sanctions regime. Russia's veto at the UN ended the monitoring panel that tracked evasion.</p>
+<p>There are several readings of what this means. The first is that China is consolidating a bloc. On this view Beijing, Moscow and Pyongyang are moving from convenience toward alignment, with joint defense of sovereignty and security as the operative phrase. A second reading is more defensive. Beijing's real fear is that Russia has displaced it as Kim's main patron, and the state visit is a way to win back influence over a nuclear neighbor that has recently been more independent. Seen this way, the visit is about leverage over Kim, not endorsement of him. A third reading focuses on Trump. If Beijing controls access to Kim, it holds a bargaining chip in its wider negotiations with Washington over trade, technology and Taiwan, and it can offer to help broker a meeting in exchange for concessions elsewhere.</p>
+<p>Skeptics of the bloc thesis point out that China has no interest in a destabilized peninsula, and that it has historically tried to restrain Kim's most provocative tests. A warm summit can coexist with private pressure. They also note that readouts from KCNA and Xinhua are choreographed, and that vague phrases about strategic communication commit neither side to anything specific.</p>
+<p>The stakes are practical for South Korea and Japan. If extended deterrence now has to cover a North Korea with explicit Chinese political backing, planning assumptions shift. Seoul, which is passing its 2027 budget this week, will face pressure on defense spending and on how closely it ties its policy to Washington.</p>
+<p>What to watch: first, whether China publicly repeats the omission in its official foreign ministry briefings, or quietly restores denuclearization language. Second, any announced trade, aid or border agreements that loosen sanctions enforcement. Third, whether Pyongyang resumes missile or nuclear testing in the coming weeks, which would test how far Beijing's support extends. Fourth, any Trump signal on a Kim meeting, plausibly in the first quarter of 2027. Finally, reciprocal visits, such as a Xi trip to Pyongyang, which the agreement on high-level exchanges makes more likely.</p></div>
+    <div class="deep-dive-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html" target="_blank" rel="noopener">CNBC</a><span class="source-sep">·</span><a class="source-link" href="https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/n-koreas-kim-xi-agree-on-jointly-defending-sovereignty-security-in-beijing-talks-kcna" target="_blank" rel="noopener">The Korea Times</a><span class="source-sep">·</span><a class="source-link" href="https://www.koreajoongangdaily.com/korea/kim-jongun-meets-xi-jinping-in-beijing-on-north-koreas-first-state-visit-in-44-years/12999949" target="_blank" rel="noopener">Korea JoongAng Daily</a><span class="source-sep">·</span><a class="source-link" href="https://www.washingtonpost.com/world/2026/12/01/kim-jong-un-meets-xi-jinping-state-visit-effort-strengthen-ties/" target="_blank" rel="noopener">The Washington Post</a></div></div>
+  </div>
+</div>
+
+<div id="signals" class="section">
+  <p class="hint">Recent output from tracked voices. Green = substantive new piece. Amber = light post. Grey = quiet.</p>
+  
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-strong"></div>
+          <div><span class="sig-name">Ben Thompson</span><span class="sig-handle">@stratechery</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      <a class="sig-title" href="https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/" target="_blank" rel="noopener">Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption</a><div class="sig-summary">Thompson argues AI-generated software will differ fundamentally from human-written software, and that the frontier labs' real market opportunity is in being first to deliver it. He also wrote on Nov 30 that agentic commerce is misunderstood: the value is a partner that solves problems and constructs carts, not the purchase itself, which he sees as Meta's big opportunity.</div><div class="sig-connection">↳ Ties to Anthropic's model news and the frontier labs' push into software. It also bears on how AI agents will reshape commerce and software markets.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-light"></div>
+          <div><span class="sig-name">Packy McCormick</span><span class="sig-handle">@packym</span></div>
+        </div>
+        <span class="sig-source-badge">SUBSTACK</span>
+      </div>
+      <a class="sig-title" href="https://www.notboring.co/p/weekly-dose-of-optimism-221" target="_blank" rel="noopener">Weekly Dose of Optimism #221</a><div class="sig-summary">A weekly roundup of optimistic tech and science items: Riemann and quantum gravity, an Elonverse bonus, BAAJA, Hadrian SF, Capable and a pig kidney, plus extra doses.</div><div class="sig-connection">↳ Loosely connected through the applied tech and industry theme (Hadrian, advanced manufacturing). It has no direct link to today's top stories.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-light"></div>
+          <div><span class="sig-name">Lenny Rachitsky</span><span class="sig-handle">@lennysan</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      <a class="sig-title" href="https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with" target="_blank" rel="noopener">My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5</a><div class="sig-summary">Lenny's How I AI episode (Nov 30) walks through his late-2026 model bench and five AI video workflows using Claude, Gemini 4 Neon, Suno and HyperFrames. On Dec 1 he also posted a guide to communicating with executives in high-stakes situations.</div><div class="sig-connection">↳ Shows how practitioners use frontier models day to day. It has only a loose link to the Anthropic model news.</div>
+    </div>
+    <div class="sig-quiet-section">
+      <div class="sig-quiet-label">QUIET THIS PERIOD — 13 voices</div>
+      
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Leopold Aschenbrenner</span><span class="sig-handle">@leopoldasch</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Dan Wang</span><span class="sig-handle">@dkwang</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Nathan Benaich</span><span class="sig-handle">@nathanbenaich</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Stanley Druckenmiller</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Byrne Hobart</span><span class="sig-handle">@byrnehobart</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Michael Burry</span><span class="sig-handle">@michaeljburry</span></div>
+        </div>
+        <span class="sig-source-badge">SUBSTACK</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Paul Graham</span><span class="sig-handle">@paulg</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Benedict Evans</span><span class="sig-handle">@benedictevans</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">CJ Gustafson</span><span class="sig-handle">@cjgus</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Andrej Karpathy</span><span class="sig-handle">@karpathy</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Ilya Sutskever</span><span class="sig-handle">@ilyasut</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Noam Brown</span><span class="sig-handle">@noambrown</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">François Chollet</span><span class="sig-handle">@fchollet</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    </div>
+</div>
+
+<script>
+function showSection(id, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+function toggleStory(el) {
+  const p = el.dataset.priority;
+  if (el.classList.contains('expanded')) {
+    el.classList.remove('expanded', 'expanded-urgent', 'expanded-high', 'expanded-tracking');
+  } else {
+    el.classList.add('expanded', 'expanded-' + p);
+  }
+}
+function toggleSector(el)  { el.classList.toggle('expanded'); }
+function togglePattern(el) { el.classList.toggle('expanded'); }
+</script>
+</body>
+</html>
