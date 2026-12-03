@@ -1,0 +1,370 @@
+{
+  "top_stories": [
+    {
+      "priority": "high",
+      "headline": "Jensen Huang faces 11-hour closed-door congressional hearing",
+      "one_liner": "Congressional scrutiny of Nvidia's CEO signals how closely lawmakers are watching AI chip supply and exports.",
+      "detail": "Daily roundups for December 2 report that Nvidia CEO Jensen Huang testified for about 11 hours behind closed doors before Congress on Tuesday. The summaries I found did not give the subject or any outcome. Earlier Fortune coverage from November 2026 pointed to ongoing investigations into chip sales to China and to OpenAI diversifying toward AMD and Google TPUs, so export controls and customer concentration are plausible themes. That link is my inference and is unconfirmed.\n\nThis item comes from aggregator roundups, not from the Financial Times, WSJ or Reuters. I could not confirm the details with primary reporting. Treat the specifics with caution.\n\nWatch for readouts from committee members, any export-control legislation, and Nvidia's response.",
+      "sector": "Frontier Tech / AI",
+      "sources": [
+        {
+          "name": "Democracy Now headlines",
+          "url": "https://www.democracynow.org/2026/12/2/headlines"
+        },
+        {
+          "name": "Just Security Early Edition",
+          "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/11/17/openai-reveals-first-amd-neocloud-provider-amid-nvidia-collapsejensen-huang-launching-his-comeback-campaign/"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Western officials: Russian experts helping Iran build ICBM components",
+      "one_liner": "If accurate, Russian help with Iranian long-range missiles would raise escalation risks across the Middle East.",
+      "detail": "The WSJ, as relayed in daily roundups, reports that Western officials say Russian missile experts are helping Iran build key components of intercontinental ballistic missiles. Separately, a US Army investigation reportedly found that an Iranian drone that killed six American soldiers in Kuwait evaded US defenses.\n\nTogether these items point to a deepening Russia-Iran military relationship and to gaps in US air defense. I could not retrieve the original WSJ article, so the details are secondhand.\n\nWatch for US sanctions responses, Pentagon statements on air defense changes, and Israeli reaction.",
+      "sector": "Defense & Security",
+      "sources": [
+        {
+          "name": "Democracy Now headlines",
+          "url": "https://www.democracynow.org/2026/12/2/headlines"
+        },
+        {
+          "name": "Just Security Early Edition",
+          "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "Kim Jong Un visits China for summit with Xi",
+      "one_liner": "Pyongyang and Beijing are signalling closer ties, and denuclearization was not mentioned.",
+      "detail": "Roundups report that Kim Jong Un made a state visit to China and held a summit with Xi Jinping. Kim said he would prioritize relations with China and did not mention denuclearization. Xi expressed firm support for the North Korean regime.\n\nThe visit fits a pattern of tighter alignment among China, Russia and North Korea. It complicates US efforts on the Korean peninsula.\n\nWatch for Chinese economic aid announcements and the US and South Korean response.",
+      "sector": "China",
+      "sources": [
+        {
+          "name": "SBS News",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008873978"
+        },
+        {
+          "name": "Democracy Now headlines",
+          "url": "https://www.democracynow.org/2026/12/2/headlines"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "Trump approves F-35 sale to Turkey; House passes Epstein files bill 419-4",
+      "one_liner": "A major arms-policy shift in NATO's southeast and a rare near-unanimous House vote.",
+      "detail": "Trump reportedly approved F-35 sales to Turkey after Ankara agreed to remove its Russian-made S-400 air defense systems. The House also voted 419-4 to force the Justice Department to release more Epstein files. The Senate side is the next hurdle.\n\nBoth items come from roundups, not primary reporting. Watch for congressional pushback on the Turkey sale and the Senate's handling of the Epstein bill.",
+      "sector": "US Policy & Power",
+      "sources": [
+        {
+          "name": "Democracy Now headlines",
+          "url": "https://www.democracynow.org/2026/12/2/headlines"
+        },
+        {
+          "name": "Just Security Early Edition",
+          "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "Jensen Huang reportedly testified for 11 hours in closed session before Congress. Nvidia's role in AI compute remains under pressure as OpenAI diversifies toward AMD and Google chips (Fortune, November). Details are thin."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": true,
+      "summary": "The House passed the Epstein files bill 419-4. Trump approved F-35 sales to Turkey. Roundups also report that Senate Democrats reelected Schumer as leader. I could not verify that last item."
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "Russia struck a key bridge in Cherkasy, Ukraine, in a daytime attack. Estonia is closing its border crossings with Russia for at least six months. Kim Jong Un visited Beijing."
+    },
+    {
+      "name": "China",
+      "has_news": true,
+      "summary": "Xi hosted Kim Jong Un for a summit, with Xi expressing firm support for the North Korean regime."
+    },
+    {
+      "name": "Markets",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": true,
+      "summary": "A US Army probe found that an Iranian drone that killed six US soldiers in Kuwait evaded defenses. The WSJ reports Russian experts are helping Iran build ICBM components."
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Thu 3",
+      "event": "Possible follow-up reaction to Huang's closed-door congressional testimony",
+      "tag": "policy"
+    },
+    {
+      "day": "Fri 4",
+      "event": "US jobs report (November), if on the usual first-Friday schedule. Date not verified.",
+      "tag": "data"
+    },
+    {
+      "day": "Fri 4",
+      "event": "Possible Senate action on the House-passed Epstein files bill. Timing unconfirmed.",
+      "tag": "policy"
+    },
+    {
+      "day": "This week",
+      "event": "Watch for the US and allied response to reports of Russian help for Iran's ICBM program",
+      "tag": "defense"
+    },
+    {
+      "day": "This week",
+      "event": "Fallout from the Kim-Xi summit, including US and South Korean responses",
+      "tag": "other"
+    },
+    {
+      "day": "This week",
+      "event": "Congressional reaction to the Turkey F-35 approval",
+      "tag": "defense"
+    }
+  ],
+  "deep_dive": null,
+  "pattern_watch": [
+    {
+      "title": "The Senate Bottleneck Gives Nvidia a Free Pass",
+      "subtitle": "Congress has the appetite to police chips but not the calendar, and the gap favors Huang.",
+      "categories": [
+        "US Policy & Power",
+        "Frontier Tech / AI",
+        "Defense & Security"
+      ],
+      "content": "Speculative: the 11-hour closed-door session with Jensen Huang reads as a lot of heat with no legislation attached. The same week, the House passed the Epstein files bill 419-4 and the Senate is the next hurdle for that bill. Trump approved F-35 sales to Turkey, which will draw its own congressional pushback. Export-control legislation for AI chips needs floor time, committee markups, and a Senate that is already overloaded. My bet is that none of the chip-export fights reach a binding vote before the 2027 calendar fills up.\n\nThe Turkey deal matters here as a template. Washington traded advanced US hardware for a geopolitical concession, Ankara removing the S-400 systems, and treated the transaction as a bargaining chip rather than a security red line. If the administration is willing to use access to frontier kit as leverage with a NATO ally, it is unlikely to treat Nvidia's China-facing sales as untouchable. That is a bullish read for the executive branch's flexibility and a bearish one for Congress's ability to bind it.\n\nThe contrarian call: Nvidia's real regulatory risk is not a hearing but OpenAI's diversification toward AMD and Google TPUs. Customer concentration, not Washington, is the thing most likely to dent Huang's pricing power in 2027. The Congressional theater is a distraction that keeps the stock narrative focused on politics while the actual pressure builds in procurement contracts."
+    },
+    {
+      "title": "A Ballistic Axis Forms Around Russia, Iran, and North Korea",
+      "subtitle": "Russian ICBM know-how, Iranian drone lethality, and Chinese cover add up to a coordinated threat, not three separate ones.",
+      "categories": [
+        "Geopolitics",
+        "China",
+        "Defense & Security"
+      ],
+      "content": "Speculative: three reports this week, each secondhand, point toward one architecture. Western officials say Russian missile experts are helping Iran with ICBM components. A US Army probe found an Iranian drone evaded American defenses in Kuwait and killed six soldiers. Kim Jong Un met Xi Jinping in Beijing, did not mention denuclearization, and got firm Chinese support for the regime. I think Washington is treating these as separate files. They are one file: a set of states that trade technology, munitions and diplomatic cover with each other while the US fights on several fronts at once.\n\nThe Kim-Xi summit is the piece that makes the others work. Beijing is the financier and the diplomatic shield. Russia supplies the long-range engineering. Iran supplies cheap, mass-produced drones that test Western air defense in ways its own missiles cannot. North Korea provides the warhead know-how and the testing ground. None of these pairs requires a formal alliance; the coordination is transactional and therefore harder to sanction, because every individual transfer can be deniable.\n\nThe call I will stand behind: the next US sanctions package will target Chinese intermediaries and shipping rather than Russian or Iranian entities directly, because that is the only chokepoint that touches all three. If Pentagon statements on air defense changes come before the sanctions, the air defense story is the real one, and Iranian drones are the cheapest way to make American interceptor stockpiles look expensive."
+    },
+    {
+      "title": "The Baltic Border Is Becoming a Logistics War",
+      "subtitle": "Estonia's six-month crossing closure and Russia's daytime bridge strike in Cherkasy point to a shift from front-line fighting to infrastructure attrition.",
+      "categories": [
+        "Geopolitics",
+        "Defense & Security",
+        "Markets"
+      ],
+      "content": "Speculative: Estonia closing its Russian border crossings for at least six months is more than a border story. It is a signal that NATO's eastern flank is pricing in a long contact line rather than a short crisis. In the same news cycle, Russia struck a key bridge in Cherkasy in daylight, which tells you the Kremlin is no longer hiding its targeting of logistics. Put those side by side and the pattern is clear: both sides are attacking supply corridors, rail, bridges and crossings, because that is where the cheapest decisive damage now sits.\n\nThe markets angle is the sharp one. Baltic rail and freight operators lose their Russian-adjacent volume for at least half a year, which is a direct hit to their revenue and a reason to expect state support packages. Defense and dual-use suppliers that make counter-drone systems, bridge repair and border surveillance gear get a demand signal that does not depend on any single battle. Insurers covering cross-border freight in the region will reprice, and that repricing will show up in logistics margins before it shows up in headlines.\n\nMy wrong-footed take, which I hold with low confidence: the Estonian closure will be the template for Finland and Latvia within a year, and the first European company to build a Baltic-specific freight insurance product will outperform the defense primes on a two-year view. Speculative, and I would not size a position on it without checking the crossing data first."
+    },
+    {
+      "title": "Epstein Votes and Turkey Deals Are Crowding Out Chip Policy",
+      "subtitle": "The Senate's attention is the scarce resource, and whatever wins it this month sets the tech agenda by default.",
+      "categories": [
+        "US Policy & Power",
+        "Frontier Tech / AI",
+        "AI Regulation & Governance"
+      ],
+      "content": "Speculative: the most underrated story in the briefing is a sequencing problem. The House passed the Epstein files bill 419-4, a near-unanimous vote that creates immediate pressure on the Senate. The Turkey F-35 approval invites hearings from the Armed Services and Foreign Relations committees. The Huang testimony generated a flood of questions about export controls and customer concentration. Each of these competes for the same Senate floor time and the same staff bandwidth. When everything is urgent, the thing that gets dropped is the thing without a deadline, and AI governance rarely has a deadline.\n\nThat has a concrete consequence. Without a forcing event, chip-export tightening stays in the drafting stage. Nvidia, AMD and the hyperscalers can keep operating under the current rule set while lawmakers hold hearings and send letters. Regulatory risk gets priced as a headline risk, not a balance-sheet risk, which is the best possible outcome for the companies most exposed to it. I would not be surprised if the first real AI export legislation of 2027 is a rider on a must-pass defense bill, not a standalone bill.\n\nThe bold call: whoever controls the Senate calendar in early 2027 controls the AI policy agenda, and the current chaos is a gift to the status quo. The Schumer leadership reelection, which I could not verify, would matter here, because a leader who wants the Epstein votes and the Turkey hearings on the floor is a leader who is not spending that time on chips. Watch the floor schedule, not the hearing transcripts."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "substack",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+      "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+      "summary": "Thompson argues AI-generated software will differ fundamentally from human-written software, and that the frontier labs' real market opportunity is in being first to deliver it. He also wrote on Nov 30 that agentic commerce is misunderstood: the value is a partner that solves problems and constructs carts, not the purchase itself, which he sees as Meta's big opportunity.",
+      "connection": "Ties to Anthropic's model news and the frontier labs' push into software. It also bears on how AI agents will reshape commerce and software markets."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "substack",
+      "signal": "light",
+      "latest_title": "Weekly Dose of Optimism #221",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
+      "summary": "A weekly roundup of optimistic tech and science items: Riemann and quantum gravity, an Elonverse bonus, BAAJA, Hadrian SF, Capable and a pig kidney, plus extra doses.",
+      "connection": "Loosely connected through the applied tech and industry theme (Hadrian, advanced manufacturing). It has no direct link to today's top stories."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "summary": "Lenny's How I AI episode (Nov 30) walks through his late-2026 model bench and five AI video workflows using Claude, Gemini 4 Neon, Suno and HyperFrames. On Dec 1 he also posted a guide to communicating with executives in high-stakes situations.",
+      "connection": "Shows how practitioners use frontier models day to day. It has only a loose link to the Anthropic model news."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}
