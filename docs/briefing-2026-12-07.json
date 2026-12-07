@@ -1,0 +1,329 @@
+{
+  "top_stories": [
+    {
+      "priority": "urgent",
+      "headline": "Fed expected to hike again Wednesday as inflation runs hot",
+      "one_liner": "The final FOMC meeting of 2026 could reset the rate path for 2027 and test a fragile equity rebound.",
+      "detail": "Reuters' Wall St Week Ahead (Dec 4) says the Fed is widely expected to raise rates by a quarter point on Wednesday. That would follow a September hike and an October hold at 3.75%-4%. Fed funds futures price a small chance of a half-point move. October core PCE inflation was 3.3% year over year, well above the 2% target.\n\nThe dot plot and Chair Kevin Warsh's press conference are the main risks. Investors expect the dots to show about two hikes in 2027. More than two would likely read as hawkish and could revive the volatility from last month's correction.\n\nThe S&P 500 was about 5% below its Oct 6 record at Thursday's close and up about 8% for 2026. It fell into a correction last month and is on track for a second straight weekly gain. One analyst quoted by Reuters called the market 'very fragile' and said stocks could stay range-bound for three to six months.\n\nWatch Thursday's CPI report and Broadcom's earnings on Wednesday, a gauge of AI-trade sentiment. This briefing could only retrieve the Reuters piece as syndicated by Kitco. I did not confirm the details against FT or WSJ coverage.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "Reuters (via Kitco)",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "AI chip supply chain diversifies away from Nvidia",
+      "one_liner": "OpenAI and Anthropic are spreading compute across AMD, TPUs, Trainium and custom silicon, which pressures Nvidia's pricing power.",
+      "detail": "Fortune reported in mid-November that OpenAI had named its first AMD-based neocloud provider. The same piece covers Nvidia CEO Jensen Huang's reported interest in a return to the top job. Other reports describe Anthropic routing workloads across Trainium, Google TPUs and other chips. The Information and 247WallSt report Anthropic is designing its own chip, with Samsung manufacturing talks reported (paywalled, so unconfirmed).\n\nThe common thread is that frontier labs are treating chip supply as a negotiating lever rather than a dependency. This matters for Nvidia's margins and for Broadcom, which makes custom accelerators and reports Wednesday.\n\nThe sources are mostly trade and secondary outlets from the past several weeks, not same-day reporting. Treat this as a trend, not a breaking development. Watch Broadcom's AI revenue guidance this week.",
+      "sector": "Frontier Tech / AI",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/11/17/openai-reveals-first-amd-neocloud-provider-amid-nvidia-collapsejensen-huang-launching-his-comeback-campaign/"
+        },
+        {
+          "name": "CB Insights",
+          "url": "https://cbinsights.com/research/ai-companies-expand-beyond-nvidia/"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Democratic Congress in January raises odds of tougher AI rules",
+      "one_liner": "Federal preemption of state AI laws faces a harder path once the new Congress takes office.",
+      "detail": "Reuters notes a Democratic-led Congress takes office in January, which raises the prospect of more AI regulation. That cuts against the White House strategy. Trump's December 2025 executive order set up a DOJ AI Litigation Task Force to challenge state laws. In March 2026 the White House sent Congress a light-touch legislative framework urging preemption of state AI laws.\n\nReporting from that period said Congress had been unwilling to strip most state authority, and critics argued the executive branch cannot preempt state law on its own. A Democratic majority makes broad preemption less likely and oversight hearings more likely.\n\nThe Anthropic-Pentagon 'supply chain risk' litigation, filed in March, is a related flashpoint. I could not find its current status.",
+      "sector": "AI Regulation & Governance",
+      "sources": [
+        {
+          "name": "Reuters (via Kitco)",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/tech/tech-news/trump-signs-executive-order-seeking-ban-state-laws-ai-rcna248741"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/03/20/white-house-ai-legislative-framework-congress/"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "Labs keep diversifying compute beyond Nvidia, with OpenAI adding AMD capacity and Anthropic using Trainium, TPUs and reportedly its own chip. These reports are weeks old, not from the last 24 hours."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": true,
+      "summary": "Broadcom reports Wednesday and is the key read on AI infrastructure demand and custom silicon."
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": true,
+      "summary": "A Democratic-led Congress takes office in January, which will shape AI, budget and oversight fights. The Fed's inflation stance is also politically charged."
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "The White House push to preempt state AI laws faces a tougher Congress in 2027. No new executive action was found this week."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "China",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "The S&P 500 is about 5% below its Oct 6 record after last month's correction. A quarter-point Fed hike is expected Wednesday, with CPI on Thursday and core PCE at 3.3%."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Wed 9",
+      "event": "FOMC decision, a quarter-point hike expected, with dot plot and Warsh press conference",
+      "tag": "critical"
+    },
+    {
+      "day": "Wed 9",
+      "event": "Broadcom (AVGO) earnings, a read on the AI trade",
+      "tag": "earnings"
+    },
+    {
+      "day": "Thu 10",
+      "event": "US consumer price index release",
+      "tag": "data"
+    },
+    {
+      "day": "Fri 11",
+      "event": "Weekly market wrap on the Fed's reaction and year-end positioning",
+      "tag": "other"
+    }
+  ],
+  "deep_dive": null,
+  "pattern_watch": [
+    {
+      "title": "Broadcom Is the Real Fed Referendum",
+      "subtitle": "Wednesday's expected hike and Broadcom's print will price the AI trade's rate sensitivity, not just its earnings.",
+      "categories": [
+        "Markets",
+        "Applied Tech & Industry",
+        "Frontier Tech / AI"
+      ],
+      "content": "Speculative. The obvious read is that Wednesday's expected quarter-point hike is the macro event and Broadcom is a side show. I think that is backwards. The S&P 500 is about 5% below its October 6 record and up roughly 8% for the year, and my bet is that the rebound leans on AI-linked names. Those stocks are long-duration assets. Their valuations rest on cash flows 2027 and beyond, which is exactly what a dot plot showing more than two hikes next year would threaten.\n\nThe sharp call: Broadcom can beat on AI revenue and still sell off if the market decides custom accelerator demand is rate-sensitive. Labs spreading compute across AMD, Google TPUs, Trainium and their own silicon are not walking away from demand. They are shopping for leverage, and custom silicon designers are the vendors that get to supply the escape route from Nvidia pricing. If Broadcom guides up, the trade becomes Broadcom over Nvidia on the theory that the labs' diversification lands in Broadcom's order book. I would not be surprised if that pair outperforms over the next quarter, and I would be wrong only if the Fed's dots scare the whole complex down together.\n\nThe ugly scenario for the thesis is a Thursday CPI print that comes in hot enough to make the dot plot irrelevant. In that case, the AI trade gets repriced as a rates trade, and the 'very fragile' market described in the Reuters piece gets its three-to-six-month range-bound stretch. Treat this as a hypothesis built on secondary reporting, not a forecast."
+    },
+    {
+      "title": "Anthropic's Chip Hedge Is a Congressional Insurance Policy",
+      "subtitle": "Compute diversification is also political diversification, and a Democratic-led Congress makes it pay.",
+      "categories": [
+        "Frontier Tech / AI",
+        "AI Regulation & Governance",
+        "US Policy & Power"
+      ],
+      "content": "Speculative. Labs are diversifying silicon to cut Nvidia's leverage over their margins. I think the same logic is being applied to Washington without anyone saying so. A lab that can point to multiple compute suppliers and possibly its own chip can tell lawmakers it is not a single point of failure. In a Democratic-led Congress that takes office in January, with oversight hearings more likely than broad preemption, that argument carries more weight than it did under the White House's light-touch framing.\n\nThe bold call: the Anthropic-Pentagon 'supply chain risk' litigation gets quietly settled or narrowed before the first oversight hearing. Neither side benefits from a courtroom fight that a Democratic committee can turn into a referendum on AI in defense. I could not find the current status of that case, so this is a prediction about incentives, not about filings. If the case is still live, the more likely outcome is that it becomes the first exhibit in a hearing about military AI procurement, which would be a worse place for both the company and the administration to fight.\n\nThe administration's strategy looks weaker on this axis too. The December 2025 executive order and the DOJ AI Litigation Task Force were built to challenge state laws from the executive branch. Critics already argued that cannot preempt state law on its own. My guess is that a Democratic Congress does not strip state authority, but it does codify some of the state-level rules into a federal floor, which gives the labs a regulatory framework they can live with and undercuts the case for a sweeping federal preemption bill."
+    },
+    {
+      "title": "Warsh's Hike Becomes a Preemption Bargaining Chip",
+      "subtitle": "A hawkish Fed heading into a Democratic House turns inflation and AI power demand into the same political argument.",
+      "categories": [
+        "US Policy & Power",
+        "Markets",
+        "AI Regulation & Governance"
+      ],
+      "content": "Speculative. Core PCE is 3.3% and the Fed is expected to hike Wednesday under Chair Kevin Warsh. That makes inflation a political problem for the administration in a year when a Democratic-led Congress will be looking for an affordability message. My hunch is that Democrats do not run on the Fed. They run on the bills, and AI data-center demand is an easy villain once electricity prices are part of the inflation story.\n\nThe sharp take: by spring, the federal AI preemption fight gets bundled with a data-center power and electricity-cost package. Both parties have a reason to want it. The White House wants a national framework that overrides states, and Democrats want to show voters they are not captured by AI capital. A bill that sets federal rules for AI infrastructure costs while limiting state patchwork rules is a plausible compromise, and it would turn a dispute about preemption into a dispute about who pays for compute. I expect that to be a more durable coalition than any executive order.\n\nThe counter-scenario is that the Fed hike cools the AI trade enough that the data-center buildout slows, which removes the electricity-cost argument before Congress can act. In that case the preemption fight stays a constitutional argument about executive power, and the Task Force gets tested in court rather than in legislation. Both outcomes are speculative and depend on Thursday's CPI print and on how the dot plot reads."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "substack",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+      "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+      "summary": "Thompson argues AI-generated software will differ fundamentally from human-written software, and that the frontier labs' real market opportunity is in being first to deliver it. He also wrote on Nov 30 that agentic commerce is misunderstood: the value is a partner that solves problems and constructs carts, not the purchase itself, which he sees as Meta's big opportunity.",
+      "connection": "Ties to Anthropic's model news and the frontier labs' push into software. It also bears on how AI agents will reshape commerce and software markets."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "substack",
+      "signal": "light",
+      "latest_title": "Weekly Dose of Optimism #221",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
+      "summary": "A weekly roundup of optimistic tech and science items: Riemann and quantum gravity, an Elonverse bonus, BAAJA, Hadrian SF, Capable and a pig kidney, plus extra doses.",
+      "connection": "Loosely connected through the applied tech and industry theme (Hadrian, advanced manufacturing). It has no direct link to today's top stories."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "summary": "Lenny's How I AI episode (Nov 30) walks through his late-2026 model bench and five AI video workflows using Claude, Gemini 4 Neon, Suno and HyperFrames. On Dec 1 he also posted a guide to communicating with executives in high-stakes situations.",
+      "connection": "Shows how practitioners use frontier models day to day. It has only a loose link to the Anthropic model news."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}
