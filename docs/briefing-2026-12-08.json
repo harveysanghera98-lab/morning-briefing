@@ -1,0 +1,373 @@
+{
+  "top_stories": [
+    {
+      "priority": "urgent",
+      "headline": "Fed poised to hike again on Wednesday under Warsh",
+      "one_liner": "A second rate hike in 2026 is nearly priced in, and the dot plot and any dissents could move markets.",
+      "detail": "The Federal Reserve's last meeting of 2026 ends Wednesday. Reuters' week-ahead piece says fed funds futures point to a near-certain quarter-point hike, with a small chance of half a point. The Fed raised rates in September, its first hike in three years, and held at 3.75%-4% in October. October core PCE inflation was 3.3% year over year, well above the 2% target.\n\nThe focus will be Chair Kevin Warsh's press conference and the dot plot. Some investors expect it to show about two more hikes in 2027, and anything above that would likely read as hawkish. Reuters' Morning Bid says the committee has not had three or more dissents at a meeting since 2019, so dissent is a live risk.\n\nThe 30-year Treasury yield touched its highest level since September, which suggests bond markets are already pricing a tougher Fed. The S&P 500 is about 5% below its October 6 record and up 8% for the year. It fell into a correction last month on a selloff in AI-related shares. Strategists quoted by Reuters call the rebound fragile and say stocks could stay range-bound for three to six months.\n\nWatch the size of the move, the number of dissents, the 2027 dots, and Thursday's CPI report. I couldn't retrieve WSJ, FT or Economist coverage this morning, so this relies on Reuters.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "Reuters (via Kitco)",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+        },
+        {
+          "name": "Reuters (Morning Bid)",
+          "url": "https://www.aol.com/articles/morning-bid-final-fed-countdown-113747761.html"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Broadcom earnings are the next test for the AI trade",
+      "one_liner": "After November's AI-led correction, Broadcom's results on Wednesday will show whether AI infrastructure demand still holds up.",
+      "detail": "Reuters flags Broadcom's report as a key gauge of AI sentiment this week. AI-related shares drove the S&P 500's drop of more than 10% from its record last month, and the recovery since has been partial.\n\nBroadcom is a major supplier of custom AI accelerators and networking silicon, so investors will look closely at its AI revenue guidance. Background reporting says custom AI server processors are expected to outsell standard data-center GPUs by 2028. The Information has reported that Anthropic is in talks with Samsung to make a custom chip and that OpenAI plans to buy Google's AI chips. I could only see those headlines, which are paywalled.\n\nThe Nvidia-OpenAI 10-gigawatt partnership announced in 2025 is meant to start deploying Vera Rubin systems in the second half of 2026. I found no fresh reporting this morning on how that rollout is going.\n\nWatch Broadcom's AI revenue guidance, any comment on customer concentration, and how hyperscaler capex plans look going into 2027.",
+      "sector": "Frontier Tech / AI",
+      "sources": [
+        {
+          "name": "Reuters (via Kitco)",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nvidia-vera-chip-anthropic-openai"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "AI regulation uncertainty builds before the new Congress",
+      "one_liner": "A Democratic-led Congress takes office in January, which could reshape the fight over federal AI preemption.",
+      "detail": "Reuters notes that uncertainty over possible AI regulation may rise when the Democratic-led Congress is sworn in in January. The Trump administration's December 2025 executive order (EO 14365) created a DOJ AI Litigation Task Force to challenge state AI laws. It also asked Congress for a federal framework that would preempt them.\n\nThe White House unveiled a national legislative framework in March 2026 and issued an AI innovation and security order in June 2026. Congressional attempts at preemption failed in 2025. A Democratic House makes preemption harder and could bring oversight hearings and state-friendly alternatives.\n\nI found no new executive or congressional action this week. Watch the lame-duck session, how the DOJ task force litigates, and whether industry shifts toward negotiating a federal standard.",
+      "sector": "AI Regulation & Governance",
+      "sources": [
+        {
+          "name": "Reuters (via Kitco)",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+        },
+        {
+          "name": "White House fact sheet (June 2026)",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-promotes-advanced-artificial-intelligence-inn"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/tech/tech-news/trump-signs-executive-order-seeking-ban-state-laws-ai-rcna248741"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "Attention is on Broadcom's Wednesday earnings as a read on AI demand after November's AI-led correction. Custom-silicon deals, including reported Anthropic-Samsung and OpenAI-Google chip talks, point to diversification away from Nvidia GPUs. Details are thin and paywalled."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": true,
+      "summary": "Warsh's Fed is expected to hike on Wednesday. A Democratic-led Congress will be sworn in in January, which changes the outlook for legislation and oversight."
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "No new actions found. The question is whether federal preemption of state AI laws survives a Democratic-led Congress in January. The DOJ AI Litigation Task Force from the December 2025 order is still the main federal tool."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "China",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "The S&P 500 is about 5% below its October record and up 8% for the year, after a November correction. The 30-year Treasury yield hit its highest since September. A Fed hike is expected Wednesday, October core PCE was 3.3%, and CPI is due Thursday. The Bank of Canada, SNB and RBA are expected to hold."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Tue 8",
+      "event": "Fed meeting begins; Morning Bid flags dissent risk",
+      "tag": "policy"
+    },
+    {
+      "day": "Wed 9",
+      "event": "FOMC decision, Warsh press conference and dot plot (quarter-point hike expected)",
+      "tag": "critical"
+    },
+    {
+      "day": "Wed 9",
+      "event": "Broadcom earnings, a read on AI infrastructure demand",
+      "tag": "earnings"
+    },
+    {
+      "day": "Wed 9",
+      "event": "Bank of Canada, SNB and RBA meetings this week, all expected to hold (exact dates unverified)",
+      "tag": "data"
+    },
+    {
+      "day": "Thu 10",
+      "event": "US consumer price index (CPI) release",
+      "tag": "data"
+    },
+    {
+      "day": "Fri 11",
+      "event": "Watch for Fed-reaction moves in the 30-year Treasury and AI stocks",
+      "tag": "other"
+    }
+  ],
+  "deep_dive": {
+    "topic": "Warsh's Hike Test: Fed Independence Under Trump",
+    "headline": "Warsh Was Picked to Cut. This Week He Is Expected to Hike Into a Jobs Loss.",
+    "standfirst": "The Fed meets December 8-9 with a quarter-point hike widely expected, Trump demanding a \"giant\" cut, and a 50-basis-point move still being argued over.",
+    "body": "The FOMC meets today and tomorrow. The decision is due at 2:00 p.m. ET on Wednesday, December 9, and Chair Kevin Warsh's press conference follows at 2:30. Wall Street broadly expects a 25-basis-point hike, from 3.75-4.00% to 4.00-4.25%, with one outlet putting the odds near 96 percent. Fortune reported on December 7 that Trump is insisting Americans face no inflation, blaming the Fed for killing the housing market and calling for a \"giant\" cut. This is the second hike of the year under a chair who was chosen in the expectation that he would cut.\n\nThe data explain the market's confidence. Reported inflation is 3.8%, nearly double the 2% target, and core PCE rose to 3.3% in October. Earlier briefings in this series covered the October CPI and PCE prints, which pushed hike pricing up. What is new is the labor side. The November jobs report showed a loss of 6,000 jobs. That is a small number, but it is a negative one, and it turns what looked like a one-sided inflation fight into a two-sided one.\n\nThe context is a presidency that has made rate cuts a loyalty test. Warsh arrived with a reputation as a critic of the Fed's post-2008 balance-sheet activism and a willingness to argue that lower rates were compatible with a smaller institution. Eleven months of sticky inflation have undercut the first part of that argument. Trump has said Warsh phoned him on December 3 to praise the economy. Warsh has not confirmed the call, and the claim is a reminder that every Fed move now carries a political reading.\n\nThere are three competing views. The first is that the Fed must hike, and hike hard. Governor Christopher Waller has said a half-point move is \"probably necessary\" and that the Fed may need to \"shock people.\" Some accounts say he warned that 25 basis points could damage credibility. On this view, a chair seen as Trump's appointee gains credibility only by acting against Trump's wishes, and a timid hike would signal weakness. Expectations anchored at 3.8% inflation are expensive to pull back down.\n\nThe second view is gradualism. New York Fed President John Williams and others favor a measured pace. With payrolls shrinking, a 50-basis-point hike risks tipping a softening labor market into outright contraction. This camp also notes that an oversized move would hit the housing market Trump is complaining about, and would hurt leveraged AI-infrastructure borrowers, whose financing costs have already been a market worry this autumn.\n\nThe third view is that the central issue is institutional rather than technical. If markets conclude that the Fed is pricing in political pressure, in either direction, term premiums rise and the dollar's safe-haven role is tested. A hike over the president's public objection could in fact be the strongest evidence of independence available. Skeptics answer that Warsh's refusal to give forward guidance leaves the Fed's reaction function opaque, and opacity is what makes markets nervous.\n\nThe details to watch tomorrow are these. First, the size of the move and the number of dissents in either direction. A split vote would show a committee that is not united. Second, the new dot plot. It will show whether officials expect another hike in January, which is the clearest guide to the path. Third, how Warsh handles questions about Trump's remarks and about the jobs loss. He has declined to offer guidance, so the dots and his tone will carry the signal.\n\nAfter the meeting, the calendar runs through the November CPI release and the December jobs report in early January, the data that will decide the January meeting. A further negative payrolls print would sharply raise the cost of a hawkish tilt. Trump's response, whether verbal attacks or something more formal aimed at the Fed's governance, will show how much room the central bank actually has.",
+    "why_today": "The FOMC begins its two-day December meeting today, with a decision due tomorrow after a negative jobs report and public pressure from Trump to cut.",
+    "sources": [
+      {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/07/trump-inflation-housing-market-fed-base-rate-kevin-warsh/"
+      },
+      {
+        "name": "Chase Learning and Insights",
+        "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
+      },
+      {
+        "name": "Wisevoter",
+        "url": "https://wisevoter.com/world/us/2026/12/03/fed-expected-raise-rates-december-fomc"
+      },
+      {
+        "name": "JournalArta",
+        "url": "https://journalarta.com/en/2026/12/07/fed-expected-raise-rates-december-2026-hikes-ahead/"
+      }
+    ]
+  },
+  "pattern_watch": [
+    {
+      "title": "Broadcom Is a Rates Trade in Disguise",
+      "subtitle": "Wednesday's AI guidance matters less than the 30-year yield that is already repricing the Fed.",
+      "categories": [
+        "Frontier Tech / AI",
+        "Markets"
+      ],
+      "content": "Speculative: the market is treating Broadcom's print as a referendum on AI demand, but the more important variable this week is the cost of money. Hyperscaler custom-silicon programs are financed with long-dated debt and multi-year capex commitments. The 30-year Treasury touching its highest level since September raises the hurdle rate for every one of those projects, and a Fed that hikes Wednesday with a hawkish 2027 dot plot tightens the same screw from the front end.\n\nMy call: Broadcom beats and raises, and the stock still sells off. The reason is that the AI trade has become a duration trade. Long-duration AI names, including the chip designers and the hyperscalers' own equity, have been priced on the assumption that rates peak in 2025. A December hike under Kevin Warsh breaks that assumption. Anyone who wants to fade the AI rebound should watch the 10-year and 30-year yields on Thursday's CPI print, not the Broadcom call.\n\nThe second-order bet: if Broadcom flags any slowdown in custom accelerator orders from a single customer, the market will read it as a sign that the Anthropic and OpenAI chip diversification talks are being pushed out. That would make Nvidia's GPU franchise look stickier than the consensus now assumes, which is the opposite of the story the custom-silicon narrative has been selling."
+    },
+    {
+      "title": "The DOJ Task Force Files Before the Gavel Falls",
+      "subtitle": "Expect a lame-duck rush to lock in preemption through litigation before a Democratic House can act.",
+      "categories": [
+        "AI Regulation & Governance",
+        "US Policy & Power"
+      ],
+      "content": "Speculative: the administration knows that a Democratic-led Congress sworn in in January makes federal preemption of state AI laws much harder to legislate. The rational response is to create facts on the ground before January. Executive Order 14365 already created a DOJ AI Litigation Task Force to challenge state AI laws, and the lame-duck session is the window in which an aggressive administration would prefer to file its marquee suit and let the courts, not Congress, define the preemption boundary.\n\nMy bold prediction: the Task Force files or joins at least one high-profile challenge against a state AI statute, most likely a Colorado or California law with algorithmic-accountability or frontier-model provisions, before the new Congress convenes. The political logic is simple. A lawsuit is an executive action that does not need 60 Senate votes, and once a federal court has enjoined a state law, a Democratic House faces the harder task of legislating around a live injunction rather than a hypothetical one.\n\nThe wrong-footed scenario for the White House is that frontier labs quietly oppose the suit, because a patchwork of state rules is easier to lobby than a single federal regime that Democrats could rewrite in 2027. If that happens, the preemption fight splits the coalition that carried the December 2025 order, and the Task Force becomes a bargaining chip rather than a weapon."
+    },
+    {
+      "title": "Samsung Becomes the Swing Foundry for the Lab Chip Wars",
+      "subtitle": "If Anthropic and OpenAI go custom, Korean fabs become the hidden hinge of the AI supply chain.",
+      "categories": [
+        "Frontier Tech / AI",
+        "Geopolitics"
+      ],
+      "content": "Speculative: The Information's reporting that Anthropic is in talks with Samsung on a custom chip, and that OpenAI plans to buy Google's AI chips, sounds like two separate stories. I think they are one story about who controls foundry capacity. Custom accelerators need leading-edge fabrication, and the only real alternatives to TSMC's queue are Samsung and, at much higher risk, Intel. A lab that signs with Samsung is making a bet that Korean capacity is both available and politically safe.\n\nThe contrarian take: Samsung's real prize is not the Anthropic contract. It is becoming the default second source for any US lab that wants to reduce dependence on a single Taiwanese supplier without waiting for Arizona to ramp. That turns Samsung's foundry business into a geopolitical hedge, and it makes the won a crude proxy for AI capex sentiment in a way nobody in the macro desks is pricing yet. If Broadcom's guidance softens, Korean chip equities could be hit harder than US ones, because their fab utilization is more exposed to a few customers.\n\nWhat would falsify this: a Samsung announcement that frames the deal as a commercial foundry contract with no capacity reservation, or a Google-OpenAI chip deal that stays a rumor through Q1 2027. Watch for export-control language in any Samsung filing, because a China-adjacent fab restriction would turn this from a commercial story into a national-security one overnight."
+    },
+    {
+      "title": "Warsh Hikes Into a Fiscal Fight He Cannot Win",
+      "subtitle": "The Fed's December hike lands just as Washington's new majority arrives to argue about who pays for the rate shock.",
+      "categories": [
+        "US Policy & Power",
+        "Markets"
+      ],
+      "content": "Speculative: a Fed hike is a monetary decision, but the 30-year yield at its highest since September is a fiscal signal. Term premium is rising because investors doubt that the deficit path is consistent with a 3.3 percent core PCE inflation rate and a Fed willing to keep hiking. Chair Kevin Warsh is walking into a press conference where the honest answer to a question about long rates is that the Treasury's issuance mix and the next budget fight matter as much as the dot plot.\n\nMy bold take: Warsh becomes a political target in the new Congress faster than any Fed chair in a decade. A Democratic House will not need to attack the Fed directly. It will hold hearings on mortgage rates, small business credit, and the cost of servicing federal debt, and it will frame each hike as a choice made by a central bank that has no accountability for the consequences. The Fed's independence will be defended by Republicans who benefit from the rate cut they expected and did not get, which is an awkward coalition for the White House to manage.\n\nThe unconventional prediction: if the dot plot shows two more hikes in 2027 and at least two dissents, markets will start pricing a Fed pause by mid-2027 as a political deal rather than an economic one. That would steepen the curve and put pressure on the Treasury to shorten issuance, which is exactly the kind of quiet fiscal intervention a Democratic House would like to force into the open."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "substack",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+      "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+      "summary": "Thompson argues AI-generated software will differ fundamentally from human-written software, and that the frontier labs' real market opportunity is in being first to deliver it. He also wrote on Nov 30 that agentic commerce is misunderstood: the value is a partner that solves problems and constructs carts, not the purchase itself, which he sees as Meta's big opportunity.",
+      "connection": "Ties to Anthropic's model news and the frontier labs' push into software. It also bears on how AI agents will reshape commerce and software markets."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "substack",
+      "signal": "light",
+      "latest_title": "Weekly Dose of Optimism #221",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
+      "summary": "A weekly roundup of optimistic tech and science items: Riemann and quantum gravity, an Elonverse bonus, BAAJA, Hadrian SF, Capable and a pig kidney, plus extra doses.",
+      "connection": "Loosely connected through the applied tech and industry theme (Hadrian, advanced manufacturing). It has no direct link to today's top stories."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+      "summary": "Lenny's How I AI episode (Nov 30) walks through his late-2026 model bench and five AI video workflows using Claude, Gemini 4 Neon, Suno and HyperFrames. On Dec 1 he also posted a guide to communicating with executives in high-stakes situations.",
+      "connection": "Shows how practitioners use frontier models day to day. It has only a loose link to the Anthropic model news."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}

@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Briefing — Tuesday, December 08, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 0 24px 80px;
+    color: #111827; background: #fff; line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Header ─────────────────────────────────────────────── */
+  .header { padding-top: 40px; margin-bottom: 32px; }
+  .header-label {
+    font-size: 10px; font-weight: 600; letter-spacing: 0.12em;
+    color: #9CA3AF; text-transform: uppercase; margin-bottom: 8px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .header h1 {
+    font-size: 30px; font-weight: 700; color: #111827;
+    font-family: 'Source Serif 4', Georgia, serif;
+    line-height: 1.2; margin-bottom: 14px;
+  }
+  .status-bar {
+    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  .status-urgent {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; font-weight: 600; color: #DC2626;
+    background: #FEE2E2; padding: 4px 12px; border-radius: 4px;
+  }
+  .pulse-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: #DC2626;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+  .status-count { font-size: 12px; color: #6B7280; }
+
+  /* ── Tabs ────────────────────────────────────────────────── */
+  .tabs {
+    display: flex; gap: 2px; border-bottom: 1px solid #E5E7EB;
+    margin-bottom: 28px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  }
+  .tab {
+    padding: 10px 16px; font-size: 13px; font-weight: 500; color: #6B7280;
+    background: none; border: none; border-bottom: 2px solid transparent;
+    cursor: pointer; font-family: inherit; margin-bottom: -1px;
+    white-space: nowrap; transition: color 0.15s ease;
+  }
+  .tab:hover { color: #374151; }
+  .tab.active { font-weight: 700; color: #111827; border-bottom-color: #111827; }
+  .arc-nav-link {
+    margin-left: auto; padding: 9px 0 9px 12px;
+    font-size: 12px; color: #6B7280; text-decoration: none;
+    white-space: nowrap; display: flex; align-items: center; gap: 5px;
+    flex-shrink: 0; transition: color 0.15s ease;
+  }
+  .arc-nav-link:hover { color: #374151; }
+  .arc-nav-link svg { width: 13px; height: 13px; }
+  .section { display: none; }
+  .section.active { display: block; }
+  .hint { font-size: 13px; color: #6B7280; margin-bottom: 20px; }
+
+  /* ── Story cards ─────────────────────────────────────────── */
+  .story {
+    border: 1.5px solid #D1D5DB; border-radius: 10px;
+    padding: 20px 24px; margin-bottom: 16px;
+    cursor: pointer; background: #FAFAFA;
+    transition: border-color 0.2s ease, background 0.2s ease;
+    overflow: hidden;
+  }
+  .story:hover { border-color: #9CA3AF; }
+  .story.expanded-urgent  { background: #FEF2F2; border-color: #DC2626; }
+  .story.expanded-high    { background: #FFFBEB; border-color: #D97706; }
+  .story.expanded-tracking{ background: #F9FAFB; border-color: #6B7280; }
+  .story-top { display: flex; align-items: flex-start; gap: 16px; }
+  .story-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    margin-top: 13px; flex-shrink: 0;
+  }
+  .dot-urgent   { background: #DC2626; }
+  .dot-high     { background: #D97706; }
+  .dot-tracking { background: #6B7280; }
+  .story-content { flex: 1; min-width: 0; }
+  .story-meta {
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 8px; flex-wrap: wrap;
+  }
+  .priority-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.08em;
+    padding: 2px 8px; border-radius: 3px; text-transform: uppercase;
+  }
+  .tag-urgent   { color: #991B1B; background: #FEE2E2; border: 1px solid #FECACA; }
+  .tag-high     { color: #92400E; background: #FEF3C7; border: 1px solid #FDE68A; }
+  .tag-tracking { color: #374151; background: #F3F4F6; border: 1px solid #D1D5DB; }
+  .sector-label {
+    font-size: 9px; font-weight: 500; color: #9CA3AF;
+    letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  .story h3 {
+    font-size: 17px; font-weight: 700; color: #111827;
+    margin: 0 0 6px; line-height: 1.3;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .story .one-liner { font-size: 13.5px; color: #4B5563; line-height: 1.5; }
+  .chevron {
+    font-size: 18px; color: #9CA3AF; margin-top: 8px; flex-shrink: 0;
+    transition: transform 0.25s ease;
+  }
+  .story.expanded .chevron { transform: rotate(180deg); }
+  .story-detail {
+    max-height: 0; overflow: hidden; transition: max-height 0.5s ease;
+  }
+  .story.expanded .story-detail { max-height: 3000px; }
+  .story-detail-inner {
+    margin-top: 20px; padding-top: 18px;
+    border-top: 1px solid rgba(0,0,0,0.07);
+  }
+  .story-detail p {
+    font-size: 14px; color: #1F2937; line-height: 1.8;
+    margin-bottom: 16px; padding-left: 24px;
+  }
+  .story-detail p:last-child { margin-bottom: 4px; }
+
+  /* ── Sector items ────────────────────────────────────────── */
+  .sector-item {
+    padding: 14px 18px; border-radius: 8px; cursor: pointer;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+    transition: border-color 0.2s ease, background 0.2s ease;
+    margin-bottom: 8px;
+  }
+  .sector-item:hover { border-color: #9CA3AF; background: #F9FAFB; }
+  .sector-item.expanded { background: #EFF6FF; border-color: #3B82F6; }
+  .sector-top { display: flex; align-items: center; gap: 14px; }
+  .sector-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+  .sector-dot.active { background: #10B981; }
+  .sector-dot.quiet  { background: transparent; border: 1.5px solid #D1D5DB; }
+  .sector-name { font-size: 13.5px; font-weight: 600; color: #1F2937; }
+  .sector-summary {
+    font-size: 13.5px; color: #374151; line-height: 1.75;
+    margin: 12px 0 2px 23px; display: none;
+  }
+  .sector-item.expanded .sector-summary { display: block; }
+
+  /* ── Week ahead ──────────────────────────────────────────── */
+  .week-item {
+    display: flex; align-items: center; gap: 20px;
+    padding: 14px 20px; border-radius: 8px; margin-bottom: 8px;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+  }
+  .week-item.critical { background: #FEF2F2; border-color: #FECACA; }
+  .week-day {
+    font-size: 12px; font-weight: 700; color: #374151;
+    font-family: 'JetBrains Mono', monospace; min-width: 72px; flex-shrink: 0;
+  }
+  .week-event { font-size: 13.5px; color: #1F2937; flex: 1; line-height: 1.4; }
+  .week-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.06em;
+    padding: 3px 10px; border-radius: 3px; text-transform: uppercase; flex-shrink: 0;
+  }
+
+  /* ── Pattern cards ───────────────────────────────────────── */
+  .pattern {
+    padding: 22px 26px; border-radius: 10px; cursor: pointer;
+    background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+    border: 1px solid #334155; margin-bottom: 16px;
+    transition: border-color 0.2s ease; overflow: hidden;
+  }
+  .pattern:hover { border-color: #475569; }
+  .pattern.expanded { border-color: #64748B; }
+  .pattern-top {
+    display: flex; align-items: flex-start;
+    justify-content: space-between; gap: 16px;
+  }
+  .pattern-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.12em;
+    color: #94A3B8; margin-bottom: 8px; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .pattern h3 {
+    font-size: 18px; font-weight: 700; margin: 0 0 6px;
+    font-family: 'Source Serif 4', Georgia, serif; color: #F1F5F9;
+  }
+  .pattern .subtitle {
+    font-size: 13.5px; color: #94A3B8; font-weight: 500;
+    margin-bottom: 10px; line-height: 1.5;
+  }
+  .pattern-cats { display: flex; gap: 6px; flex-wrap: wrap; }
+  .pattern-cat {
+    font-size: 9px; font-weight: 600; letter-spacing: 0.04em;
+    color: #CBD5E1; background: #334155; padding: 2px 8px; border-radius: 3px;
+  }
+  .pattern .chevron { color: #64748B; flex-shrink: 0; }
+  .pattern.expanded .chevron { transform: rotate(180deg); }
+  .pattern-detail {
+    max-height: 0; overflow: hidden; transition: max-height 0.5s ease;
+  }
+  .pattern.expanded .pattern-detail { max-height: 2000px; }
+  .pattern-detail-inner {
+    margin-top: 18px; border-top: 1px solid #1E293B; padding-top: 18px;
+  }
+  .pattern-detail p {
+    font-size: 14px; color: #CBD5E1; line-height: 1.8; margin-bottom: 16px;
+  }
+  .pattern-detail p:last-child { margin-bottom: 4px; }
+
+  /* ── Deep Dive ───────────────────────────────────────────── */
+  .deep-dive { padding: 4px 0 0; }
+  .deep-dive-kicker {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
+    color: #6366F1; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; margin-bottom: 16px;
+  }
+  .deep-dive-kicker-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: #6366F1;
+  }
+  .deep-dive h2 {
+    font-size: 26px; font-weight: 700; color: #111827; line-height: 1.25;
+    font-family: 'Source Serif 4', Georgia, serif; margin-bottom: 14px;
+  }
+  .deep-dive .standfirst {
+    font-size: 16px; color: #374151; line-height: 1.6; font-weight: 500;
+    margin-bottom: 24px; padding-bottom: 24px;
+    border-bottom: 1px solid #E5E7EB;
+  }
+  .deep-dive-why {
+    font-size: 12.5px; color: #6B7280; font-style: italic;
+    margin-bottom: 28px; padding: 12px 16px;
+    background: #F5F3FF; border-left: 3px solid #6366F1;
+    border-radius: 0 6px 6px 0; line-height: 1.5;
+  }
+  .deep-dive .body p {
+    font-size: 15.5px; color: #1F2937; line-height: 1.85; margin-bottom: 22px;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .deep-dive .body p:last-child { margin-bottom: 0; }
+
+  /* ── Signal Scan ─────────────────────────────────────────── */
+  .sig-card {
+    padding: 14px 18px; border-radius: 8px; margin-bottom: 8px;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+    transition: border-color 0.15s ease;
+  }
+  .sig-card:not(.sig-quiet):hover { border-color: #D1D5DB; }
+  .sig-quiet { opacity: 0.45; }
+  .sig-header {
+    display: flex; align-items: center;
+    justify-content: space-between; margin-bottom: 7px;
+  }
+  .sig-left { display: flex; align-items: center; gap: 10px; }
+  .sig-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .sig-strong { background: #10B981; }
+  .sig-light  { background: #F59E0B; }
+  .sig-none   { background: #D1D5DB; }
+  .sig-name {
+    font-size: 13.5px; font-weight: 700; color: #111827; margin-right: 5px;
+  }
+  .sig-handle {
+    font-size: 11px; color: #9CA3AF;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .sig-source-badge {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.08em;
+    color: #6B7280; background: #F3F4F6; border: 1px solid #E5E7EB;
+    padding: 2px 7px; border-radius: 3px; text-transform: uppercase;
+  }
+  .sig-title {
+    display: block; font-size: 13.5px; font-weight: 600; color: #111827;
+    text-decoration: none; margin-bottom: 5px; line-height: 1.35;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .sig-title:hover { color: #3B82F6; }
+  .sig-summary {
+    font-size: 13px; color: #374151; line-height: 1.65; margin-bottom: 5px;
+  }
+  .sig-connection { font-size: 12px; color: #6366F1; font-style: italic; }
+  .sig-quiet-section { margin-top: 20px; }
+  .sig-quiet-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.10em;
+    color: #D1D5DB; text-transform: uppercase; margin-bottom: 8px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* ── Sources ─────────────────────────────────────────────── */
+  .story-sources, .deep-dive-sources {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 16px; padding-top: 14px;
+    border-top: 1px solid rgba(0,0,0,0.06);
+  }
+  .deep-dive-sources { margin-top: 28px; padding-top: 22px; border-top: 1px solid #E5E7EB; }
+  .sources-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.10em;
+    color: #9CA3AF; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; flex-shrink: 0;
+  }
+  .sources-list { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .source-link {
+    font-size: 12px; color: #3B82F6; text-decoration: none;
+    border-bottom: 1px solid #BFDBFE; line-height: 1.3; transition: color 0.15s;
+  }
+  .source-link:hover { color: #1D4ED8; border-bottom-color: #93C5FD; }
+  .source-sep { font-size: 11px; color: #D1D5DB; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-label">DAILY INTELLIGENCE BRIEFING</div>
+  <h1>Tuesday, December 08, 2026</h1>
+  <div class="status-bar">
+    <span class="status-urgent"><span class="pulse-dot"></span>&nbsp;1 URGENT</span>
+    <span class="status-count">4 of 11 sectors active</span>
+  </div>
+</div>
+
+<div class="tabs">
+  <button class="tab active" onclick="showSection('stories', this)">Top Stories</button>
+  <button class="tab" onclick="showSection('sectors', this)">Sector Scan</button>
+  <button class="tab" onclick="showSection('week', this)">Week Ahead</button>
+  <button class="tab" onclick="showSection('patterns', this)">Pattern Watch</button>
+  <button class="tab" onclick="showSection('deepdive', this)">Deep Dive</button>
+  <button class="tab" onclick="showSection('signals', this)">Signal Scan</button>
+  <a class="arc-nav-link" href="./archive.html">
+    Archive
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></svg>
+  </a>
+</div>
+
+<div id="stories" class="section active">
+  <p class="hint">Click any story to expand the full analysis.</p>
+  
+    <div class="story" data-priority="urgent" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-urgent"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-urgent">URGENT</span>
+            <span class="sector-label">Markets</span>
+          </div>
+          <h3>Fed poised to hike again on Wednesday under Warsh</h3>
+          <div class="one-liner">A second rate hike in 2026 is nearly priced in, and the dot plot and any dissents could move markets.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>The Federal Reserve's last meeting of 2026 ends Wednesday. Reuters' week-ahead piece says fed funds futures point to a near-certain quarter-point hike, with a small chance of half a point. The Fed raised rates in September, its first hike in three years, and held at 3.75%-4% in October. October core PCE inflation was 3.3% year over year, well above the 2% target.</p>
+<p>The focus will be Chair Kevin Warsh's press conference and the dot plot. Some investors expect it to show about two more hikes in 2027, and anything above that would likely read as hawkish. Reuters' Morning Bid says the committee has not had three or more dissents at a meeting since 2019, so dissent is a live risk.</p>
+<p>The 30-year Treasury yield touched its highest level since September, which suggests bond markets are already pricing a tougher Fed. The S&P 500 is about 5% below its October 6 record and up 8% for the year. It fell into a correction last month on a selloff in AI-related shares. Strategists quoted by Reuters call the rebound fragile and say stocks could stay range-bound for three to six months.</p>
+<p>Watch the size of the move, the number of dissents, the 2027 dots, and Thursday's CPI report. I couldn't retrieve WSJ, FT or Economist coverage this morning, so this relies on Reuters.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets" target="_blank" rel="noopener">Reuters (via Kitco)</a><span class="source-sep">·</span><a class="source-link" href="https://www.aol.com/articles/morning-bid-final-fed-countdown-113747761.html" target="_blank" rel="noopener">Reuters (Morning Bid)</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="high" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-high"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-high">HIGH</span>
+            <span class="sector-label">Frontier Tech / AI</span>
+          </div>
+          <h3>Broadcom earnings are the next test for the AI trade</h3>
+          <div class="one-liner">After November's AI-led correction, Broadcom's results on Wednesday will show whether AI infrastructure demand still holds up.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Reuters flags Broadcom's report as a key gauge of AI sentiment this week. AI-related shares drove the S&P 500's drop of more than 10% from its record last month, and the recovery since has been partial.</p>
+<p>Broadcom is a major supplier of custom AI accelerators and networking silicon, so investors will look closely at its AI revenue guidance. Background reporting says custom AI server processors are expected to outsell standard data-center GPUs by 2028. The Information has reported that Anthropic is in talks with Samsung to make a custom chip and that OpenAI plans to buy Google's AI chips. I could only see those headlines, which are paywalled.</p>
+<p>The Nvidia-OpenAI 10-gigawatt partnership announced in 2025 is meant to start deploying Vera Rubin systems in the second half of 2026. I found no fresh reporting this morning on how that rollout is going.</p>
+<p>Watch Broadcom's AI revenue guidance, any comment on customer concentration, and how hyperscaler capex plans look going into 2027.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets" target="_blank" rel="noopener">Reuters (via Kitco)</a><span class="source-sep">·</span><a class="source-link" href="https://thenextweb.com/news/nvidia-vera-chip-anthropic-openai" target="_blank" rel="noopener">The Next Web</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="tracking" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-tracking"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-tracking">TRACKING</span>
+            <span class="sector-label">AI Regulation & Governance</span>
+          </div>
+          <h3>AI regulation uncertainty builds before the new Congress</h3>
+          <div class="one-liner">A Democratic-led Congress takes office in January, which could reshape the fight over federal AI preemption.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Reuters notes that uncertainty over possible AI regulation may rise when the Democratic-led Congress is sworn in in January. The Trump administration's December 2025 executive order (EO 14365) created a DOJ AI Litigation Task Force to challenge state AI laws. It also asked Congress for a federal framework that would preempt them.</p>
+<p>The White House unveiled a national legislative framework in March 2026 and issued an AI innovation and security order in June 2026. Congressional attempts at preemption failed in 2025. A Democratic House makes preemption harder and could bring oversight hearings and state-friendly alternatives.</p>
+<p>I found no new executive or congressional action this week. Watch the lame-duck session, how the DOJ task force litigates, and whether industry shifts toward negotiating a federal standard.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets" target="_blank" rel="noopener">Reuters (via Kitco)</a><span class="source-sep">·</span><a class="source-link" href="https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-promotes-advanced-artificial-intelligence-inn" target="_blank" rel="noopener">White House fact sheet (June 2026)</a><span class="source-sep">·</span><a class="source-link" href="https://www.nbcnews.com/tech/tech-news/trump-signs-executive-order-seeking-ban-state-laws-ai-rcna248741" target="_blank" rel="noopener">NBC News</a></div></div></div>
+      </div>
+    </div>
+</div>
+
+<div id="sectors" class="section">
+  <p class="hint">Green dot = real news today. Click to expand.</p>
+  
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Frontier Tech / AI</span>
+      </div>
+      <div class="sector-summary">Attention is on Broadcom's Wednesday earnings as a read on AI demand after November's AI-led correction. Custom-silicon deals, including reported Anthropic-Samsung and OpenAI-Google chip talks, point to diversification away from Nvidia GPUs. Details are thin and paywalled.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Applied Tech & Industry</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">US Policy & Power</span>
+      </div>
+      <div class="sector-summary">Warsh's Fed is expected to hike on Wednesday. A Democratic-led Congress will be sworn in in January, which changes the outlook for legislation and oversight.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">AI Regulation & Governance</span>
+      </div>
+      <div class="sector-summary">No new actions found. The question is whether federal preemption of state AI laws survives a Democratic-led Congress in January. The DOJ AI Litigation Task Force from the December 2025 order is still the main federal tool.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Geopolitics</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">China</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Markets</span>
+      </div>
+      <div class="sector-summary">The S&P 500 is about 5% below its October record and up 8% for the year, after a November correction. The 30-year Treasury yield hit its highest since September. A Fed hike is expected Wednesday, October core PCE was 3.3%, and CPI is due Thursday. The Bank of Canada, SNB and RBA are expected to hold.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Digital Finance</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Energy</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Defense & Security</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Labor & Workforce</span>
+      </div>
+      
+    </div>
+</div>
+
+<div id="week" class="section">
+  
+    <div class="week-item">
+      <span class="week-day">Tue 8</span>
+      <span class="week-event">Fed meeting begins; Morning Bid flags dissent risk</span>
+      <span class="week-tag" style="color:#fff;background:#6366F1">policy</span>
+    </div>
+    <div class="week-item critical">
+      <span class="week-day">Wed 9</span>
+      <span class="week-event">FOMC decision, Warsh press conference and dot plot (quarter-point hike expected)</span>
+      <span class="week-tag" style="color:#fff;background:#DC2626">critical</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Wed 9</span>
+      <span class="week-event">Broadcom earnings, a read on AI infrastructure demand</span>
+      <span class="week-tag" style="color:#fff;background:#D97706">earnings</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Wed 9</span>
+      <span class="week-event">Bank of Canada, SNB and RBA meetings this week, all expected to hold (exact dates unverified)</span>
+      <span class="week-tag" style="color:#fff;background:#059669">data</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Thu 10</span>
+      <span class="week-event">US consumer price index (CPI) release</span>
+      <span class="week-tag" style="color:#fff;background:#059669">data</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Fri 11</span>
+      <span class="week-event">Watch for Fed-reaction moves in the 30-year Treasury and AI stocks</span>
+      <span class="week-tag" style="color:#fff;background:#6B7280">other</span>
+    </div>
+</div>
+
+<div id="patterns" class="section">
+  <p class="hint">Speculative analysis connecting dots across sectors. Click to expand.</p>
+  
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Broadcom Is a Rates Trade in Disguise</h3>
+          <div class="subtitle">Wednesday's AI guidance matters less than the 30-year yield that is already repricing the Fed.</div>
+          <div class="pattern-cats"><span class="pattern-cat">Frontier Tech / AI</span><span class="pattern-cat">Markets</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: the market is treating Broadcom's print as a referendum on AI demand, but the more important variable this week is the cost of money. Hyperscaler custom-silicon programs are financed with long-dated debt and multi-year capex commitments. The 30-year Treasury touching its highest level since September raises the hurdle rate for every one of those projects, and a Fed that hikes Wednesday with a hawkish 2027 dot plot tightens the same screw from the front end.</p>
+<p>My call: Broadcom beats and raises, and the stock still sells off. The reason is that the AI trade has become a duration trade. Long-duration AI names, including the chip designers and the hyperscalers' own equity, have been priced on the assumption that rates peak in 2025. A December hike under Kevin Warsh breaks that assumption. Anyone who wants to fade the AI rebound should watch the 10-year and 30-year yields on Thursday's CPI print, not the Broadcom call.</p>
+<p>The second-order bet: if Broadcom flags any slowdown in custom accelerator orders from a single customer, the market will read it as a sign that the Anthropic and OpenAI chip diversification talks are being pushed out. That would make Nvidia's GPU franchise look stickier than the consensus now assumes, which is the opposite of the story the custom-silicon narrative has been selling.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>The DOJ Task Force Files Before the Gavel Falls</h3>
+          <div class="subtitle">Expect a lame-duck rush to lock in preemption through litigation before a Democratic House can act.</div>
+          <div class="pattern-cats"><span class="pattern-cat">AI Regulation & Governance</span><span class="pattern-cat">US Policy & Power</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: the administration knows that a Democratic-led Congress sworn in in January makes federal preemption of state AI laws much harder to legislate. The rational response is to create facts on the ground before January. Executive Order 14365 already created a DOJ AI Litigation Task Force to challenge state AI laws, and the lame-duck session is the window in which an aggressive administration would prefer to file its marquee suit and let the courts, not Congress, define the preemption boundary.</p>
+<p>My bold prediction: the Task Force files or joins at least one high-profile challenge against a state AI statute, most likely a Colorado or California law with algorithmic-accountability or frontier-model provisions, before the new Congress convenes. The political logic is simple. A lawsuit is an executive action that does not need 60 Senate votes, and once a federal court has enjoined a state law, a Democratic House faces the harder task of legislating around a live injunction rather than a hypothetical one.</p>
+<p>The wrong-footed scenario for the White House is that frontier labs quietly oppose the suit, because a patchwork of state rules is easier to lobby than a single federal regime that Democrats could rewrite in 2027. If that happens, the preemption fight splits the coalition that carried the December 2025 order, and the Task Force becomes a bargaining chip rather than a weapon.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Samsung Becomes the Swing Foundry for the Lab Chip Wars</h3>
+          <div class="subtitle">If Anthropic and OpenAI go custom, Korean fabs become the hidden hinge of the AI supply chain.</div>
+          <div class="pattern-cats"><span class="pattern-cat">Frontier Tech / AI</span><span class="pattern-cat">Geopolitics</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: The Information's reporting that Anthropic is in talks with Samsung on a custom chip, and that OpenAI plans to buy Google's AI chips, sounds like two separate stories. I think they are one story about who controls foundry capacity. Custom accelerators need leading-edge fabrication, and the only real alternatives to TSMC's queue are Samsung and, at much higher risk, Intel. A lab that signs with Samsung is making a bet that Korean capacity is both available and politically safe.</p>
+<p>The contrarian take: Samsung's real prize is not the Anthropic contract. It is becoming the default second source for any US lab that wants to reduce dependence on a single Taiwanese supplier without waiting for Arizona to ramp. That turns Samsung's foundry business into a geopolitical hedge, and it makes the won a crude proxy for AI capex sentiment in a way nobody in the macro desks is pricing yet. If Broadcom's guidance softens, Korean chip equities could be hit harder than US ones, because their fab utilization is more exposed to a few customers.</p>
+<p>What would falsify this: a Samsung announcement that frames the deal as a commercial foundry contract with no capacity reservation, or a Google-OpenAI chip deal that stays a rumor through Q1 2027. Watch for export-control language in any Samsung filing, because a China-adjacent fab restriction would turn this from a commercial story into a national-security one overnight.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Warsh Hikes Into a Fiscal Fight He Cannot Win</h3>
+          <div class="subtitle">The Fed's December hike lands just as Washington's new majority arrives to argue about who pays for the rate shock.</div>
+          <div class="pattern-cats"><span class="pattern-cat">US Policy & Power</span><span class="pattern-cat">Markets</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: a Fed hike is a monetary decision, but the 30-year yield at its highest since September is a fiscal signal. Term premium is rising because investors doubt that the deficit path is consistent with a 3.3 percent core PCE inflation rate and a Fed willing to keep hiking. Chair Kevin Warsh is walking into a press conference where the honest answer to a question about long rates is that the Treasury's issuance mix and the next budget fight matter as much as the dot plot.</p>
+<p>My bold take: Warsh becomes a political target in the new Congress faster than any Fed chair in a decade. A Democratic House will not need to attack the Fed directly. It will hold hearings on mortgage rates, small business credit, and the cost of servicing federal debt, and it will frame each hike as a choice made by a central bank that has no accountability for the consequences. The Fed's independence will be defended by Republicans who benefit from the rate cut they expected and did not get, which is an awkward coalition for the White House to manage.</p>
+<p>The unconventional prediction: if the dot plot shows two more hikes in 2027 and at least two dissents, markets will start pricing a Fed pause by mid-2027 as a political deal rather than an economic one. That would steepen the curve and put pressure on the Treasury to shorten issuance, which is exactly the kind of quiet fiscal intervention a Democratic House would like to force into the open.</p></div>
+      </div>
+    </div>
+</div>
+
+<div id="deepdive" class="section">
+  
+  <div class="deep-dive">
+    <div class="deep-dive-kicker">
+      <span class="deep-dive-kicker-dot"></span>TODAY'S DEEP DIVE
+    </div>
+    <h2>Warsh Was Picked to Cut. This Week He Is Expected to Hike Into a Jobs Loss.</h2>
+    <div class="standfirst">The Fed meets December 8-9 with a quarter-point hike widely expected, Trump demanding a "giant" cut, and a 50-basis-point move still being argued over.</div>
+    <div class="deep-dive-why">The FOMC begins its two-day December meeting today, with a decision due tomorrow after a negative jobs report and public pressure from Trump to cut.</div>
+    <div class="body"><p>The FOMC meets today and tomorrow. The decision is due at 2:00 p.m. ET on Wednesday, December 9, and Chair Kevin Warsh's press conference follows at 2:30. Wall Street broadly expects a 25-basis-point hike, from 3.75-4.00% to 4.00-4.25%, with one outlet putting the odds near 96 percent. Fortune reported on December 7 that Trump is insisting Americans face no inflation, blaming the Fed for killing the housing market and calling for a "giant" cut. This is the second hike of the year under a chair who was chosen in the expectation that he would cut.</p>
+<p>The data explain the market's confidence. Reported inflation is 3.8%, nearly double the 2% target, and core PCE rose to 3.3% in October. Earlier briefings in this series covered the October CPI and PCE prints, which pushed hike pricing up. What is new is the labor side. The November jobs report showed a loss of 6,000 jobs. That is a small number, but it is a negative one, and it turns what looked like a one-sided inflation fight into a two-sided one.</p>
+<p>The context is a presidency that has made rate cuts a loyalty test. Warsh arrived with a reputation as a critic of the Fed's post-2008 balance-sheet activism and a willingness to argue that lower rates were compatible with a smaller institution. Eleven months of sticky inflation have undercut the first part of that argument. Trump has said Warsh phoned him on December 3 to praise the economy. Warsh has not confirmed the call, and the claim is a reminder that every Fed move now carries a political reading.</p>
+<p>There are three competing views. The first is that the Fed must hike, and hike hard. Governor Christopher Waller has said a half-point move is "probably necessary" and that the Fed may need to "shock people." Some accounts say he warned that 25 basis points could damage credibility. On this view, a chair seen as Trump's appointee gains credibility only by acting against Trump's wishes, and a timid hike would signal weakness. Expectations anchored at 3.8% inflation are expensive to pull back down.</p>
+<p>The second view is gradualism. New York Fed President John Williams and others favor a measured pace. With payrolls shrinking, a 50-basis-point hike risks tipping a softening labor market into outright contraction. This camp also notes that an oversized move would hit the housing market Trump is complaining about, and would hurt leveraged AI-infrastructure borrowers, whose financing costs have already been a market worry this autumn.</p>
+<p>The third view is that the central issue is institutional rather than technical. If markets conclude that the Fed is pricing in political pressure, in either direction, term premiums rise and the dollar's safe-haven role is tested. A hike over the president's public objection could in fact be the strongest evidence of independence available. Skeptics answer that Warsh's refusal to give forward guidance leaves the Fed's reaction function opaque, and opacity is what makes markets nervous.</p>
+<p>The details to watch tomorrow are these. First, the size of the move and the number of dissents in either direction. A split vote would show a committee that is not united. Second, the new dot plot. It will show whether officials expect another hike in January, which is the clearest guide to the path. Third, how Warsh handles questions about Trump's remarks and about the jobs loss. He has declined to offer guidance, so the dots and his tone will carry the signal.</p>
+<p>After the meeting, the calendar runs through the November CPI release and the December jobs report in early January, the data that will decide the January meeting. A further negative payrolls print would sharply raise the cost of a hawkish tilt. Trump's response, whether verbal attacks or something more formal aimed at the Fed's governance, will show how much room the central bank actually has.</p></div>
+    <div class="deep-dive-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://fortune.com/2026/12/07/trump-inflation-housing-market-fed-base-rate-kevin-warsh/" target="_blank" rel="noopener">Fortune</a><span class="source-sep">·</span><a class="source-link" href="https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting" target="_blank" rel="noopener">Chase Learning and Insights</a><span class="source-sep">·</span><a class="source-link" href="https://wisevoter.com/world/us/2026/12/03/fed-expected-raise-rates-december-fomc" target="_blank" rel="noopener">Wisevoter</a><span class="source-sep">·</span><a class="source-link" href="https://journalarta.com/en/2026/12/07/fed-expected-raise-rates-december-2026-hikes-ahead/" target="_blank" rel="noopener">JournalArta</a></div></div>
+  </div>
+</div>
+
+<div id="signals" class="section">
+  <p class="hint">Recent output from tracked voices. Green = substantive new piece. Amber = light post. Grey = quiet.</p>
+  
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-strong"></div>
+          <div><span class="sig-name">Ben Thompson</span><span class="sig-handle">@stratechery</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      <a class="sig-title" href="https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/" target="_blank" rel="noopener">Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption</a><div class="sig-summary">Thompson argues AI-generated software will differ fundamentally from human-written software, and that the frontier labs' real market opportunity is in being first to deliver it. He also wrote on Nov 30 that agentic commerce is misunderstood: the value is a partner that solves problems and constructs carts, not the purchase itself, which he sees as Meta's big opportunity.</div><div class="sig-connection">↳ Ties to Anthropic's model news and the frontier labs' push into software. It also bears on how AI agents will reshape commerce and software markets.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-light"></div>
+          <div><span class="sig-name">Packy McCormick</span><span class="sig-handle">@packym</span></div>
+        </div>
+        <span class="sig-source-badge">SUBSTACK</span>
+      </div>
+      <a class="sig-title" href="https://www.notboring.co/p/weekly-dose-of-optimism-221" target="_blank" rel="noopener">Weekly Dose of Optimism #221</a><div class="sig-summary">A weekly roundup of optimistic tech and science items: Riemann and quantum gravity, an Elonverse bonus, BAAJA, Hadrian SF, Capable and a pig kidney, plus extra doses.</div><div class="sig-connection">↳ Loosely connected through the applied tech and industry theme (Hadrian, advanced manufacturing). It has no direct link to today's top stories.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-light"></div>
+          <div><span class="sig-name">Lenny Rachitsky</span><span class="sig-handle">@lennysan</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      <a class="sig-title" href="https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with" target="_blank" rel="noopener">My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5</a><div class="sig-summary">Lenny's How I AI episode (Nov 30) walks through his late-2026 model bench and five AI video workflows using Claude, Gemini 4 Neon, Suno and HyperFrames. On Dec 1 he also posted a guide to communicating with executives in high-stakes situations.</div><div class="sig-connection">↳ Shows how practitioners use frontier models day to day. It has only a loose link to the Anthropic model news.</div>
+    </div>
+    <div class="sig-quiet-section">
+      <div class="sig-quiet-label">QUIET THIS PERIOD — 13 voices</div>
+      
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Leopold Aschenbrenner</span><span class="sig-handle">@leopoldasch</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Dan Wang</span><span class="sig-handle">@dkwang</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Nathan Benaich</span><span class="sig-handle">@nathanbenaich</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Stanley Druckenmiller</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Byrne Hobart</span><span class="sig-handle">@byrnehobart</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Michael Burry</span><span class="sig-handle">@michaeljburry</span></div>
+        </div>
+        <span class="sig-source-badge">SUBSTACK</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Paul Graham</span><span class="sig-handle">@paulg</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Benedict Evans</span><span class="sig-handle">@benedictevans</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">CJ Gustafson</span><span class="sig-handle">@cjgus</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Andrej Karpathy</span><span class="sig-handle">@karpathy</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Ilya Sutskever</span><span class="sig-handle">@ilyasut</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Noam Brown</span><span class="sig-handle">@noambrown</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">François Chollet</span><span class="sig-handle">@fchollet</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    </div>
+</div>
+
+<script>
+function showSection(id, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+function toggleStory(el) {
+  const p = el.dataset.priority;
+  if (el.classList.contains('expanded')) {
+    el.classList.remove('expanded', 'expanded-urgent', 'expanded-high', 'expanded-tracking');
+  } else {
+    el.classList.add('expanded', 'expanded-' + p);
+  }
+}
+function toggleSector(el)  { el.classList.toggle('expanded'); }
+function togglePattern(el) { el.classList.toggle('expanded'); }
+</script>
+</body>
+</html>
