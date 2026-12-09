@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-09",
   "signals": [
     {
       "name": "Leopold Aschenbrenner",
@@ -55,21 +55,21 @@
       "name": "Michael Burry",
       "handle": "@michaeljburry",
       "source": "substack",
-      "signal": "none",
-      "latest_title": "",
-      "url": "",
-      "summary": "",
-      "connection": ""
+      "signal": "light",
+      "latest_title": "Ranking of 60 stocks from the newsletter's first year (reported Dec 3)",
+      "url": "https://fourweekmba.com/michael-burry/",
+      "summary": "A secondhand report says Burry ranked 60 stocks from his Substack's first year. It puts Microsoft 2nd, Nvidia 44th and Palantir 55th. His Nov 25 portfolio update, which is outside the 7-day window, said his long allocation was the largest in some time.",
+      "connection": "The ranking puts Nvidia and Palantir near the bottom, which fits today's jitters over an Nvidia filing delay. Treat it with caution: the source is an aggregator and the chart is paywalled."
     },
     {
       "name": "Ben Thompson",
       "handle": "@stratechery",
       "source": "newsletter",
       "signal": "strong",
-      "latest_title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
-      "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
-      "summary": "Thompson argues AI-generated software will differ fundamentally from human-written software, and that the frontier labs' real market opportunity is in being first to deliver it. He also wrote on Nov 30 that agentic commerce is misunderstood: the value is a partner that solves problems and constructs carts, not the purchase itself, which he sees as Meta's big opportunity.",
-      "connection": "Ties to Anthropic's model news and the frontier labs' push into software. It also bears on how AI agents will reshape commerce and software markets."
+      "latest_title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "summary": "Thompson argues the Nvidia-Mellanox story is about trade-offs, which Nvidia's critics deny. On Dec 7 he wrote a cryptography primer covering elliptic-curve breakthroughs, AI and encryption, and how the NSA's privileged position is changing.",
+      "connection": "The Nvidia piece bears directly on today's Nvidia filing-delay report and the AI-trade jitters. The NSA and encryption piece touches defense, security and AI policy."
     },
     {
       "name": "Paul Graham",
@@ -95,16 +95,16 @@
       "name": "Packy McCormick",
       "handle": "@packym",
       "source": "substack",
-      "signal": "light",
-      "latest_title": "Weekly Dose of Optimism #221",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
-      "summary": "A weekly roundup of optimistic tech and science items: Riemann and quantum gravity, an Elonverse bonus, BAAJA, Hadrian SF, Capable and a pig kidney, plus extra doses.",
-      "connection": "Loosely connected through the applied tech and industry theme (Hadrian, advanced manufacturing). It has no direct link to today's top stories."
+      "signal": "strong",
+      "latest_title": "The Shape of Cars to Come",
+      "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+      "summary": "A co-written essay with TELO's Jason Marks on 140 years of auto winners and losers, and what they teach. Weekly Dose of Optimism #222 on Dec 4 covered CellGemma, Samsung River DC, Amazon Ergo and Euler.",
+      "connection": "The essay is about applied tech and industry shifts and has little direct link to today's macro headlines. The data-center and AI items in the optimism roundup tie loosely to the AI-infrastructure theme."
     },
     {
       "name": "CJ Gustafson",
       "handle": "@cjgus",
-      "source": "x",
+      "source": "substack",
       "signal": "none",
       "latest_title": "",
       "url": "",
@@ -116,10 +116,10 @@
       "handle": "@lennysan",
       "source": "newsletter",
       "signal": "light",
-      "latest_title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-      "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-      "summary": "Lenny's How I AI episode (Nov 30) walks through his late-2026 model bench and five AI video workflows using Claude, Gemini 4 Neon, Suno and HyperFrames. On Dec 1 he also posted a guide to communicating with executives in high-stakes situations.",
-      "connection": "Shows how practitioners use frontier models day to day. It has only a loose link to the Anthropic model news."
+      "latest_title": "How two basketball coaches built an AI assistant coach with Claude Code",
+      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "summary": "A How I AI episode (Dec 7) with the Hoopsalytics founders on turning box scores into game summaries, lineup recommendations and shooting reports. His Dec 8 piece introduces the Management Prism, nine sentences for assessing manager skills.",
+      "connection": "It is an applied-AI adoption example. It connects only loosely to today's policy and market stories, and a little to the Labor & Workforce area."
     },
     {
       "name": "Andrej Karpathy",
