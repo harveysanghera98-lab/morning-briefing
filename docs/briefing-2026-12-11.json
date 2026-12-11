@@ -1,0 +1,348 @@
+{
+  "top_stories": [
+    {
+      "priority": "high",
+      "headline": "Fed wraps final 2026 meeting under Chair Warsh after a September hike",
+      "one_liner": "The Fed's December 8-9 meeting was the first test of Warsh's leadership after a hike followed by a hold, but I couldn't retrieve the outcome.",
+      "detail": "Kiplinger's live page, last updated December 7, says the Fed's final meeting of 2026 ran December 8-9 under Chair Kevin Warsh. Previews say the Fed raised rates in September for the first time in three years, then held at 3.75%-4% in October. Coverage described a fragile stock rebound that a hawkish tone could disrupt.\n\nMy searches returned no dated report of the actual decision, the vote split, the dot plot or the market reaction. I'm not going to guess at any of them. Check the Federal Reserve's statement and a current wire wrap (Reuters, WSJ, FT) before acting on this.\n\nWhat to watch: the 2027 dot plot, any dissents, and how Treasury yields and the dollar behaved after the statement. Today's data releases and next week's inflation prints will show whether the market is pricing further hikes.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+        },
+        {
+          "name": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "US tightens Iran sanctions as Tehran dismisses the pressure",
+      "one_liner": "A Middle East war is still active, and Washington's sanctions push is not yet changing Iran's posture.",
+      "detail": "An FDD overnight brief dated December 8 reports that Iran's foreign ministry downplayed the impact of tightened US sanctions. It denied that economic pressure would give Washington more diplomatic leverage in ending the regional war.\n\nThe same brief carried a headline that Defense Secretary Hegseth drafted an order to halt Ukraine aid and pull troops from Europe if a government shutdown occurs. I could not retrieve the full text, so treat this as unconfirmed. If accurate, it would be a major shift for US posture in Europe.\n\nI could not independently confirm either item through Reuters, AP, FT or Al Jazeera. Watch for an Iran negotiation track, further sanctions designations, and any shutdown-related defense planning on Capitol Hill.",
+      "sector": "Geopolitics",
+      "sources": [
+        {
+          "name": "FDD Overnight Brief, Dec 8 2026",
+          "url": "https://www.fdd.org/overnight-brief/december-8-2026/"
+        },
+        {
+          "name": "FDD Overnight Brief, Dec 3 2026",
+          "url": "https://www.fdd.org/overnight-brief/december-3-2026/"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "US preemption push on state AI laws still unresolved in Congress",
+      "one_liner": "The White House wants federal preemption of state AI rules, and I found nothing newer than March on whether Congress will act.",
+      "detail": "In March 2026 the White House sent Congress a legislative framework urging a light-touch approach and preemption of state AI laws it considers burdensome. This followed a December 2025 executive order aimed at blocking state-level AI regulation. PBS and Axios covered the rollout.\n\nOn the EU side, late-2025 reporting said the Commission proposed delaying parts of the AI Act by about 16 months after industry complaints. I could not confirm later developments.\n\nWhat to watch: House Energy and Commerce and Senate Commerce action, any preemption language attached to year-end must-pass bills, and EU decisions on the AI Act delay.",
+      "sector": "AI Regulation & Governance",
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/white-house-urges-congress-to-take-a-light-touch-on-ai-regulations-in-new-legislative-blueprint"
+        },
+        {
+          "name": "Axios",
+          "url": "https://axios.com/2026/03/19/white-house-rollout-ai-framework"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": true,
+      "summary": "An unconfirmed FDD-reported item says Hegseth drafted an order to halt Ukraine aid and pull troops from Europe if a government shutdown occurs. Shutdown risk is a live issue in Washington."
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "No new developments found this week. The White House preemption framework from March and the EU AI Act delay proposal remain the reference points."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "Iran dismissed tightened US sanctions on December 8 while the Middle East war continues. Japan also flagged alertness after Chinese air patrols that China called a response to provocations."
+    },
+    {
+      "name": "China",
+      "has_news": true,
+      "summary": "China-Japan air patrol tensions were noted in the December 3 FDD brief. I found no fresh Taiwan or economic items."
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "The Fed met December 8-9 under Chair Warsh, after a September hike and an October hold at 3.75%-4%. I couldn't retrieve the outcome or market reaction."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": true,
+      "summary": "The reported draft order on Ukraine aid and European troop withdrawal is the main item. It is unverified."
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Fri 11",
+      "event": "Check the Fed's December 9 decision, statement and dot plot against primary sources (not retrieved).",
+      "tag": "data"
+    },
+    {
+      "day": "Fri 11",
+      "event": "Watch for US government shutdown or funding developments tied to the reported Pentagon contingency planning (date not confirmed).",
+      "tag": "policy"
+    },
+    {
+      "day": "Mon 14",
+      "event": "Iran sanctions and war diplomacy: watch for new Treasury designations or talks (no confirmed schedule).",
+      "tag": "critical"
+    },
+    {
+      "day": "Tue 15",
+      "event": "Watch for US inflation and retail data releases (dates not verified).",
+      "tag": "data"
+    },
+    {
+      "day": "Wed 16",
+      "event": "Watch for year-end central bank decisions in Europe and the UK (dates not verified).",
+      "tag": "data"
+    },
+    {
+      "day": "Thu 17",
+      "event": "Watch for congressional action on year-end AI preemption language (unconfirmed).",
+      "tag": "policy"
+    }
+  ],
+  "deep_dive": null,
+  "pattern_watch": [
+    {
+      "title": "Warsh's Fed Is Pricing the Wrong Risk",
+      "subtitle": "Speculative: a Washington shutdown plus a hawkish Fed is a bond-market problem, not a stock-market one",
+      "categories": [
+        "Markets",
+        "US Policy & Power"
+      ],
+      "content": "Speculative. The Fed met December 8-9 under Kevin Warsh, after a September hike and an October hold at 3.75%-4%. I do not know what the statement said, so do not act on any read of it until you have the actual text. The setup is what matters: a central bank that just tightened once is sitting next to a fiscal fight that could delay federal data releases and add uncertainty to Treasury auctions.\n\nMy bold take is that the market treats shutdown risk as a Capitol Hill story when it is really a rates story. If Warsh's Fed leans hawkish while Washington stalls, long yields have the easier path up, and the fragile stock rebound the coverage described is the first casualty. Watch whether the 10-year yield and the dollar rise together after the statement. A dollar rally with rising yields would mean the market is pricing a Fed that will not blink for a political standoff.\n\nThe contrarian version: Warsh has every reason to avoid a second hike into a slowdown, and a shutdown gives him a convenient excuse to wait. If that is right, the hawkish scare is overpriced and long-duration assets are the trade. I would rather be wrong on that than right with the consensus."
+    },
+    {
+      "title": "Hegseth's Europe Order Is Aimed at Beijing",
+      "subtitle": "Speculative: a draft order to cut Ukraine aid and pull European troops would be read most closely in Tokyo and Beijing",
+      "categories": [
+        "Defense & Security",
+        "China",
+        "Geopolitics"
+      ],
+      "content": "Speculative, and built on an unverified item. The FDD overnight brief reported that Defense Secretary Hegseth drafted an order to halt Ukraine aid and pull troops from Europe if a government shutdown occurs. I could not confirm it through a wire service, so treat it as a rumor until it is sourced. Separately, Iran's foreign ministry dismissed the latest US sanctions on December 8 while the regional war continues, and Japan has flagged alertness after Chinese air patrols.\n\nMy bold take: Washington is trying to run deterrence on three fronts at once, the Gulf, Europe and the Pacific, and the Europe signal matters more in Beijing than in Kyiv. If a shutdown-linked withdrawal from Europe is real, Beijing reads it as evidence that American commitments are conditional on Congress's calendar. Tokyo reads the same signal and begins hedging its own defense spending. The likely result is more Japanese rearmament and more Chinese probing of the first island chain, not a quieter region.\n\nOn Iran, sanctions that Tehran shrugs off usually mean the pressure is being absorbed by someone else. The pressure valve is most likely Chinese purchasing through informal channels, which would tie the Iran file directly to the US-China relationship. That is a guess, and it is the kind of link that should be checked against shipping and customs data before anyone builds a thesis on it."
+    },
+    {
+      "title": "The EU Delay Hands Frontier Labs a Window",
+      "subtitle": "Speculative: federal preemption may never pass, but the White House and an EU delay together buy the largest labs about a year",
+      "categories": [
+        "AI Regulation & Governance",
+        "Frontier Tech / AI",
+        "Markets"
+      ],
+      "content": "Speculative. The White House sent Congress a framework in March 2026 urging a light-touch approach and preemption of state AI laws, following a December 2025 executive order aimed at blocking state rules. Late-2025 reporting said the European Commission proposed delaying parts of the AI Act by about 16 months after industry complaints. I found nothing newer on either track, so treat both as the last known positions rather than current status.\n\nMy bold take: Congress will not pass clean federal preemption this year. Preemption will happen in practice through executive pressure and litigation against states, and that favors the largest labs, which have the legal budgets to fight state regimes and the lobbying reach to shape any federal text. OpenAI, Anthropic and Google are the obvious beneficiaries. If the EU delay holds, the compliance clock slips past the point where the first wave of frontier deployments would have been constrained, and that is a real competitive gift to incumbents over smaller rivals.\n\nThe second-order bet is on compute. A regulatory window favors whoever sells the most training and inference capacity during it, and that is Nvidia above all. If the window closes early, because a state law survives court challenge or Brussels reverses the delay, the trade reverses fast. Watch the year-end must-pass bills for preemption language and the Commission's next AI Act decisions."
+    },
+    {
+      "title": "The Gulf War Is the Fed's Inflation Problem",
+      "subtitle": "Speculative: an oil shock that Tehran can ride out could make the Warsh Fed's hawkish option real, or give it a reason to look through the spike",
+      "categories": [
+        "Geopolitics",
+        "Energy",
+        "Markets"
+      ],
+      "content": "Speculative, and the energy link is my inference, not reported. The Energy sector had no news this week, so nothing in the briefing confirms oil or gas prices moved. The chain I am proposing runs from the Iran war and the sanctions dispute, through energy costs, into the inflation prints the Fed will weigh against its 3.75%-4% range and its September hike.\n\nMy bold take: the Warsh Fed will look through an oil shock. A chair who wants to be seen as credible will call a war-driven energy spike a supply shock, not a demand problem, and will avoid a second hike that punishes the consumer for a price set in the Gulf. That is the opposite of the hawkish consensus, and it would be wrong if the Fed's own inflation expectations begin to drift, which is the test to watch.\n\nThe cleaner trade is on the spread. If oil stays elevated while Washington tightens sanctions and Tehran refuses to negotiate, the market should price a higher inflation floor and a steeper curve. Watch breakevens and the front end of the Treasury curve after the next inflation print. If breakevens rise and the front end does not, the market has already decided the Fed will look through the shock, and the hawkish scare was never going to last."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "substack",
+      "signal": "light",
+      "latest_title": "Ranking of 60 stocks from the newsletter's first year (reported Dec 3)",
+      "url": "https://fourweekmba.com/michael-burry/",
+      "summary": "A secondhand report says Burry ranked 60 stocks from his Substack's first year. It puts Microsoft 2nd, Nvidia 44th and Palantir 55th. His Nov 25 portfolio update, which is outside the 7-day window, said his long allocation was the largest in some time.",
+      "connection": "The ranking puts Nvidia and Palantir near the bottom, which fits today's jitters over an Nvidia filing delay. Treat it with caution: the source is an aggregator and the chart is paywalled."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "summary": "Thompson argues the Nvidia-Mellanox story is about trade-offs, which Nvidia's critics deny. On Dec 7 he wrote a cryptography primer covering elliptic-curve breakthroughs, AI and encryption, and how the NSA's privileged position is changing.",
+      "connection": "The Nvidia piece bears directly on today's Nvidia filing-delay report and the AI-trade jitters. The NSA and encryption piece touches defense, security and AI policy."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "substack",
+      "signal": "strong",
+      "latest_title": "The Shape of Cars to Come",
+      "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+      "summary": "A co-written essay with TELO's Jason Marks on 140 years of auto winners and losers, and what they teach. Weekly Dose of Optimism #222 on Dec 4 covered CellGemma, Samsung River DC, Amazon Ergo and Euler.",
+      "connection": "The essay is about applied tech and industry shifts and has little direct link to today's macro headlines. The data-center and AI items in the optimism roundup tie loosely to the AI-infrastructure theme."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "substack",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "How two basketball coaches built an AI assistant coach with Claude Code",
+      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "summary": "A How I AI episode (Dec 7) with the Hoopsalytics founders on turning box scores into game summaries, lineup recommendations and shooting reports. His Dec 8 piece introduces the Management Prism, nine sentences for assessing manager skills.",
+      "connection": "It is an applied-AI adoption example. It connects only loosely to today's policy and market stories, and a little to the Labor & Workforce area."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}
