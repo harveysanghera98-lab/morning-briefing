@@ -1,0 +1,381 @@
+{
+  "top_stories": [
+    {
+      "priority": "urgent",
+      "headline": "Fed hikes again as AI jitters hit chip stocks",
+      "one_liner": "A second rate hike this year and a roughly 3% one-day drop in the S&P 500 and Nasdaq 100 mark a turn in risk appetite.",
+      "detail": "The Fed raised rates by a quarter point on Wednesday, Dec 9, at its final meeting of 2026. This is its second hike this year. Its projections point to two more hikes in 2027. Bloomberg's wrap for that day said stocks fell on Fed bets and AI jitters.\n\nOn Thursday, Dec 10, Bloomberg reported stocks plunging and bonds rallying on AI concerns. Per search summaries, the S&P 500 and Nasdaq 100 each fell about 3%, with chip stocks hit hardest. The cause of the AI concerns was not clear from the snippets I retrieved. Friday brought a partial rebound: the Nasdaq Composite rose 1.1% and the S&P 500 added 0.3%. The Dow slipped 0.3%. The S&P 500 is up only about 3% for 2026.\n\nFriday's move was helped by a sharp fall in oil on hopes of a Middle East resolution. That eased inflation fears, and Treasury yields and the dollar fell. Perspectives may diverge on whether the AI selloff is a valuation reset or a funding and demand scare. I could not verify how individual outlets framed it.\n\nWatch whether chips stabilise early next week. Also watch whether the oil decline holds and what it does to the Fed's 2027 path.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "Bloomberg (Dec 10 wrap)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "name": "Bloomberg (Dec 9 wrap)",
+          "url": "https://bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates"
+        },
+        {
+          "name": "CNBC (Fed decision live)",
+          "url": "https://cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        },
+        {
+          "name": "QUE.com (weekly recap)",
+          "url": "https://que.com/chips-bounced-oil-sank-and-the-week-still-hurt-investors-end-a-brutal-week-asking-what-comes-next/"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Oil plunges on Middle East resolution hopes",
+      "one_liner": "Falling crude is easing the inflation pressure created by the Iran war and the Hormuz disruption.",
+      "detail": "Oil fell sharply on Friday, Dec 11, on hopes of a resolution to the Middle East conflict. Airline stocks rallied as jet fuel concerns eased. WTI was near $82.68 on Dec 9. Earlier in the autumn Brent had traded above $110.\n\nThe diplomatic picture is murky. Coverage retrieved describes a fragile, partly broken US-Iran ceasefire. Iran has accused the US of a grave violation, and Trump has said the ceasefire is on massive life support. Iran's security leadership has said Hormuz stays closed until its conditions are met. Pakistan is mediating, and Iran has reportedly offered a new deal through those mediators. Several of these pages carried unclear dates, so I could not confirm which developments happened this week.\n\nThe oil move matters for the Fed. A durable decline would ease the case for further hikes, while a collapse of talks would reverse it. Watch for confirmation of any deal text and for Hormuz shipping data.",
+      "sector": "Geopolitics",
+      "sources": [
+        {
+          "name": "QUE.com (weekly recap)",
+          "url": "https://que.com/chips-bounced-oil-sank-and-the-week-still-hurt-investors-end-a-brutal-week-asking-what-comes-next/"
+        },
+        {
+          "name": "NBC News Iran war coverage",
+          "url": "https://www.nbcnews.com/world/iran-war"
+        },
+        {
+          "name": "CBS News live updates",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "State AI law preemption order: one-year mark",
+      "one_liner": "Trump's Dec 11, 2025 order on state AI laws is the baseline for federal-state AI governance fights.",
+      "detail": "Executive Order 14365, signed Dec 11, 2025, created a DOJ AI Litigation Task Force to challenge state AI laws. It also directed the White House AI czar and OSTP to recommend federal preemption legislation. Congress had declined to include preemption in the FY2026 NDAA.\n\nMy searches did not surface any 2026 reporting on the order's outcomes, such as court rulings, Commerce reviews or bills. Treat this as background. Check for current litigation and legislative status.",
+      "sector": "AI Regulation & Governance",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/tech/tech-news/trump-signs-executive-order-seeking-ban-state-laws-ai-rcna248741"
+        },
+        {
+          "name": "Skadden",
+          "url": "https://www.skadden.com/insights/publications/2025/12/white-house-launches-national-framework"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "AI concerns drove a sharp chip-led selloff on Dec 10. Nvidia's Vera CPU is reported in full production, with Anthropic and OpenAI named as early users. I could not verify details of this week's specific triggers."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "No new 2026 developments were found. The Dec 2025 federal order preempting state AI laws remains the reference point."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "The US-Iran ceasefire is fragile and contested, with Hormuz still a flashpoint. Pakistan is mediating, and Friday's oil drop reflected hopes of a resolution."
+    },
+    {
+      "name": "China",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "The Fed hiked 25bp on Dec 9 and signalled two more hikes in 2027. Stocks fell about 3% on Dec 10 and partly rebounded on Dec 11. Oil, yields and the dollar fell on Friday."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": true,
+      "summary": "Oil dropped sharply on Friday on Middle East de-escalation hopes. WTI was around $83 earlier in the week."
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Mon 14",
+      "event": "Market reaction to last week's AI/chip selloff and oil drop (no verified scheduled release)",
+      "tag": "data"
+    },
+    {
+      "day": "Mon 14",
+      "event": "Iran ceasefire and Pakistan-mediated talks: watch for deal text (unverified)",
+      "tag": "critical"
+    },
+    {
+      "day": "Tue 15",
+      "event": "US retail sales and other mid-month data (date unverified)",
+      "tag": "data"
+    },
+    {
+      "day": "Wed 16",
+      "event": "Flash PMIs and other data (date unverified)",
+      "tag": "data"
+    },
+    {
+      "day": "Thu 17",
+      "event": "Bank of England and ECB decisions are typically scheduled this week (dates unverified)",
+      "tag": "policy"
+    },
+    {
+      "day": "Fri 18",
+      "event": "Bank of Japan decision possible, plus quad witching options expiry (dates unverified)",
+      "tag": "other"
+    }
+  ],
+  "deep_dive": {
+    "topic": "Eisenkot Replaces Netanyahu With a Minority Government",
+    "headline": "Eisenkot Takes Power in Israel, but on Borrowed Votes and Borrowed Time",
+    "standfirst": "Gadi Eisenkot ended Netanyahu's tenure this week with a minority coalition that survives only on Arab-party abstentions, and he has pledged continuity on Iran and Gaza.",
+    "body": "On Thursday, December 10, the Knesset approved Gadi Eisenkot's government, making the former military chief of staff Israel's prime minister and ending Benjamin Netanyahu's long hold on the office. Reports differ on the details. NBC cited a 58-50 vote. UPI described an all-Jewish coalition of about 54 seats that crossed the 61-vote threshold with help from Arab parties that backed it or abstained. The outlets agree on the main point: the government rests on a thin base. Netanyahu said he would work to bring it down \"sooner than you think.\"\n\nThe background is a campaign Eisenkot built around undoing Netanyahu's legacy. That meant restoring institutional norms, repairing the relationship with the security establishment, and ending the sense of permanent emergency politics. He is a centre-right figure whose son was killed in Gaza, and he has long argued that the war needed a defined endpoint and a plan for the day after. His Yashar party emerged from November's election as the largest force in an anti-Netanyahu bloc but without a majority. Al Jazeera, Euronews and Israeli outlets described a minority \"emergency government\" of roughly 47 seats across four parties, including Lieberman's Yisrael Beiteinu and Golan's Democrats. It needs the Arab parties, Ra'am and the Joint List, to vote with it or abstain. Later reporting said he had struck a deal to bring in the ultra-Orthodox United Torah Judaism party, which would change the arithmetic. I could not fully reconcile these accounts, so the exact seat count is uncertain.\n\nThat structure is the central tension. Supporters say it is a pragmatic route out of a stalemate. It gets Israel a functioning government after years of paralysis and shows that a coalition can form without the far right. Critics, led by Likud, say it is controlled by \"enemies of the state\" and lacks legitimacy because it depends on Arab votes. Naftali Bennett has said he will not back a coalition that the Joint List supports. Some analysts also point to friction over the Joint List's refusal to call Hamas a terrorist organization. Others argue that Arab parties tacitly supporting a government is a normal part of parliamentary politics that Israel has resisted for decades.\n\nOn policy, the change may be smaller than the headlines suggest. Eisenkot has pledged to defeat Hamas within 18 months and opposes withdrawing from Gaza unless Hamas disarms. On Iran he has said he sees no imminent need to restart US-Israeli strikes, which Netanyahu had lobbied for. He has also kept a tough posture, and his party has said he is open to attacking Iran. Defence Minister Israel Katz accused him of rushing to announce the government to head off a joint Israeli-American attack. That charge is partisan, but it shows that Iran decisions could come in his first days. Washington is a second pressure point. Trump called to congratulate him, and Eisenkot must show the White House he is a reliable partner without Netanyahu's personal rapport with it.\n\nReasonable observers disagree about how long this lasts. One view is that minority governments rarely survive contested budgets, and Netanyahu's opposition will test every vote. The other is that fear of another election, and of Netanyahu returning, will hold the coalition together. Eisenkot has said he will seek new elections if he cannot broaden the coalition.\n\nThe first things to watch are whether the ultra-Orthodox deal holds and what it costs, since the price is likely a concession on military conscription that secular partners may resist. Next comes the 2027 budget. Under Israeli law, a government that fails to pass a budget by the deadline falls automatically, and that gives the first hard test within months. Third is Iran. Any US or Israeli move to resume strikes will show how much Eisenkot really differs from Netanyahu on security. Finally, watch the Gaza disarmament talks and the war's 18-month clock, which Eisenkot has set for himself.",
+    "why_today": "Israel's new prime minister took office on Thursday, so this weekend is the first chance to assess how fragile his minority government is and what it means for Iran and Gaza.",
+    "sources": [
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331"
+      },
+      {
+        "name": "UPI",
+        "url": "https://www.upi.com/Top_News/World-News/2026/12/10/knesset-vote-for-new-coaltion-government/2701796894290"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice"
+      },
+      {
+        "name": "Euronews",
+        "url": "https://euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government"
+      },
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+      }
+    ]
+  },
+  "pattern_watch": [
+    {
+      "title": "The Oil Rally Is a Rate Trap, Not Relief",
+      "subtitle": "Cheap crude gives the Fed cover to keep hiking into an AI capex cycle that runs on power",
+      "categories": [
+        "Energy",
+        "Markets",
+        "Frontier Tech / AI",
+        "Geopolitics"
+      ],
+      "content": "Speculative: the market is reading Friday's oil drop as good news for risk. My read is that it is the opposite. Crude falling on Hormuz hopes lowers the headline inflation print the Fed is reacting to, which gives Powell's successor's committee room to keep the 2027 path of two more hikes without looking reckless. Higher rates are the one force that reprices data-centre debt faster than anything in the AI story. The neoclouds and the leveraged builders behind the Nvidia supply chain are the marginal buyers of chips, and they fund themselves on credit that just got more expensive.\n\nThe Dec 10 selloff, with chips down about 3% and the Nasdaq 100 with them, looks more like a financing scare than a demand scare. The Nvidia Vera CPU reportedly shipping to Anthropic and OpenAI is a demand signal that the market is ignoring because the funding signal is louder. If that is right, the tell to watch is not the Vera headlines but whether hyperscaler bond spreads widen while oil stays low. A durable Hormuz deal would be bearish for this thesis in the short run because it would take the inflation excuse away and push the Fed toward cuts, which would relieve the financing pressure. The trade is that the AI selloff is a rates problem wearing a chip costume.\n\nThe contrarian bet: buy the chip dip only after you see credit spreads on AI-linked issuance start to tighten, not on the first rebound. Friday's partial bounce, with the Nasdaq Composite up 1.1%, is exactly the kind of move that fools people who are watching the wrong instrument."
+    },
+    {
+      "title": "Preemption Will Lose in Court, and the DOJ Task Force Is Leverage, Not Litigation",
+      "subtitle": "One year after EO 14365, the federal preemption push is a bargaining chip for frontier labs, not a legal strategy",
+      "categories": [
+        "AI Regulation & Governance",
+        "Frontier Tech / AI",
+        "US Policy & Power"
+      ],
+      "content": "Speculative, and I could not find 2026 reporting on the order's outcomes, so treat the premise as a hypothesis to test. My take is that the DOJ AI Litigation Task Force created by the December 11, 2025 order was never designed to win a sweeping constitutional case against state AI laws. Preemption by executive order has weak legal footing, and Congress already declined to put preemption into the FY2026 NDAA. The task force's real function is to make state AI rules expensive and uncertain enough that companies such as Anthropic and OpenAI can argue for a single federal standard on their terms.\n\nThe pattern to watch is who files, who settles, and who lobbies for the federal bill the order told the White House AI czar and OSTP to recommend. If the Task Force's first moves target narrow state laws in places like California or Colorado and then go quiet, that is evidence the goal was a negotiating position. If it is pursuing a broad challenge that reaches frontier model developers, the thesis is wrong and I would revise hard toward a genuine legal fight.\n\nThe overlooked link is with the chip story. Labs that lean on federal preemption to avoid state liability are the same labs whose compute buying is now sensitive to rates and to the Nvidia-led selloff. A regulatory regime that shields them from state rules while they carry heavy debt-funded capex shifts the risk onto taxpayers and pension funds. That is the bet I would want a sharper analyst to test."
+    },
+    {
+      "title": "Pakistan Is Brokering a Hormuz Deal Where China Holds the Real Cards",
+      "subtitle": "The mediator's role may be a proxy channel that gives Beijing leverage over the Strait without a seat at the table",
+      "categories": [
+        "Geopolitics",
+        "China",
+        "Energy",
+        "Defense & Security"
+      ],
+      "content": "Speculative: the Pakistan-mediated channel for US-Iran talks is being described as a neutral back-door, but Pakistan's strategic dependence on Chinese financing and the CPEC corridor makes it a poor neutral. My hypothesis is that Beijing is the actual guarantor of any Hormuz arrangement, because China is the largest buyer of Iranian crude and Iran's leadership has said Hormuz stays closed until its conditions are met. A deal that reopens the strait would be one Beijing can quietly bless and one Washington cannot easily veto without looking like it wants the war to continue.\n\nThe defence angle is the part I would bet on. Any reopening of Hormuz shifts the US Navy's escort burden and the Gulf basing calculus, and it reduces the leverage the Pentagon gained from the crisis. If a ceasefire holds and oil stays in the low $80s WTI range seen this week, the policy argument for expanded forward deployment weakens in Congress, and China gets a window to present itself as the stabiliser. Iran has offered a new deal through the mediators, and the terms will matter more than the signatories.\n\nWhat would break this read: a signed text that names no Chinese role, or Pakistan losing its mediator status to Qatar or Oman. I would expect the first clear signal within weeks, and the Energy desk should watch Hormuz tanker data more closely than diplomatic statements, since the statements have been unreliable and some of the dates in coverage are unclear."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "substack",
+      "signal": "light",
+      "latest_title": "Ranking of 60 stocks from the newsletter's first year (reported Dec 3)",
+      "url": "https://fourweekmba.com/michael-burry/",
+      "summary": "A secondhand report says Burry ranked 60 stocks from his Substack's first year. It puts Microsoft 2nd, Nvidia 44th and Palantir 55th. His Nov 25 portfolio update, which is outside the 7-day window, said his long allocation was the largest in some time.",
+      "connection": "The ranking puts Nvidia and Palantir near the bottom, which fits today's jitters over an Nvidia filing delay. Treat it with caution: the source is an aggregator and the chart is paywalled."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "summary": "Thompson argues the Nvidia-Mellanox story is about trade-offs, which Nvidia's critics deny. On Dec 7 he wrote a cryptography primer covering elliptic-curve breakthroughs, AI and encryption, and how the NSA's privileged position is changing.",
+      "connection": "The Nvidia piece bears directly on today's Nvidia filing-delay report and the AI-trade jitters. The NSA and encryption piece touches defense, security and AI policy."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "substack",
+      "signal": "strong",
+      "latest_title": "The Shape of Cars to Come",
+      "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+      "summary": "A co-written essay with TELO's Jason Marks on 140 years of auto winners and losers, and what they teach. Weekly Dose of Optimism #222 on Dec 4 covered CellGemma, Samsung River DC, Amazon Ergo and Euler.",
+      "connection": "The essay is about applied tech and industry shifts and has little direct link to today's macro headlines. The data-center and AI items in the optimism roundup tie loosely to the AI-infrastructure theme."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "substack",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "How two basketball coaches built an AI assistant coach with Claude Code",
+      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "summary": "A How I AI episode (Dec 7) with the Hoopsalytics founders on turning box scores into game summaries, lineup recommendations and shooting reports. His Dec 8 piece introduces the Management Prism, nine sentences for assessing manager skills.",
+      "connection": "It is an applied-AI adoption example. It connects only loosely to today's policy and market stories, and a little to the Labor & Workforce area."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}

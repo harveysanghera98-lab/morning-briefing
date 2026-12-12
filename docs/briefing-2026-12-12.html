@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Briefing — Saturday, December 12, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 0 24px 80px;
+    color: #111827; background: #fff; line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Header ─────────────────────────────────────────────── */
+  .header { padding-top: 40px; margin-bottom: 32px; }
+  .header-label {
+    font-size: 10px; font-weight: 600; letter-spacing: 0.12em;
+    color: #9CA3AF; text-transform: uppercase; margin-bottom: 8px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .header h1 {
+    font-size: 30px; font-weight: 700; color: #111827;
+    font-family: 'Source Serif 4', Georgia, serif;
+    line-height: 1.2; margin-bottom: 14px;
+  }
+  .status-bar {
+    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  .status-urgent {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; font-weight: 600; color: #DC2626;
+    background: #FEE2E2; padding: 4px 12px; border-radius: 4px;
+  }
+  .pulse-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: #DC2626;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+  .status-count { font-size: 12px; color: #6B7280; }
+
+  /* ── Tabs ────────────────────────────────────────────────── */
+  .tabs {
+    display: flex; gap: 2px; border-bottom: 1px solid #E5E7EB;
+    margin-bottom: 28px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  }
+  .tab {
+    padding: 10px 16px; font-size: 13px; font-weight: 500; color: #6B7280;
+    background: none; border: none; border-bottom: 2px solid transparent;
+    cursor: pointer; font-family: inherit; margin-bottom: -1px;
+    white-space: nowrap; transition: color 0.15s ease;
+  }
+  .tab:hover { color: #374151; }
+  .tab.active { font-weight: 700; color: #111827; border-bottom-color: #111827; }
+  .arc-nav-link {
+    margin-left: auto; padding: 9px 0 9px 12px;
+    font-size: 12px; color: #6B7280; text-decoration: none;
+    white-space: nowrap; display: flex; align-items: center; gap: 5px;
+    flex-shrink: 0; transition: color 0.15s ease;
+  }
+  .arc-nav-link:hover { color: #374151; }
+  .arc-nav-link svg { width: 13px; height: 13px; }
+  .section { display: none; }
+  .section.active { display: block; }
+  .hint { font-size: 13px; color: #6B7280; margin-bottom: 20px; }
+
+  /* ── Story cards ─────────────────────────────────────────── */
+  .story {
+    border: 1.5px solid #D1D5DB; border-radius: 10px;
+    padding: 20px 24px; margin-bottom: 16px;
+    cursor: pointer; background: #FAFAFA;
+    transition: border-color 0.2s ease, background 0.2s ease;
+    overflow: hidden;
+  }
+  .story:hover { border-color: #9CA3AF; }
+  .story.expanded-urgent  { background: #FEF2F2; border-color: #DC2626; }
+  .story.expanded-high    { background: #FFFBEB; border-color: #D97706; }
+  .story.expanded-tracking{ background: #F9FAFB; border-color: #6B7280; }
+  .story-top { display: flex; align-items: flex-start; gap: 16px; }
+  .story-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    margin-top: 13px; flex-shrink: 0;
+  }
+  .dot-urgent   { background: #DC2626; }
+  .dot-high     { background: #D97706; }
+  .dot-tracking { background: #6B7280; }
+  .story-content { flex: 1; min-width: 0; }
+  .story-meta {
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 8px; flex-wrap: wrap;
+  }
+  .priority-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.08em;
+    padding: 2px 8px; border-radius: 3px; text-transform: uppercase;
+  }
+  .tag-urgent   { color: #991B1B; background: #FEE2E2; border: 1px solid #FECACA; }
+  .tag-high     { color: #92400E; background: #FEF3C7; border: 1px solid #FDE68A; }
+  .tag-tracking { color: #374151; background: #F3F4F6; border: 1px solid #D1D5DB; }
+  .sector-label {
+    font-size: 9px; font-weight: 500; color: #9CA3AF;
+    letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  .story h3 {
+    font-size: 17px; font-weight: 700; color: #111827;
+    margin: 0 0 6px; line-height: 1.3;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .story .one-liner { font-size: 13.5px; color: #4B5563; line-height: 1.5; }
+  .chevron {
+    font-size: 18px; color: #9CA3AF; margin-top: 8px; flex-shrink: 0;
+    transition: transform 0.25s ease;
+  }
+  .story.expanded .chevron { transform: rotate(180deg); }
+  .story-detail {
+    max-height: 0; overflow: hidden; transition: max-height 0.5s ease;
+  }
+  .story.expanded .story-detail { max-height: 3000px; }
+  .story-detail-inner {
+    margin-top: 20px; padding-top: 18px;
+    border-top: 1px solid rgba(0,0,0,0.07);
+  }
+  .story-detail p {
+    font-size: 14px; color: #1F2937; line-height: 1.8;
+    margin-bottom: 16px; padding-left: 24px;
+  }
+  .story-detail p:last-child { margin-bottom: 4px; }
+
+  /* ── Sector items ────────────────────────────────────────── */
+  .sector-item {
+    padding: 14px 18px; border-radius: 8px; cursor: pointer;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+    transition: border-color 0.2s ease, background 0.2s ease;
+    margin-bottom: 8px;
+  }
+  .sector-item:hover { border-color: #9CA3AF; background: #F9FAFB; }
+  .sector-item.expanded { background: #EFF6FF; border-color: #3B82F6; }
+  .sector-top { display: flex; align-items: center; gap: 14px; }
+  .sector-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+  .sector-dot.active { background: #10B981; }
+  .sector-dot.quiet  { background: transparent; border: 1.5px solid #D1D5DB; }
+  .sector-name { font-size: 13.5px; font-weight: 600; color: #1F2937; }
+  .sector-summary {
+    font-size: 13.5px; color: #374151; line-height: 1.75;
+    margin: 12px 0 2px 23px; display: none;
+  }
+  .sector-item.expanded .sector-summary { display: block; }
+
+  /* ── Week ahead ──────────────────────────────────────────── */
+  .week-item {
+    display: flex; align-items: center; gap: 20px;
+    padding: 14px 20px; border-radius: 8px; margin-bottom: 8px;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+  }
+  .week-item.critical { background: #FEF2F2; border-color: #FECACA; }
+  .week-day {
+    font-size: 12px; font-weight: 700; color: #374151;
+    font-family: 'JetBrains Mono', monospace; min-width: 72px; flex-shrink: 0;
+  }
+  .week-event { font-size: 13.5px; color: #1F2937; flex: 1; line-height: 1.4; }
+  .week-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.06em;
+    padding: 3px 10px; border-radius: 3px; text-transform: uppercase; flex-shrink: 0;
+  }
+
+  /* ── Pattern cards ───────────────────────────────────────── */
+  .pattern {
+    padding: 22px 26px; border-radius: 10px; cursor: pointer;
+    background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+    border: 1px solid #334155; margin-bottom: 16px;
+    transition: border-color 0.2s ease; overflow: hidden;
+  }
+  .pattern:hover { border-color: #475569; }
+  .pattern.expanded { border-color: #64748B; }
+  .pattern-top {
+    display: flex; align-items: flex-start;
+    justify-content: space-between; gap: 16px;
+  }
+  .pattern-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.12em;
+    color: #94A3B8; margin-bottom: 8px; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .pattern h3 {
+    font-size: 18px; font-weight: 700; margin: 0 0 6px;
+    font-family: 'Source Serif 4', Georgia, serif; color: #F1F5F9;
+  }
+  .pattern .subtitle {
+    font-size: 13.5px; color: #94A3B8; font-weight: 500;
+    margin-bottom: 10px; line-height: 1.5;
+  }
+  .pattern-cats { display: flex; gap: 6px; flex-wrap: wrap; }
+  .pattern-cat {
+    font-size: 9px; font-weight: 600; letter-spacing: 0.04em;
+    color: #CBD5E1; background: #334155; padding: 2px 8px; border-radius: 3px;
+  }
+  .pattern .chevron { color: #64748B; flex-shrink: 0; }
+  .pattern.expanded .chevron { transform: rotate(180deg); }
+  .pattern-detail {
+    max-height: 0; overflow: hidden; transition: max-height 0.5s ease;
+  }
+  .pattern.expanded .pattern-detail { max-height: 2000px; }
+  .pattern-detail-inner {
+    margin-top: 18px; border-top: 1px solid #1E293B; padding-top: 18px;
+  }
+  .pattern-detail p {
+    font-size: 14px; color: #CBD5E1; line-height: 1.8; margin-bottom: 16px;
+  }
+  .pattern-detail p:last-child { margin-bottom: 4px; }
+
+  /* ── Deep Dive ───────────────────────────────────────────── */
+  .deep-dive { padding: 4px 0 0; }
+  .deep-dive-kicker {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
+    color: #6366F1; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; margin-bottom: 16px;
+  }
+  .deep-dive-kicker-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: #6366F1;
+  }
+  .deep-dive h2 {
+    font-size: 26px; font-weight: 700; color: #111827; line-height: 1.25;
+    font-family: 'Source Serif 4', Georgia, serif; margin-bottom: 14px;
+  }
+  .deep-dive .standfirst {
+    font-size: 16px; color: #374151; line-height: 1.6; font-weight: 500;
+    margin-bottom: 24px; padding-bottom: 24px;
+    border-bottom: 1px solid #E5E7EB;
+  }
+  .deep-dive-why {
+    font-size: 12.5px; color: #6B7280; font-style: italic;
+    margin-bottom: 28px; padding: 12px 16px;
+    background: #F5F3FF; border-left: 3px solid #6366F1;
+    border-radius: 0 6px 6px 0; line-height: 1.5;
+  }
+  .deep-dive .body p {
+    font-size: 15.5px; color: #1F2937; line-height: 1.85; margin-bottom: 22px;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .deep-dive .body p:last-child { margin-bottom: 0; }
+
+  /* ── Signal Scan ─────────────────────────────────────────── */
+  .sig-card {
+    padding: 14px 18px; border-radius: 8px; margin-bottom: 8px;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+    transition: border-color 0.15s ease;
+  }
+  .sig-card:not(.sig-quiet):hover { border-color: #D1D5DB; }
+  .sig-quiet { opacity: 0.45; }
+  .sig-header {
+    display: flex; align-items: center;
+    justify-content: space-between; margin-bottom: 7px;
+  }
+  .sig-left { display: flex; align-items: center; gap: 10px; }
+  .sig-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .sig-strong { background: #10B981; }
+  .sig-light  { background: #F59E0B; }
+  .sig-none   { background: #D1D5DB; }
+  .sig-name {
+    font-size: 13.5px; font-weight: 700; color: #111827; margin-right: 5px;
+  }
+  .sig-handle {
+    font-size: 11px; color: #9CA3AF;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .sig-source-badge {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.08em;
+    color: #6B7280; background: #F3F4F6; border: 1px solid #E5E7EB;
+    padding: 2px 7px; border-radius: 3px; text-transform: uppercase;
+  }
+  .sig-title {
+    display: block; font-size: 13.5px; font-weight: 600; color: #111827;
+    text-decoration: none; margin-bottom: 5px; line-height: 1.35;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .sig-title:hover { color: #3B82F6; }
+  .sig-summary {
+    font-size: 13px; color: #374151; line-height: 1.65; margin-bottom: 5px;
+  }
+  .sig-connection { font-size: 12px; color: #6366F1; font-style: italic; }
+  .sig-quiet-section { margin-top: 20px; }
+  .sig-quiet-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.10em;
+    color: #D1D5DB; text-transform: uppercase; margin-bottom: 8px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* ── Sources ─────────────────────────────────────────────── */
+  .story-sources, .deep-dive-sources {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 16px; padding-top: 14px;
+    border-top: 1px solid rgba(0,0,0,0.06);
+  }
+  .deep-dive-sources { margin-top: 28px; padding-top: 22px; border-top: 1px solid #E5E7EB; }
+  .sources-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.10em;
+    color: #9CA3AF; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; flex-shrink: 0;
+  }
+  .sources-list { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .source-link {
+    font-size: 12px; color: #3B82F6; text-decoration: none;
+    border-bottom: 1px solid #BFDBFE; line-height: 1.3; transition: color 0.15s;
+  }
+  .source-link:hover { color: #1D4ED8; border-bottom-color: #93C5FD; }
+  .source-sep { font-size: 11px; color: #D1D5DB; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-label">DAILY INTELLIGENCE BRIEFING</div>
+  <h1>Saturday, December 12, 2026</h1>
+  <div class="status-bar">
+    <span class="status-urgent"><span class="pulse-dot"></span>&nbsp;1 URGENT</span>
+    <span class="status-count">5 of 11 sectors active</span>
+  </div>
+</div>
+
+<div class="tabs">
+  <button class="tab active" onclick="showSection('stories', this)">Top Stories</button>
+  <button class="tab" onclick="showSection('sectors', this)">Sector Scan</button>
+  <button class="tab" onclick="showSection('week', this)">Week Ahead</button>
+  <button class="tab" onclick="showSection('patterns', this)">Pattern Watch</button>
+  <button class="tab" onclick="showSection('deepdive', this)">Deep Dive</button>
+  <button class="tab" onclick="showSection('signals', this)">Signal Scan</button>
+  <a class="arc-nav-link" href="./archive.html">
+    Archive
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></svg>
+  </a>
+</div>
+
+<div id="stories" class="section active">
+  <p class="hint">Click any story to expand the full analysis.</p>
+  
+    <div class="story" data-priority="urgent" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-urgent"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-urgent">URGENT</span>
+            <span class="sector-label">Markets</span>
+          </div>
+          <h3>Fed hikes again as AI jitters hit chip stocks</h3>
+          <div class="one-liner">A second rate hike this year and a roughly 3% one-day drop in the S&P 500 and Nasdaq 100 mark a turn in risk appetite.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>The Fed raised rates by a quarter point on Wednesday, Dec 9, at its final meeting of 2026. This is its second hike this year. Its projections point to two more hikes in 2027. Bloomberg's wrap for that day said stocks fell on Fed bets and AI jitters.</p>
+<p>On Thursday, Dec 10, Bloomberg reported stocks plunging and bonds rallying on AI concerns. Per search summaries, the S&P 500 and Nasdaq 100 each fell about 3%, with chip stocks hit hardest. The cause of the AI concerns was not clear from the snippets I retrieved. Friday brought a partial rebound: the Nasdaq Composite rose 1.1% and the S&P 500 added 0.3%. The Dow slipped 0.3%. The S&P 500 is up only about 3% for 2026.</p>
+<p>Friday's move was helped by a sharp fall in oil on hopes of a Middle East resolution. That eased inflation fears, and Treasury yields and the dollar fell. Perspectives may diverge on whether the AI selloff is a valuation reset or a funding and demand scare. I could not verify how individual outlets framed it.</p>
+<p>Watch whether chips stabilise early next week. Also watch whether the oil decline holds and what it does to the Fed's 2027 path.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates" target="_blank" rel="noopener">Bloomberg (Dec 10 wrap)</a><span class="source-sep">·</span><a class="source-link" href="https://bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates" target="_blank" rel="noopener">Bloomberg (Dec 9 wrap)</a><span class="source-sep">·</span><a class="source-link" href="https://cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html" target="_blank" rel="noopener">CNBC (Fed decision live)</a><span class="source-sep">·</span><a class="source-link" href="https://que.com/chips-bounced-oil-sank-and-the-week-still-hurt-investors-end-a-brutal-week-asking-what-comes-next/" target="_blank" rel="noopener">QUE.com (weekly recap)</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="high" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-high"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-high">HIGH</span>
+            <span class="sector-label">Geopolitics</span>
+          </div>
+          <h3>Oil plunges on Middle East resolution hopes</h3>
+          <div class="one-liner">Falling crude is easing the inflation pressure created by the Iran war and the Hormuz disruption.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Oil fell sharply on Friday, Dec 11, on hopes of a resolution to the Middle East conflict. Airline stocks rallied as jet fuel concerns eased. WTI was near $82.68 on Dec 9. Earlier in the autumn Brent had traded above $110.</p>
+<p>The diplomatic picture is murky. Coverage retrieved describes a fragile, partly broken US-Iran ceasefire. Iran has accused the US of a grave violation, and Trump has said the ceasefire is on massive life support. Iran's security leadership has said Hormuz stays closed until its conditions are met. Pakistan is mediating, and Iran has reportedly offered a new deal through those mediators. Several of these pages carried unclear dates, so I could not confirm which developments happened this week.</p>
+<p>The oil move matters for the Fed. A durable decline would ease the case for further hikes, while a collapse of talks would reverse it. Watch for confirmation of any deal text and for Hormuz shipping data.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://que.com/chips-bounced-oil-sank-and-the-week-still-hurt-investors-end-a-brutal-week-asking-what-comes-next/" target="_blank" rel="noopener">QUE.com (weekly recap)</a><span class="source-sep">·</span><a class="source-link" href="https://www.nbcnews.com/world/iran-war" target="_blank" rel="noopener">NBC News Iran war coverage</a><span class="source-sep">·</span><a class="source-link" href="https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/" target="_blank" rel="noopener">CBS News live updates</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="tracking" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-tracking"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-tracking">TRACKING</span>
+            <span class="sector-label">AI Regulation & Governance</span>
+          </div>
+          <h3>State AI law preemption order: one-year mark</h3>
+          <div class="one-liner">Trump's Dec 11, 2025 order on state AI laws is the baseline for federal-state AI governance fights.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Executive Order 14365, signed Dec 11, 2025, created a DOJ AI Litigation Task Force to challenge state AI laws. It also directed the White House AI czar and OSTP to recommend federal preemption legislation. Congress had declined to include preemption in the FY2026 NDAA.</p>
+<p>My searches did not surface any 2026 reporting on the order's outcomes, such as court rulings, Commerce reviews or bills. Treat this as background. Check for current litigation and legislative status.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.nbcnews.com/tech/tech-news/trump-signs-executive-order-seeking-ban-state-laws-ai-rcna248741" target="_blank" rel="noopener">NBC News</a><span class="source-sep">·</span><a class="source-link" href="https://www.skadden.com/insights/publications/2025/12/white-house-launches-national-framework" target="_blank" rel="noopener">Skadden</a></div></div></div>
+      </div>
+    </div>
+</div>
+
+<div id="sectors" class="section">
+  <p class="hint">Green dot = real news today. Click to expand.</p>
+  
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Frontier Tech / AI</span>
+      </div>
+      <div class="sector-summary">AI concerns drove a sharp chip-led selloff on Dec 10. Nvidia's Vera CPU is reported in full production, with Anthropic and OpenAI named as early users. I could not verify details of this week's specific triggers.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Applied Tech & Industry</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">US Policy & Power</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">AI Regulation & Governance</span>
+      </div>
+      <div class="sector-summary">No new 2026 developments were found. The Dec 2025 federal order preempting state AI laws remains the reference point.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Geopolitics</span>
+      </div>
+      <div class="sector-summary">The US-Iran ceasefire is fragile and contested, with Hormuz still a flashpoint. Pakistan is mediating, and Friday's oil drop reflected hopes of a resolution.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">China</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Markets</span>
+      </div>
+      <div class="sector-summary">The Fed hiked 25bp on Dec 9 and signalled two more hikes in 2027. Stocks fell about 3% on Dec 10 and partly rebounded on Dec 11. Oil, yields and the dollar fell on Friday.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Digital Finance</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Energy</span>
+      </div>
+      <div class="sector-summary">Oil dropped sharply on Friday on Middle East de-escalation hopes. WTI was around $83 earlier in the week.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Defense & Security</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Labor & Workforce</span>
+      </div>
+      
+    </div>
+</div>
+
+<div id="week" class="section">
+  
+    <div class="week-item">
+      <span class="week-day">Mon 14</span>
+      <span class="week-event">Market reaction to last week's AI/chip selloff and oil drop (no verified scheduled release)</span>
+      <span class="week-tag" style="color:#fff;background:#059669">data</span>
+    </div>
+    <div class="week-item critical">
+      <span class="week-day">Mon 14</span>
+      <span class="week-event">Iran ceasefire and Pakistan-mediated talks: watch for deal text (unverified)</span>
+      <span class="week-tag" style="color:#fff;background:#DC2626">critical</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Tue 15</span>
+      <span class="week-event">US retail sales and other mid-month data (date unverified)</span>
+      <span class="week-tag" style="color:#fff;background:#059669">data</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Wed 16</span>
+      <span class="week-event">Flash PMIs and other data (date unverified)</span>
+      <span class="week-tag" style="color:#fff;background:#059669">data</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Thu 17</span>
+      <span class="week-event">Bank of England and ECB decisions are typically scheduled this week (dates unverified)</span>
+      <span class="week-tag" style="color:#fff;background:#6366F1">policy</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Fri 18</span>
+      <span class="week-event">Bank of Japan decision possible, plus quad witching options expiry (dates unverified)</span>
+      <span class="week-tag" style="color:#fff;background:#6B7280">other</span>
+    </div>
+</div>
+
+<div id="patterns" class="section">
+  <p class="hint">Speculative analysis connecting dots across sectors. Click to expand.</p>
+  
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>The Oil Rally Is a Rate Trap, Not Relief</h3>
+          <div class="subtitle">Cheap crude gives the Fed cover to keep hiking into an AI capex cycle that runs on power</div>
+          <div class="pattern-cats"><span class="pattern-cat">Energy</span><span class="pattern-cat">Markets</span><span class="pattern-cat">Frontier Tech / AI</span><span class="pattern-cat">Geopolitics</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: the market is reading Friday's oil drop as good news for risk. My read is that it is the opposite. Crude falling on Hormuz hopes lowers the headline inflation print the Fed is reacting to, which gives Powell's successor's committee room to keep the 2027 path of two more hikes without looking reckless. Higher rates are the one force that reprices data-centre debt faster than anything in the AI story. The neoclouds and the leveraged builders behind the Nvidia supply chain are the marginal buyers of chips, and they fund themselves on credit that just got more expensive.</p>
+<p>The Dec 10 selloff, with chips down about 3% and the Nasdaq 100 with them, looks more like a financing scare than a demand scare. The Nvidia Vera CPU reportedly shipping to Anthropic and OpenAI is a demand signal that the market is ignoring because the funding signal is louder. If that is right, the tell to watch is not the Vera headlines but whether hyperscaler bond spreads widen while oil stays low. A durable Hormuz deal would be bearish for this thesis in the short run because it would take the inflation excuse away and push the Fed toward cuts, which would relieve the financing pressure. The trade is that the AI selloff is a rates problem wearing a chip costume.</p>
+<p>The contrarian bet: buy the chip dip only after you see credit spreads on AI-linked issuance start to tighten, not on the first rebound. Friday's partial bounce, with the Nasdaq Composite up 1.1%, is exactly the kind of move that fools people who are watching the wrong instrument.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Preemption Will Lose in Court, and the DOJ Task Force Is Leverage, Not Litigation</h3>
+          <div class="subtitle">One year after EO 14365, the federal preemption push is a bargaining chip for frontier labs, not a legal strategy</div>
+          <div class="pattern-cats"><span class="pattern-cat">AI Regulation & Governance</span><span class="pattern-cat">Frontier Tech / AI</span><span class="pattern-cat">US Policy & Power</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative, and I could not find 2026 reporting on the order's outcomes, so treat the premise as a hypothesis to test. My take is that the DOJ AI Litigation Task Force created by the December 11, 2025 order was never designed to win a sweeping constitutional case against state AI laws. Preemption by executive order has weak legal footing, and Congress already declined to put preemption into the FY2026 NDAA. The task force's real function is to make state AI rules expensive and uncertain enough that companies such as Anthropic and OpenAI can argue for a single federal standard on their terms.</p>
+<p>The pattern to watch is who files, who settles, and who lobbies for the federal bill the order told the White House AI czar and OSTP to recommend. If the Task Force's first moves target narrow state laws in places like California or Colorado and then go quiet, that is evidence the goal was a negotiating position. If it is pursuing a broad challenge that reaches frontier model developers, the thesis is wrong and I would revise hard toward a genuine legal fight.</p>
+<p>The overlooked link is with the chip story. Labs that lean on federal preemption to avoid state liability are the same labs whose compute buying is now sensitive to rates and to the Nvidia-led selloff. A regulatory regime that shields them from state rules while they carry heavy debt-funded capex shifts the risk onto taxpayers and pension funds. That is the bet I would want a sharper analyst to test.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Pakistan Is Brokering a Hormuz Deal Where China Holds the Real Cards</h3>
+          <div class="subtitle">The mediator's role may be a proxy channel that gives Beijing leverage over the Strait without a seat at the table</div>
+          <div class="pattern-cats"><span class="pattern-cat">Geopolitics</span><span class="pattern-cat">China</span><span class="pattern-cat">Energy</span><span class="pattern-cat">Defense & Security</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: the Pakistan-mediated channel for US-Iran talks is being described as a neutral back-door, but Pakistan's strategic dependence on Chinese financing and the CPEC corridor makes it a poor neutral. My hypothesis is that Beijing is the actual guarantor of any Hormuz arrangement, because China is the largest buyer of Iranian crude and Iran's leadership has said Hormuz stays closed until its conditions are met. A deal that reopens the strait would be one Beijing can quietly bless and one Washington cannot easily veto without looking like it wants the war to continue.</p>
+<p>The defence angle is the part I would bet on. Any reopening of Hormuz shifts the US Navy's escort burden and the Gulf basing calculus, and it reduces the leverage the Pentagon gained from the crisis. If a ceasefire holds and oil stays in the low $80s WTI range seen this week, the policy argument for expanded forward deployment weakens in Congress, and China gets a window to present itself as the stabiliser. Iran has offered a new deal through the mediators, and the terms will matter more than the signatories.</p>
+<p>What would break this read: a signed text that names no Chinese role, or Pakistan losing its mediator status to Qatar or Oman. I would expect the first clear signal within weeks, and the Energy desk should watch Hormuz tanker data more closely than diplomatic statements, since the statements have been unreliable and some of the dates in coverage are unclear.</p></div>
+      </div>
+    </div>
+</div>
+
+<div id="deepdive" class="section">
+  
+  <div class="deep-dive">
+    <div class="deep-dive-kicker">
+      <span class="deep-dive-kicker-dot"></span>TODAY'S DEEP DIVE
+    </div>
+    <h2>Eisenkot Takes Power in Israel, but on Borrowed Votes and Borrowed Time</h2>
+    <div class="standfirst">Gadi Eisenkot ended Netanyahu's tenure this week with a minority coalition that survives only on Arab-party abstentions, and he has pledged continuity on Iran and Gaza.</div>
+    <div class="deep-dive-why">Israel's new prime minister took office on Thursday, so this weekend is the first chance to assess how fragile his minority government is and what it means for Iran and Gaza.</div>
+    <div class="body"><p>On Thursday, December 10, the Knesset approved Gadi Eisenkot's government, making the former military chief of staff Israel's prime minister and ending Benjamin Netanyahu's long hold on the office. Reports differ on the details. NBC cited a 58-50 vote. UPI described an all-Jewish coalition of about 54 seats that crossed the 61-vote threshold with help from Arab parties that backed it or abstained. The outlets agree on the main point: the government rests on a thin base. Netanyahu said he would work to bring it down "sooner than you think."</p>
+<p>The background is a campaign Eisenkot built around undoing Netanyahu's legacy. That meant restoring institutional norms, repairing the relationship with the security establishment, and ending the sense of permanent emergency politics. He is a centre-right figure whose son was killed in Gaza, and he has long argued that the war needed a defined endpoint and a plan for the day after. His Yashar party emerged from November's election as the largest force in an anti-Netanyahu bloc but without a majority. Al Jazeera, Euronews and Israeli outlets described a minority "emergency government" of roughly 47 seats across four parties, including Lieberman's Yisrael Beiteinu and Golan's Democrats. It needs the Arab parties, Ra'am and the Joint List, to vote with it or abstain. Later reporting said he had struck a deal to bring in the ultra-Orthodox United Torah Judaism party, which would change the arithmetic. I could not fully reconcile these accounts, so the exact seat count is uncertain.</p>
+<p>That structure is the central tension. Supporters say it is a pragmatic route out of a stalemate. It gets Israel a functioning government after years of paralysis and shows that a coalition can form without the far right. Critics, led by Likud, say it is controlled by "enemies of the state" and lacks legitimacy because it depends on Arab votes. Naftali Bennett has said he will not back a coalition that the Joint List supports. Some analysts also point to friction over the Joint List's refusal to call Hamas a terrorist organization. Others argue that Arab parties tacitly supporting a government is a normal part of parliamentary politics that Israel has resisted for decades.</p>
+<p>On policy, the change may be smaller than the headlines suggest. Eisenkot has pledged to defeat Hamas within 18 months and opposes withdrawing from Gaza unless Hamas disarms. On Iran he has said he sees no imminent need to restart US-Israeli strikes, which Netanyahu had lobbied for. He has also kept a tough posture, and his party has said he is open to attacking Iran. Defence Minister Israel Katz accused him of rushing to announce the government to head off a joint Israeli-American attack. That charge is partisan, but it shows that Iran decisions could come in his first days. Washington is a second pressure point. Trump called to congratulate him, and Eisenkot must show the White House he is a reliable partner without Netanyahu's personal rapport with it.</p>
+<p>Reasonable observers disagree about how long this lasts. One view is that minority governments rarely survive contested budgets, and Netanyahu's opposition will test every vote. The other is that fear of another election, and of Netanyahu returning, will hold the coalition together. Eisenkot has said he will seek new elections if he cannot broaden the coalition.</p>
+<p>The first things to watch are whether the ultra-Orthodox deal holds and what it costs, since the price is likely a concession on military conscription that secular partners may resist. Next comes the 2027 budget. Under Israeli law, a government that fails to pass a budget by the deadline falls automatically, and that gives the first hard test within months. Third is Iran. Any US or Israeli move to resume strikes will show how much Eisenkot really differs from Netanyahu on security. Finally, watch the Gaza disarmament talks and the war's 18-month clock, which Eisenkot has set for himself.</p></div>
+    <div class="deep-dive-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331" target="_blank" rel="noopener">NBC News</a><span class="source-sep">·</span><a class="source-link" href="https://www.upi.com/Top_News/World-News/2026/12/10/knesset-vote-for-new-coaltion-government/2701796894290" target="_blank" rel="noopener">UPI</a><span class="source-sep">·</span><a class="source-link" href="https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice" target="_blank" rel="noopener">Al Jazeera</a><span class="source-sep">·</span><a class="source-link" href="https://euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government" target="_blank" rel="noopener">Euronews</a><span class="source-sep">·</span><a class="source-link" href="https://www.timesofisrael.com/liveblog-december-11-2026/" target="_blank" rel="noopener">Times of Israel</a></div></div>
+  </div>
+</div>
+
+<div id="signals" class="section">
+  <p class="hint">Recent output from tracked voices. Green = substantive new piece. Amber = light post. Grey = quiet.</p>
+  
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-light"></div>
+          <div><span class="sig-name">Michael Burry</span><span class="sig-handle">@michaeljburry</span></div>
+        </div>
+        <span class="sig-source-badge">SUBSTACK</span>
+      </div>
+      <a class="sig-title" href="https://fourweekmba.com/michael-burry/" target="_blank" rel="noopener">Ranking of 60 stocks from the newsletter's first year (reported Dec 3)</a><div class="sig-summary">A secondhand report says Burry ranked 60 stocks from his Substack's first year. It puts Microsoft 2nd, Nvidia 44th and Palantir 55th. His Nov 25 portfolio update, which is outside the 7-day window, said his long allocation was the largest in some time.</div><div class="sig-connection">↳ The ranking puts Nvidia and Palantir near the bottom, which fits today's jitters over an Nvidia filing delay. Treat it with caution: the source is an aggregator and the chart is paywalled.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-strong"></div>
+          <div><span class="sig-name">Ben Thompson</span><span class="sig-handle">@stratechery</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      <a class="sig-title" href="https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/" target="_blank" rel="noopener">Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd</a><div class="sig-summary">Thompson argues the Nvidia-Mellanox story is about trade-offs, which Nvidia's critics deny. On Dec 7 he wrote a cryptography primer covering elliptic-curve breakthroughs, AI and encryption, and how the NSA's privileged position is changing.</div><div class="sig-connection">↳ The Nvidia piece bears directly on today's Nvidia filing-delay report and the AI-trade jitters. The NSA and encryption piece touches defense, security and AI policy.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-strong"></div>
+          <div><span class="sig-name">Packy McCormick</span><span class="sig-handle">@packym</span></div>
+        </div>
+        <span class="sig-source-badge">SUBSTACK</span>
+      </div>
+      <a class="sig-title" href="https://www.notboring.co/p/the-shape-of-cars-to-come" target="_blank" rel="noopener">The Shape of Cars to Come</a><div class="sig-summary">A co-written essay with TELO's Jason Marks on 140 years of auto winners and losers, and what they teach. Weekly Dose of Optimism #222 on Dec 4 covered CellGemma, Samsung River DC, Amazon Ergo and Euler.</div><div class="sig-connection">↳ The essay is about applied tech and industry shifts and has little direct link to today's macro headlines. The data-center and AI items in the optimism roundup tie loosely to the AI-infrastructure theme.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-light"></div>
+          <div><span class="sig-name">Lenny Rachitsky</span><span class="sig-handle">@lennysan</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      <a class="sig-title" href="https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built" target="_blank" rel="noopener">How two basketball coaches built an AI assistant coach with Claude Code</a><div class="sig-summary">A How I AI episode (Dec 7) with the Hoopsalytics founders on turning box scores into game summaries, lineup recommendations and shooting reports. His Dec 8 piece introduces the Management Prism, nine sentences for assessing manager skills.</div><div class="sig-connection">↳ It is an applied-AI adoption example. It connects only loosely to today's policy and market stories, and a little to the Labor & Workforce area.</div>
+    </div>
+    <div class="sig-quiet-section">
+      <div class="sig-quiet-label">QUIET THIS PERIOD — 12 voices</div>
+      
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Leopold Aschenbrenner</span><span class="sig-handle">@leopoldasch</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Dan Wang</span><span class="sig-handle">@dkwang</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Nathan Benaich</span><span class="sig-handle">@nathanbenaich</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Stanley Druckenmiller</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Byrne Hobart</span><span class="sig-handle">@byrnehobart</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Paul Graham</span><span class="sig-handle">@paulg</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Benedict Evans</span><span class="sig-handle">@benedictevans</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">CJ Gustafson</span><span class="sig-handle">@cjgus</span></div>
+        </div>
+        <span class="sig-source-badge">SUBSTACK</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Andrej Karpathy</span><span class="sig-handle">@karpathy</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Ilya Sutskever</span><span class="sig-handle">@ilyasut</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Noam Brown</span><span class="sig-handle">@noambrown</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">François Chollet</span><span class="sig-handle">@fchollet</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    </div>
+</div>
+
+<script>
+function showSection(id, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+function toggleStory(el) {
+  const p = el.dataset.priority;
+  if (el.classList.contains('expanded')) {
+    el.classList.remove('expanded', 'expanded-urgent', 'expanded-high', 'expanded-tracking');
+  } else {
+    el.classList.add('expanded', 'expanded-' + p);
+  }
+}
+function toggleSector(el)  { el.classList.toggle('expanded'); }
+function togglePattern(el) { el.classList.toggle('expanded'); }
+</script>
+</body>
+</html>
