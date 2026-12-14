@@ -1,0 +1,389 @@
+{
+  "top_stories": [
+    {
+      "priority": "high",
+      "headline": "Fed under Warsh is hiking again, with the 10-year yield near 5%",
+      "one_liner": "The Fed's rate-hike cycle under Chair Kevin Warsh is the dominant macro force on equities, especially tech.",
+      "detail": "Coverage retrieved this morning is mostly pre-meeting. It describes the Fed's final 2026 meeting (Dec 8-9) as a decision where traders expected a second quarter-point hike in three months. The first hike came in September, the Fed's first in three years, after a hold in October. I could not retrieve a report of the actual December decision, the statement or the market reaction, so treat the outcome as unconfirmed.\n\nBefore the meeting, the 10-year Treasury yield was around 5.0%. It briefly slid after the jobs data. Equities were fragile after a few weeks of sharp drops in tech stocks. CNN reported on Dec 8 that Nvidia had put stocks on shaky ground and that the Fed could add to the pressure. Earlier Warsh press conferences in June and September drew hawkish reads, with intraday selloffs.\n\nThe Reuters-syndicated week-ahead piece says ECB and Bank of England decisions are due this week, with traders expecting a BoE hike and economists suggesting a December ECB hike could be the last. A global tightening bias plus 5% US long yields is a headwind for AI-infrastructure valuations and leveraged compute buildouts.\n\nWatch: the Fed's updated projections and Warsh's guidance for 2027, the ECB and BoE decisions, and Oracle and Micron earnings as read-throughs on AI capex.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "Reuters via Kitco (Wall St Week Ahead)",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+        },
+        {
+          "name": "CNN via KEYT",
+          "url": "https://keyt.com/news/money-and-business/cnn-business-consumer/2026/12/08/nvidia-put-stocks-on-shaky-ground-the-fed-could-add-to-the-pressure/"
+        },
+        {
+          "name": "Reuters via Devdiscourse (Take Five: 2026's last act)",
+          "url": "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Federal AI preemption fight over state laws continues a year after the executive order",
+      "one_liner": "The Trump administration's push to override state AI laws remains legally contested and unresolved in Congress.",
+      "detail": "The December 2025 executive order, Ensuring a National Policy Framework for AI, created a DOJ AI Litigation Task Force to challenge state AI laws on preemption and Commerce Clause grounds. Law firm commentary (Fenwick, Crowell, Goodwin) questions whether an executive order can achieve what Congress declined to do. Lawmakers left preemption out of the FY2026 NDAA, and Senator Blackburn's proposed national-framework bill would codify the deregulatory approach.\n\nStates are moving anyway. California's transparency law took effect Jan 1, 2026, and New York's takes effect Jan 1, 2027. In the EU, the Commission proposed delaying high-risk AI Act obligations by 16 months, to December 2027. I could not confirm whether that delay has been finalized.\n\nThese results were mostly legal commentary rather than a fresh news event, so there may be a more recent development I did not capture. Watch for DOJ suits against specific states and any year-end legislative vehicle carrying preemption.",
+      "sector": "AI Regulation & Governance",
+      "sources": [
+        {
+          "name": "Fenwick",
+          "url": "https://www.fenwick.com/insights/publications/white-house-executive-order-creates-national-ai-policy-overriding-states"
+        },
+        {
+          "name": "Educause",
+          "url": "https://er.educause.edu/articles/2026/3/trump-signs-ai-executive-order-as-states-implement-ai-laws"
+        },
+        {
+          "name": "Goodwin",
+          "url": "https://www.goodwinlaw.com/en/insights/publications/2025/12/alerts-otherindustries-trumps-ai-preemption-executive-order"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "AI compute deals keep deepening, with Nvidia at the center",
+      "one_liner": "Nvidia's gigawatt-scale commitments to OpenAI and Anthropic are the backdrop for the tech selloff and capex debate.",
+      "detail": "Nvidia's 10 GW letter of intent with OpenAI, with up to $100B of investment, targets the first gigawatt on Vera Rubin in the second half of 2026. Anthropic has committed $30B of Azure capacity with Microsoft and Nvidia. It also uses Google TPUs, Amazon Trainium and AMD, and reportedly is in talks with Samsung on a custom chip.\n\nThe search returned background rather than news from the last 24 hours. Nothing new dated Dec 13 surfaced. Whether the financing structure of these deals can hold up under 5% yields is the open question. Watch Oracle and Micron earnings this week.",
+      "sector": "Frontier Tech / AI",
+      "sources": [
+        {
+          "name": "NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems"
+        },
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/microsoft-nvidia-anthropic-announce-partnership"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/nvidia-vera-chip-anthropic-openai"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "No new Dec 13 items surfaced. Background is Nvidia's gigawatt-scale deals with OpenAI and Anthropic and its Vera chip rollout, with Anthropic diversifying across TPUs, Trainium and AMD. Tech stocks have been volatile."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": true,
+      "summary": "The Fed under Chair Warsh is in a hiking cycle, and Trump has reportedly been unhappy with it. The Fed's final 2026 decision outcome was not retrievable. Federal-state AI preemption remains unsettled."
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "The DOJ AI Litigation Task Force and the preemption executive order face legal doubts. Congress has not passed preemption. The EU's proposed delay of high-risk AI Act rules to December 2027 was not confirmed as final."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "Coverage describes a long-running Iran war affecting energy prices and Hormuz shipping, plus continued US-Russia-Ukraine talks. I found no confirmed fresh events for Dec 13. A G20 summit in Miami is on this week's calendar."
+    },
+    {
+      "name": "China",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "The 10-year yield is around 5% and stocks are fragile after tech drops. A second Fed hike was expected Dec 9, but the outcome was not confirmed. ECB and BoE decisions are due this week."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "This week",
+      "event": "G20 summit in Miami (exact dates unverified)",
+      "tag": "policy"
+    },
+    {
+      "day": "This week",
+      "event": "ECB policy decision; a hike is possible and may be the last of the cycle (date unverified)",
+      "tag": "critical"
+    },
+    {
+      "day": "This week",
+      "event": "Bank of England rate decision; a hike is expected by traders (date unverified)",
+      "tag": "critical"
+    },
+    {
+      "day": "This week",
+      "event": "Bank of Japan policy decision (date unverified)",
+      "tag": "data"
+    },
+    {
+      "day": "This week",
+      "event": "Oracle earnings, a read on AI cloud and capex demand (date unverified)",
+      "tag": "earnings"
+    },
+    {
+      "day": "This week",
+      "event": "Micron earnings, a read on memory and HBM demand (date unverified)",
+      "tag": "earnings"
+    },
+    {
+      "day": "This week",
+      "event": "US inflation and retail sales data, with release dates to be confirmed against the BLS calendar",
+      "tag": "data"
+    }
+  ],
+  "deep_dive": {
+    "topic": "Hawley's Data Center Moratorium and the AI Backlash",
+    "headline": "A Republican Senator Wants to Freeze the AI Build-Out. Wall Street Is Already Nervous.",
+    "standfirst": "Josh Hawley's one-year moratorium on large new data centers is unlikely to pass, but it is the first Republican bid to turn electricity bills into a brake on the AI boom, and it arrived in the week AI stocks fell hard.",
+    "body": "On December 9, Senator Josh Hawley of Missouri introduced the Moratorium on AI Data Centers Act. It would pause construction of new AI data centers, and major upgrades to existing ones, for one year. It covers facilities with a peak load of 20 megawatts or more. His office says he is the first Republican senator to back a moratorium. Sanders and Ocasio-Cortez have floated a separate pause tied to AI safeguards.\n\nA project could go ahead only if it met several conditions. The developer would need a binding commitment, from a state utility commission or under state law, that residential rates will not rise because of the facility. It would have to disclose its projected power demand and all tax breaks and subsidies. It could not cover cancellation costs by billing households, and it could not use non-disclosure agreements to keep residents and officials in the dark before approval. Any use of eminent domain for the site or its transmission lines would require paying 150 percent of fair market value. Hawley frames the bill as a defense of families facing high utility bills, not as opposition to AI.\n\nThe timing matters. On Thursday, December 10, all three major US indexes fell about 3 percent, led by AI-linked stocks, on doubts about how the build-out is financed and whether it will pay off. Chips bounced on Friday, but reports said leveraged server makers, neoclouds and AI power names kept falling. The Fed raised rates this week, and futures put the odds of another hike in January near 76 percent. Higher borrowing costs hit capital-intensive data-center projects hardest. The Hawley bill therefore lands on a sector that is already under financial pressure.\n\nThe politics have been building for months. Data-center demand has driven up capacity prices in some grid regions, and those costs reach household bills. Local fights over water, noise and secretive land deals have spread across Republican and Democratic districts. This is the same populist current behind the November midterm losses and the governors' resistance to federal AI preemption. Hawley has long mixed economic nationalism with suspicion of Big Tech, and he is now putting that suspicion in terms of cost of living. A separate energy permitting bill that would make data centers pay for added grid costs advanced in the Senate 73-25, which suggests the ratepayer argument has wide appeal.\n\nThere are three main readings. The first is that this is a messaging bill. It has no clear path through a Senate leadership and White House committed to AI dominance, and its main effect is to show where the populist right is heading. On this view the real effect comes through state utility regulators, who already have the power to impose its ratepayer conditions.\n\nThe second reading is that it is a serious warning sign for the industry. If the conditions became the political baseline, with households shielded from costs, developers disclosing incentives and no secret deals, the economics of speculative projects would worsen. Financing is the weak point, since lenders price political risk. A single Republican endorsement of a pause makes it harder to treat opposition as a left-wing position.\n\nThe third reading is that the bill misdiagnoses the problem. Critics in industry and some energy analysts say the bottleneck is slow grid interconnection and generation, and that a freeze would worsen shortages and cede ground to China without lowering bills. Others add that a 20-megawatt threshold sweeps in many ordinary cloud facilities, not only frontier training clusters. Supporters answer that the speed of the build-out is itself the problem, and that existing customers should not underwrite it.\n\nNext week gives the first market tests. Oracle and Micron report earnings, and any cut to capital-spending plans or financing commentary will be read against the moratorium. Producer prices will shape the January Fed outlook. In January, watch whether the bill picks up co-sponsors, especially Republicans, and whether it is attached to must-pass legislation. Funding runs only to March 19, which gives Congress a deadline. Watch state utility commissions too, where the ratepayer conditions could become law without a federal vote.",
+    "why_today": "Hawley's bill came out days before a sharp AI-stock selloff and a Fed hike, and next week's Oracle and Micron earnings will test whether the build-out's financing holds.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+      },
+      {
+        "name": "Senator Josh Hawley's office",
+        "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/"
+      },
+      {
+        "name": "The Hill",
+        "url": "https://thehill.com/homenews/senate/6269815-hawley-proposes-ai-data-center-moratorium/"
+      },
+      {
+        "name": "Business Recorder (Reuters)",
+        "url": "https://www.brecorder.com/news/40453194/wall-st-seesaws-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets"
+      }
+    ]
+  },
+  "pattern_watch": [
+    {
+      "title": "Warsh's Hike Cycle Is a Referendum on AI Capex Financing",
+      "subtitle": "At 5% long yields, the financing layer breaks before the chip layer does.",
+      "categories": [
+        "Markets",
+        "Frontier Tech / AI",
+        "US Policy & Power"
+      ],
+      "content": "Speculative: the bond market, not Nvidia, is the real constraint on the AI buildout. With the 10-year near 5% and the Fed in a hiking cycle under Chair Kevin Warsh, every gigawatt-scale commitment now carries a higher cost of capital than the deal sheets assumed. Nvidia's 10 GW letter of intent with OpenAI, with up to $100B of investment, reads as a chip-sales story, but it depends on a lot of leveraged third-party financing to actually get built. My bold call is that Oracle is the first canary. Its data-center debt is the most exposed piece of the stack to a yield-driven repricing, and a weak print this week would tell you more about the AI trade than any Nvidia headline.\n\nThe Fed outcome from the December 8-9 meeting is unconfirmed in my sources, so treat anything here as a bet on the direction of travel, not on a known decision. Trump has reportedly been unhappy with the hikes. If that pressure turns into public attacks on Warsh or talk of replacing him, the market will start pricing political interference into the long end, and that would push yields higher, not lower. A wrong but useful take: the AI capex cycle does not crack in 2027 because demand fades. It cracks because the people financing it stop being willing to pay 5% for the privilege.\n\nWatch Micron alongside Oracle. Memory demand is the cleanest read on whether the buildout is accelerating or just being announced. If Micron guides down while Nvidia keeps announcing gigawatts, the gap between announced and funded capacity becomes the story of early 2027."
+    },
+    {
+      "title": "Preemption by Executive Order Is a Bet That the States Will Fold",
+      "subtitle": "The DOJ task force is betting on litigation attrition, and the big labs are the ones who can outlast it.",
+      "categories": [
+        "AI Regulation & Governance",
+        "US Policy & Power",
+        "Frontier Tech / AI"
+      ],
+      "content": "Speculative: the December 2025 executive order on a national AI policy framework is not really about preemption. It is a strategy to make state AI laws expensive to defend, so that compliance and litigation costs push smaller states and smaller labs out of the field. The DOJ AI Litigation Task Force is the enforcement arm of that strategy. Its first real target will probably be New York, whose transparency law takes effect January 1, 2027, rather than California, which already has its law in force and a deeper bench of lawyers to fight back. A DOJ suit against New York in the first half of 2027 would be a more consequential event than anything in Congress this year.\n\nMy sharp take: the task force will file a few high-profile suits and then mostly stall. Commerce Clause and preemption theories are weak when they rest on an executive order that Congress itself declined to codify, and Lawmakers left preemption out of the FY2026 NDAA for a reason. The real winners are OpenAI, Anthropic, Google and Microsoft, who can absorb a multi-year legal fight while their state-level competitors cannot. Senator Blackburn's national-framework bill is the vehicle to watch, because it would turn a contested executive position into a statute that the big labs have helped shape.\n\nThe EU is the wild card. The Commission's proposed 16-month delay of high-risk AI Act obligations, to December 2027, is unconfirmed as final, but if it passes it removes the one external regulatory benchmark that US states could point to. Then the preemption fight becomes purely domestic, and the labs with the most lawyers and the most compute get the last word."
+    },
+    {
+      "title": "The Iran War Is the Hidden Hand Behind the 5% Yield",
+      "subtitle": "Hormuz risk is doing the Fed's work, and the bond market will price peace before the Fed does.",
+      "categories": [
+        "Geopolitics",
+        "Markets",
+        "US Policy & Power"
+      ],
+      "content": "Speculative: the consensus frames the 5% long yield as a Warsh story, but a meaningful share of the inflation pressure feeding the hiking cycle likely comes from the long-running Iran war and its disruption to energy prices and Hormuz shipping. Oil-driven headline inflation gives the Fed a justification to keep hiking that has nothing to do with AI or tech valuations. If that is right, the Fed's hawkishness is a lagging response to a geopolitical shock, and the bond market is the place where the shock actually gets priced first.\n\nMy bold call is that a credible Hormuz de-escalation, even a partial one, produces a sharper long-end rally than any dovish Fed signal would. Traders have been trained to read Warsh's press conferences as the main event, with intraday selloffs after the June and September briefings. That habit leaves them underpricing the geopolitical channel. The G20 summit in Miami this week is a venue where any shipping or sanctions signal could land, and the market will react to it faster than to the next Fed statement. A wrong but testable take: the 10-year falls below 4.5% in 2027 on a Gulf settlement, not on a rate cut.\n\nThe risk to this thesis is that I am overweighting energy. The briefing does not give me current oil prices or shipping volumes, so treat the Hormuz channel as a hypothesis to check against actual inflation prints and Brent moves rather than a settled driver of yields."
+    },
+    {
+      "title": "Anthropic's Chip Diversification Is a Hedge Against Nvidia's Pricing Power",
+      "subtitle": "Samsung custom-chip talks suggest the frontier labs are building their own exit from Nvidia.",
+      "categories": [
+        "Frontier Tech / AI",
+        "Markets"
+      ],
+      "content": "Speculative: Anthropic's compute strategy is less a diversification story than a pricing-power defense. It has committed $30B of Azure capacity tied to Microsoft and Nvidia, but it also runs on Google TPUs and Amazon Trainium, uses AMD, and is reportedly in talks with Samsung on a custom chip. Each additional supplier is a bargaining chip against Nvidia, which is itself committing up to $100B to OpenAI on a 10 GW deal with the first gigawatt on Vera Rubin in the second half of 2026. My sharp take: Nvidia's share of frontier-lab compute peaks in 2026 and starts falling in 2027, because the labs have learned that a single supplier with a gigawatt-scale order book is a liability when yields are at 5%.\n\nThe Samsung talks matter more than they look. A custom chip with a memory-heavy design would tie Anthropic to the same HBM supply chain that Micron depends on, which makes Micron earnings this week a read-through on whether that supply chain has pricing power or is about to be squeezed. If Micron guides strong on HBM while the labs are simultaneously trying to reduce dependence on Nvidia, the market has a problem: the supplier and the customer are both trying to capture the same margin. A wrong but useful take: Samsung becomes a bigger AI winner in 2027 than Nvidia's own partners do, because it is the only supplier that can sell into every lab's diversification plan at once.\n\nI have no confirmed details on the Samsung talks beyond the reported stage, and the search did not surface anything dated December 13, so treat the custom-chip angle as a lead to verify rather than a finding."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "substack",
+      "signal": "light",
+      "latest_title": "Ranking of 60 stocks from the newsletter's first year (reported Dec 3)",
+      "url": "https://fourweekmba.com/michael-burry/",
+      "summary": "A secondhand report says Burry ranked 60 stocks from his Substack's first year. It puts Microsoft 2nd, Nvidia 44th and Palantir 55th. His Nov 25 portfolio update, which is outside the 7-day window, said his long allocation was the largest in some time.",
+      "connection": "The ranking puts Nvidia and Palantir near the bottom, which fits today's jitters over an Nvidia filing delay. Treat it with caution: the source is an aggregator and the chart is paywalled."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "summary": "Thompson argues the Nvidia-Mellanox story is about trade-offs, which Nvidia's critics deny. On Dec 7 he wrote a cryptography primer covering elliptic-curve breakthroughs, AI and encryption, and how the NSA's privileged position is changing.",
+      "connection": "The Nvidia piece bears directly on today's Nvidia filing-delay report and the AI-trade jitters. The NSA and encryption piece touches defense, security and AI policy."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "substack",
+      "signal": "strong",
+      "latest_title": "The Shape of Cars to Come",
+      "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+      "summary": "A co-written essay with TELO's Jason Marks on 140 years of auto winners and losers, and what they teach. Weekly Dose of Optimism #222 on Dec 4 covered CellGemma, Samsung River DC, Amazon Ergo and Euler.",
+      "connection": "The essay is about applied tech and industry shifts and has little direct link to today's macro headlines. The data-center and AI items in the optimism roundup tie loosely to the AI-infrastructure theme."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "substack",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "How two basketball coaches built an AI assistant coach with Claude Code",
+      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "summary": "A How I AI episode (Dec 7) with the Hoopsalytics founders on turning box scores into game summaries, lineup recommendations and shooting reports. His Dec 8 piece introduces the Management Prism, nine sentences for assessing manager skills.",
+      "connection": "It is an applied-AI adoption example. It connects only loosely to today's policy and market stories, and a little to the Labor & Workforce area."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}
