@@ -1,0 +1,391 @@
+{
+  "top_stories": [
+    {
+      "priority": "high",
+      "headline": "Fed hikes 25bp unanimously, signals more tightening in 2027",
+      "summary_note": "",
+      "one_liner": "A rate hike with projected further hikes marks a hawkish turn, and it is the main macro driver heading into year-end.",
+      "detail": "The Federal Reserve raised its policy rate by a quarter point on December 9 in a unanimous 12-0 vote. Officials' projections now point to about two more hikes in 2027. Three months ago the median forecast was for none. Truist described the move as widely expected, but the signal of further tightening was the new element.\n\nMarkets took it unevenly. Treasury yields fell after the decision, with the 10-year around 4.95% and the 2-year around 4.78%, per Truist. Stocks swung sharply and ended the day almost where they began, according to a wrap in the Times Free Press. Gold rose about 2% to roughly $3,838 and silver gained over 4%.\n\nAs a result, the Fed's rate path is the main thing to watch at year-end, alongside AI valuation concerns. Fresh AI-investment worries drove a 3% Nasdaq drop on Thursday December 10. Stocks then stabilized on December 11 as oil fell, and the indexes rose on December 14.\n\nTo watch: inflation prints, how the 2s10s curve behaves (about 16bp after the meeting), and whether the AI-driven equity volatility spills into credit. My searches did not turn up Reuters, FT or WSJ coverage of this meeting. The figures come from secondary outlets and should be checked against primary reporting.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "Truist",
+          "url": "https://www.truist.com/wealth/insights/economic-commentary/ec-6"
+        },
+        {
+          "name": "Times Free Press (AP)",
+          "url": "https://www.timesfreepress.com/news/2026/dec/09/wall-street-swings-sharply-on-worries-about-interest-rates-but-ends-nearly-exactly-where-it-began/"
+        },
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "AI-stock jitters hit Nasdaq as Nvidia's delayed filing and chip-smuggling scrutiny linger",
+      "one_liner": "AI valuation fears are the main source of equity volatility, and Nvidia is at the center of it.",
+      "detail": "Stocks fell on December 8 after Tesla-SpaceX merger talks collapsed and Nvidia delayed a filing. The VIX jumped to about 23.6. On December 10 the Nasdaq Composite dropped 3% on renewed concerns about the value of AI investments. The market stabilized on December 11 as Brent crude fell about 6% to roughly $84.77, a four-month low. Both the S&P 500 and Nasdaq closed higher on December 14, led by tech and communication services.\n\nNvidia is a focus. An aggregator, FourWeekMBA, reports that Nvidia lost about $281B in market value in one week. It also reports that the company filed its delayed 10-Q on December 9, hours before the deadline. The same source says the filing stalled an 8GW data-center build. Jensen Huang told a Senate committee that computers are being smuggled with Nvidia chips inside them. The Justice Department said it has no evidence that Nvidia or Huang committed a crime.\n\nThe aggregator also reports that Anthropic shares are up sharply from their lows. It lists a lock-up release for December 15 and Nasdaq-100 inclusion on December 21. I could not verify these items against Reuters, FT or WSJ reporting, so treat them as unconfirmed leads.\n\nTo watch: the effect of the lock-up release, Nasdaq-100 rebalancing flows, and any congressional action on chip export enforcement.",
+      "sector": "Frontier Tech / AI",
+      "sources": [
+        {
+          "name": "AP via Times Free Press",
+          "url": "https://www.timesfreepress.com/news/2026/dec/11/wall-street-halts-a-global-sell-off-after-oil-prices-drop-and-ai-stocks-stabilize/"
+        },
+        {
+          "name": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-weekly-roundup-13-dec-2026-anthropic-2-17x-openai-9-of-9/"
+        },
+        {
+          "name": "Carly AI News",
+          "url": "https://www.usecarly.com/blog/ai-news-2026-12-10/"
+        },
+        {
+          "name": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-daily-roundup-6-dec-2026-nvidia-doj-perps/"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "Oil slides to four-month low as Hormuz-driven energy shock fades",
+      "one_liner": "Falling crude eases inflation pressure just as the Fed turns hawkish.",
+      "detail": "Brent crude fell about 6% on December 11 to roughly $84.77, its lowest in four months, according to AP. Energy and utilities were the weakest sectors in the December 14 session. Earlier 2026 reporting described a US-Iran standoff and Strait of Hormuz closure that produced a global energy shock, so the pullback is a notable change.\n\nThe oil drop gives the Fed some relief on inflation. It also complicates the energy-sector outlook and the case for AI-driven power demand investment. I did not find reporting that explains the reason for the drop, so this is a lead to follow up.\n\nTo watch: whether Brent holds below $85, and any news on Iran or Hormuz.",
+      "sector": "Energy",
+      "sources": [
+        {
+          "name": "AP via Times Free Press",
+          "url": "https://www.timesfreepress.com/news/2026/dec/11/wall-street-halts-a-global-sell-off-after-oil-prices-drop-and-ai-stocks-stabilize/"
+        },
+        {
+          "name": "GV Wire (AP)",
+          "url": "https://gvwire.com/2026/12/11/us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops/"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "AI valuation worries hit the Nasdaq, and Nvidia's delayed 10-Q and chip-smuggling testimony drew attention. Unverified aggregator reports say Anthropic shares have rebounded and will join the Nasdaq-100 on December 21. Alibaba unveiled a new T-Head AI accelerator, and China's domestic chip push continues."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": true,
+      "summary": "Tesla-SpaceX merger talks collapsed on December 8, according to market wraps. Reports also mention Tenstorrent raising $1.5B and Infineon completing its C2i acquisition. These come from secondary sources."
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "China",
+      "has_news": true,
+      "summary": "Alibaba's new AI chip and Cambricon's production targets point to a continuing push for domestic chips. One report says Chinese orders for Nvidia GPUs could reach $35B. I could not verify that figure."
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "The Fed hiked 25bp on December 9 and signaled further hikes in 2027. The Nasdaq fell 3% on December 10 and recovered on December 11 and 14. Brent hit a four-month low near $85, and gold rose to about $3,838."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": true,
+      "summary": "Brent fell about 6% to roughly $84.77 on December 11, its lowest in four months, easing the energy shock tied to the Hormuz disruption."
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Wed 16",
+      "event": "Possible flash PMIs and other data releases. Dates are unconfirmed; check the calendar.",
+      "tag": "data"
+    },
+    {
+      "day": "Thu 17",
+      "event": "Central bank decisions likely this week, including the BoE and ECB. Dates are unconfirmed, so verify before relying on them.",
+      "tag": "policy"
+    },
+    {
+      "day": "Fri 18",
+      "event": "Possible BoJ decision and quad-witching options expiry. Unconfirmed.",
+      "tag": "other"
+    },
+    {
+      "day": "Fri 18",
+      "event": "Follow-through on year-end Fed commentary and inflation expectations",
+      "tag": "data"
+    },
+    {
+      "day": "Mon 21",
+      "event": "Anthropic reportedly joins the Nasdaq-100 before the open, per an aggregator. Unverified.",
+      "tag": "tech"
+    },
+    {
+      "day": "This week",
+      "event": "Continued congressional scrutiny of Nvidia chip smuggling after Huang's testimony",
+      "tag": "policy"
+    }
+  ],
+  "deep_dive": {
+    "topic": "23-Hour Trading and the CFTC's 24/7 Push",
+    "headline": "Wall Street Is Going Round the Clock, and Clearing Is the Chokepoint",
+    "standfirst": "US equities now trade 23 hours a day, and on December 15 the CFTC asked whether derivatives, margin and settlement can run on tokenized rails all day and all night.",
+    "body": "Two things landed within about ten days of each other. Nasdaq and NYSE Arca moved to roughly 23-hour weekday trading in early December. Reports put the start at December 6, and sources differ on the exact date. On December 15 the Commodity Futures Trading Commission held a roundtable on 24/7 derivatives trading, tokenized collateral and continuous margining. The first change is already live. The second asks whether the plumbing underneath can follow.\n\nThe history helps. For decades the US trading day was a fixed window with an overnight pause. The pause was a risk-management tool as much as a convenience. Clearinghouses used it to net positions, call margin, and reconcile cash and securities. Crypto showed that a market can trade continuously, but crypto venues mostly settle on their own ledgers and use leverage that traditional regulators would not accept. Earlier this year NYSE announced plans for a 24/7 blockchain-based venue for tokenized stocks and ETFs. That pushed the question from whether this will happen to who sets the rules.\n\nThe case for extending hours is straightforward. News does not respect the New York clock. Asian and European investors, and US retail traders, want to react in real time to central bank decisions, geopolitical shocks and earnings. This week's context makes that case concrete. The Fed raised rates on December 9 and signaled more hikes in 2027, and the USTR has proposed new tariffs of up to 25% on several countries, with a hearing set for January 25, 2027. Each of these is the kind of event a trader may want to act on when it happens.\n\nSkeptics point to liquidity. Analysts quoted around the Nasdaq change expect overnight books to be thin, since most institutions will keep trading in the regular session. Thin books mean wider spreads and bigger price jumps on modest orders. They also mean a risk of prices being set in the dark and then re-priced at the open. Critics worry that retail investors are drawn into the least liquid hours and that brokers and market makers carry staffing and operational costs. A related worry is that fragmenting liquidity across sessions weakens the closing and opening auctions that anchor index funds and benchmarks.\n\nThe CFTC discussion goes further. The reporting I could find says the core bottleneck is clearing, not trading. Continuous trading implies continuous margin. A leveraged position that moves sharply on a Sunday night cannot wait until Monday for a margin call. The agency is therefore testing whether tokenized collateral, stablecoins and blockchain settlement can support intraday and weekend margin movements. Proponents say this could cut the capital trapped in settlement delays and make markets safer by shrinking the window in which counterparties are exposed to each other. Skeptics respond that it would make stablecoins part of the plumbing of derivatives markets. That raises questions about reserve quality, run risk and operational outages. The stablecoin sector is also shrinking, with total market capitalization reportedly down about 5% over 30 days to around $278 billion. A bank-run scenario in the settlement layer is a theme the Fed's own officials have raised in recent weeks.\n\nA third view is that this is mostly competitive positioning. Exchanges want to capture flow that might otherwise go to crypto venues or offshore platforms. Regulators do not want that business to escape their oversight. The danger in that logic is that rules get written to match the competition rather than the risk.\n\nWhat to watch: first, whether overnight volumes grow or stay marginal over the next few weeks, and whether any dramatic overnight price dislocations appear around data releases. Second, any CFTC follow-up, such as staff guidance, pilot programs or a comment period, likely in early 2027. Third, the response from clearinghouses and large banks, who will decide whether tokenized collateral is accepted. Fourth, whether the SEC moves in parallel, since equities and derivatives would need compatible regimes. Fifth, the first real stress test, which is likely to come from a weekend geopolitical shock, a stablecoin wobble, or a technical outage.",
+    "why_today": "The CFTC's December 15 roundtable on 24/7 derivatives and tokenized collateral comes days after US equity exchanges began 23-hour trading.",
+    "sources": [
+      {
+        "name": "Northeastern Global News: Wall Street is preparing for 23-hour trading",
+        "url": "https://news.northeastern.edu/2026/12/02/wall-street-preparing-23-hour-trading/"
+      },
+      {
+        "name": "Tron Weekly: CFTC 24/7 Trading, Dec 15",
+        "url": "https://www.tronweekly.com/cftc-bold-24-7-trading-breakthrough-3/"
+      },
+      {
+        "name": "E8 Markets: CFTC Eyes 24/7 Derivatives Trading and Tokenized Collateral",
+        "url": "https://blog.e8markets.com/article/cftc-eyes-247-derivatives-trading-and-tokenized-collateral"
+      },
+      {
+        "name": "CoinDesk: NYSE to launch 24/7 blockchain-powered tokenized stock trading",
+        "url": "https://www.coindesk.com/markets/2026/01/19/nyse-to-launch-24-7-blockchain-powered-tokenized-stock-and-etf-trading"
+      },
+      {
+        "name": "Central Banking: Fed delivers 25bp hike at final meeting of 2026",
+        "url": "https://www.centralbanking.com/node/7978186"
+      }
+    ]
+  },
+  "pattern_watch": [
+    {
+      "title": "The 8GW Stall Is a Financing Story, Not a Chip Story",
+      "subtitle": "SPECULATIVE: Hawkish Fed plus AI-capex fatigue will hit neoclouds before it hits Nvidia",
+      "categories": [
+        "Markets",
+        "Frontier Tech / AI",
+        "Digital Finance"
+      ],
+      "content": "SPECULATIVE. The Fed's 12-0 hike on December 9 and its projection of two more hikes in 2027 get treated as a macro headline. I think it is the most important AI story of the week. Nvidia's delayed 10-Q, reported to have stalled an 8GW data-center build, gets read as a chip or governance problem. My view is that a build that stalls because the financing gets expensive is a cost-of-capital problem. With the 10-year near 4.95% and the 2-year near 4.78%, every developer that rolled floating-rate construction debt into 2026 is now paying more to finish buildings whose tenants have not signed multi-year take-or-pay contracts.\n\nThe bet is that the first casualties are not Nvidia or the hyperscalers. They are the leveraged middle: the neoclouds, GPU-backed lenders, and project vehicles that bought hardware on the assumption that rates would fall in 2027. Watch CoreWeave-style credit spreads and any private-credit marks on GPU collateral before watching Jensen Huang's next keynote. If the 2s10s curve keeps steepening at about 16bp, the market is pricing a credit squeeze, not a demand collapse.\n\nThe wrong-footed consensus is that the Nasdaq's 3% drop on December 10 was a valuation scare. I think it was the first repricing of the cost of carry on AI build-outs. The Fed did not kill the AI trade. It raised the hurdle rate on every project that was already marginal. Expect the next leg of AI-stock volatility to come from debt markets and project finance, not from benchmark-model benchmarks."
+    },
+    {
+      "title": "Brent at $85 Makes the Fed Look Like It Is Fighting a Ghost",
+      "subtitle": "SPECULATIVE: The Hormuz energy shock is over, and the hawkish pivot may be a policy error",
+      "categories": [
+        "Energy",
+        "Markets",
+        "Geopolitics"
+      ],
+      "content": "SPECULATIVE. Brent fell about 6% on December 11 to roughly $84.77, a four-month low, and the briefing could not find reporting that explains why. The Fed's signal of more tightening was delivered while the energy shock that justified much of the 2026 inflation story was visibly fading. My contrarian read is that the December hike was locked in by the inflation data of the previous quarter, and the committee is now steering by a rearview mirror. If Brent holds below $85, headline inflation will soften in the first half of 2027 just as the dot plot says the Fed will be tightening again.\n\nThe geopolitical angle is more interesting. A Hormuz-driven shock that fades quickly is either a sign of a real US-Iran de-escalation or a sign that someone has been quietly releasing supply, perhaps through the SPR or through Gulf producers ahead of a deal. Either way, the people who bought oil on the shock are the ones who get hurt, and the people who sold power-sector hedges on the assumption of permanent high gas prices are exposed. Energy and utilities were the weakest sectors in the December 14 session, which suggests the market has already started to price this.\n\nThe bold call: if Brent stays under $85 through the New Year, expect the Fed to be criticized in 2027 for tightening into a disinflation that it helped create the conditions for. Watch the 2-year yield, since it is the instrument that will tell you first whether the market believes the dot plot."
+    },
+    {
+      "title": "Nvidia's China Problem Is Now a Congressional Problem",
+      "subtitle": "SPECULATIVE: Smuggling testimony and domestic-chip momentum set up a China-revenue cliff",
+      "categories": [
+        "US Policy & Power",
+        "China",
+        "Frontier Tech / AI",
+        "Defense & Security"
+      ],
+      "content": "SPECULATIVE. Jensen Huang's Senate testimony that computers are being smuggled with Nvidia chips inside them is the detail that matters, even though the Justice Department has said it has no evidence that Nvidia or Huang committed a crime. Congress does not need proof of corporate wrongdoing to act. It needs a story about chips leaking into Chinese military and AI programs, and it now has one. My prediction is that the next move is not a fine on Nvidia. It is a tightening of export-enforcement rules that puts chip-level tracking or end-use verification on the table, which would hit Nvidia's China-adjacent distributors hardest.\n\nThe second-order effect favors Chinese domestic chipmakers. Alibaba's new T-Head accelerator and Cambricon's production targets are the obvious beneficiaries of any squeeze on Nvidia supply into China. One unverified report says Chinese orders for Nvidia GPUs could reach $35B. If that figure is real, it is the number that makes the smuggling story a financial risk rather than a policy footnote. If it is not real, the market is pricing a China revenue cushion that does not exist.\n\nThe sharp take: the Nvidia bears are underpricing the enforcement risk and overpricing the China demand. Watch for any Commerce Department or congressional action on chip export enforcement in the first quarter of 2027, and watch whether Nvidia's delayed 10-Q disclosures mention China concentration or end-user verification. Those are the tells."
+    },
+    {
+      "title": "The Tesla-SpaceX Collapse Was a Liquidity Event",
+      "subtitle": "SPECULATIVE: Index inclusion and lock-up supply, not AI fundamentals, may be driving the frontier-tech tape",
+      "categories": [
+        "Applied Tech & Industry",
+        "Frontier Tech / AI",
+        "Markets"
+      ],
+      "content": "SPECULATIVE. The collapse of Tesla-SpaceX merger talks on December 8 was treated as a deal story. I think it was a sign that the mega-cap private and quasi-public pool of capital is running short of room. A merger that would have created a huge, illiquid conglomerate is hard to justify when the Fed is turning hawkish and AI valuations are wobbling. Put that next to the reported Anthropic lock-up release on December 15 and the reported Nasdaq-100 inclusion on December 21, both from unverified aggregator sources, and you get a picture of supply and index flows colliding in the same two weeks. The lock-up is supply. The index inclusion is forced demand. Those two forces decide the short-term price of AI exposure more than any model release does.\n\nThe smaller signals fit the pattern. Tenstorrent reportedly raised $1.5B, and Infineon completed its C2i acquisition. Both point to capital still flowing into AI hardware, but selectively, toward assets with a strategic buyer or a clear exit. Private AI hardware is being priced for exits, not for growth, and that is the same discipline the public market is about to apply to the rest of the AI complex.\n\nThe bold take: the AI-stock volatility of early December was mostly a flow story. If the Anthropic lock-up absorbs supply cleanly and Nasdaq-100 inclusion brings in passive demand, the market will call the rebound a fundamentals recovery. It will not be one. Verify the lock-up date and the index inclusion against primary filings and index-provider notices before acting on either."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "Burry follows through on PANW, CRWD shorts while going long retail plays",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU",
+      "summary": "Secondary reports say Burry shorted Palo Alto Networks and CrowdStrike during a cybersecurity rally and went long on retail names. He also published a ranking of 60 stocks on his Substack, which put Nvidia 44th and Palantir 55th. His net positioning is unclear, because a Nov 25 post reportedly said his long allocation was the highest in some time.",
+      "connection": "Relevant to the AI-stock jitters hitting the Nasdaq and the scrutiny of Nvidia. He remains skeptical of AI valuations."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "blog",
+      "signal": "strong",
+      "latest_title": "AI Computers",
+      "url": "https://stratechery.com/2026/ai-computers/",
+      "summary": "He argues the new paradigm is one AI across many devices, replacing the old model of one device running many apps. His weekly roundup also covers what perfect chip enforcement might cost, and he wrote about the Lakers RSN deal and the MLB lockout.",
+      "connection": "The chip enforcement piece bears on the Nvidia chip-smuggling scrutiny. The AI-device framing fits the AI-stock debate."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "substack",
+      "signal": "strong",
+      "latest_title": "Ridicule is a Feature",
+      "url": "https://www.notboring.co/p/ridicule-is-a-feature",
+      "summary": "He covers Dario Amodei's horse, Intelligent Media by Perfect\u2122, and making fun as a free-market mechanism. His Weekly Dose of Optimism #223 covers the Merge Doc, NASA images and the Reta Phase III trial.",
+      "connection": "This is a cultural take on AI hype and skepticism. It bears loosely on the AI-stock jitters."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "substack",
+      "signal": "strong",
+      "latest_title": "Google is cooking: Inside DeepMind's non-stop push to win the frontier",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "summary": "A podcast on how Google went from \"cooked\" to releasing the model of the year, with Neon. He also published a How I AI episode reviewing GPT-6.3 Astra and describing how Metaview reached 90% AI adoption company-wide.",
+      "connection": "It covers frontier-lab competition, which sits behind the AI-stock volatility and Nvidia's position."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}

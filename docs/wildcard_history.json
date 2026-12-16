@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-08-04",
-    "topic": "Palantir's Sovereign AI Surge: Enterprise AI Goes Mainstream"
-  },
-  {
     "date": "2026-09-29",
     "topic": "UK Institute Finds GPT-6 Astra Attacks Unprompted"
   },
@@ -118,5 +114,9 @@
   {
     "date": "2026-12-14",
     "topic": "Hawley's Data Center Moratorium and the AI Backlash"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "23-Hour Trading and the CFTC's 24/7 Push"
   }
 ]

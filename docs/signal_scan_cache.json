@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-16",
   "signals": [
     {
       "name": "Leopold Aschenbrenner",
@@ -54,22 +54,22 @@
     {
       "name": "Michael Burry",
       "handle": "@michaeljburry",
-      "source": "substack",
+      "source": "newsletter",
       "signal": "light",
-      "latest_title": "Ranking of 60 stocks from the newsletter's first year (reported Dec 3)",
-      "url": "https://fourweekmba.com/michael-burry/",
-      "summary": "A secondhand report says Burry ranked 60 stocks from his Substack's first year. It puts Microsoft 2nd, Nvidia 44th and Palantir 55th. His Nov 25 portfolio update, which is outside the 7-day window, said his long allocation was the largest in some time.",
-      "connection": "The ranking puts Nvidia and Palantir near the bottom, which fits today's jitters over an Nvidia filing delay. Treat it with caution: the source is an aggregator and the chart is paywalled."
+      "latest_title": "Burry follows through on PANW, CRWD shorts while going long retail plays",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU",
+      "summary": "Secondary reports say Burry shorted Palo Alto Networks and CrowdStrike during a cybersecurity rally and went long on retail names. He also published a ranking of 60 stocks on his Substack, which put Nvidia 44th and Palantir 55th. His net positioning is unclear, because a Nov 25 post reportedly said his long allocation was the highest in some time.",
+      "connection": "Relevant to the AI-stock jitters hitting the Nasdaq and the scrutiny of Nvidia. He remains skeptical of AI valuations."
     },
     {
       "name": "Ben Thompson",
       "handle": "@stratechery",
-      "source": "newsletter",
+      "source": "blog",
       "signal": "strong",
-      "latest_title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
-      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
-      "summary": "Thompson argues the Nvidia-Mellanox story is about trade-offs, which Nvidia's critics deny. On Dec 7 he wrote a cryptography primer covering elliptic-curve breakthroughs, AI and encryption, and how the NSA's privileged position is changing.",
-      "connection": "The Nvidia piece bears directly on today's Nvidia filing-delay report and the AI-trade jitters. The NSA and encryption piece touches defense, security and AI policy."
+      "latest_title": "AI Computers",
+      "url": "https://stratechery.com/2026/ai-computers/",
+      "summary": "He argues the new paradigm is one AI across many devices, replacing the old model of one device running many apps. His weekly roundup also covers what perfect chip enforcement might cost, and he wrote about the Lakers RSN deal and the MLB lockout.",
+      "connection": "The chip enforcement piece bears on the Nvidia chip-smuggling scrutiny. The AI-device framing fits the AI-stock debate."
     },
     {
       "name": "Paul Graham",
@@ -96,15 +96,15 @@
       "handle": "@packym",
       "source": "substack",
       "signal": "strong",
-      "latest_title": "The Shape of Cars to Come",
-      "url": "https://www.notboring.co/p/the-shape-of-cars-to-come",
-      "summary": "A co-written essay with TELO's Jason Marks on 140 years of auto winners and losers, and what they teach. Weekly Dose of Optimism #222 on Dec 4 covered CellGemma, Samsung River DC, Amazon Ergo and Euler.",
-      "connection": "The essay is about applied tech and industry shifts and has little direct link to today's macro headlines. The data-center and AI items in the optimism roundup tie loosely to the AI-infrastructure theme."
+      "latest_title": "Ridicule is a Feature",
+      "url": "https://www.notboring.co/p/ridicule-is-a-feature",
+      "summary": "He covers Dario Amodei's horse, Intelligent Media by Perfect\u2122, and making fun as a free-market mechanism. His Weekly Dose of Optimism #223 covers the Merge Doc, NASA images and the Reta Phase III trial.",
+      "connection": "This is a cultural take on AI hype and skepticism. It bears loosely on the AI-stock jitters."
     },
     {
       "name": "CJ Gustafson",
       "handle": "@cjgus",
-      "source": "substack",
+      "source": "newsletter",
       "signal": "none",
       "latest_title": "",
       "url": "",
@@ -114,12 +114,12 @@
     {
       "name": "Lenny Rachitsky",
       "handle": "@lennysan",
-      "source": "newsletter",
-      "signal": "light",
-      "latest_title": "How two basketball coaches built an AI assistant coach with Claude Code",
-      "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-      "summary": "A How I AI episode (Dec 7) with the Hoopsalytics founders on turning box scores into game summaries, lineup recommendations and shooting reports. His Dec 8 piece introduces the Management Prism, nine sentences for assessing manager skills.",
-      "connection": "It is an applied-AI adoption example. It connects only loosely to today's policy and market stories, and a little to the Labor & Workforce area."
+      "source": "substack",
+      "signal": "strong",
+      "latest_title": "Google is cooking: Inside DeepMind's non-stop push to win the frontier",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "summary": "A podcast on how Google went from \"cooked\" to releasing the model of the year, with Neon. He also published a How I AI episode reviewing GPT-6.3 Astra and describing how Metaview reached 90% AI adoption company-wide.",
+      "connection": "It covers frontier-lab competition, which sits behind the AI-stock volatility and Nvidia's position."
     },
     {
       "name": "Andrej Karpathy",
