@@ -1,0 +1,373 @@
+{
+  "top_stories": [
+    {
+      "priority": "high",
+      "headline": "Fed hikes again and signals more tightening in 2027",
+      "one_liner": "A unanimous second hike this year, with more guided for 2027, resets the rate outlook for every asset class.",
+      "detail": "The Fed raised its target range by 25 basis points on December 9 in a 12-0 vote. Sources put the range at 4%-4.25%, and officials projected two more hikes in 2027. This is the second hike of 2026, and it is not from the last 24 hours. It is the main policy backdrop for this week's trading.\n\nThe S&P 500 fell as much as 1.4% after the announcement, then recovered to finish roughly flat near 7,262. Long-term yields fell while short-term rates rose. The 10-year closed near 4.96%, and the 2s10s curve flattened to about 0.15%, its narrowest since December 2024. A flattening curve after a hike is a classic sign that markets doubt growth, or expect inflation to be brought under control. Gold rose about 2%.\n\nMy searches did not turn up FT, WSJ or Reuters coverage of this decision, so I can't compare how those outlets read it. The figures come from market-wrap and wire-style sources, so check them against a primary source. Watch for the next inflation prints, Fed speakers, and whether the long end keeps rallying despite the tightening guidance.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "Kitco (wire)",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/us-stocks-and-yields-fall-fed-hikes-signals-more-rate-increases"
+        },
+        {
+          "name": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP"
+        },
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Oil swings and AI-stock jitters drive volatile markets",
+      "one_liner": "Oil and AI-stock moves are driving equities, with a global sell-off paused but not resolved.",
+      "detail": "AP reported on December 11 that Wall Street halted a global sell-off after oil prices dropped and AI stocks stabilized, at least for now. Brent fell about 6% to $84.77, which lifted airlines. By December 14 the Dow had extended a losing streak as a tech rally faded, and WTI settled at $77.73.\n\nTwo drivers stand out. Energy prices are tied to the Gulf security situation, and sentiment toward AI-linked equities is fragile. With the Fed guiding toward more hikes, high-valuation tech is exposed to rate risk.\n\nI could not find a reliable wrap for December 16. One source listed bitcoin near 46,550 on December 14, which conflicts with other data I saw, so treat that number with caution. Watch oil, the AI-heavy Nasdaq, and the year-end earnings run.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "AP via Times Free Press",
+          "url": "https://www.timesfreepress.com/news/2026/dec/11/wall-street-halts-a-global-sell-off-after-oil-prices-drop-and-ai-stocks-stabilize/"
+        },
+        {
+          "name": "Finviz",
+          "url": "https://finviz.com/news/433394/dow-extends-losing-streak-as-tech-rally-fades"
+        },
+        {
+          "name": "XTB",
+          "url": "https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-markets-gives-back-gains-and-await-earnings"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "US-Iran tension around Hormuz persists as US sanctions tighten",
+      "one_liner": "A downed US F-16 near Hormuz and tighter sanctions keep Gulf energy risk elevated.",
+      "detail": "A December 8 brief citing Reuters reported that Vice President JD Vance described a downed US Air Force F-16 near the Strait of Hormuz as reflecting an acceleration of activity in the region. Iran's foreign ministry downplayed the effect of tightened US sanctions.\n\nThis follows a long 2026 standoff over the strait. Earlier reporting covered a US blockade of Iranian ports and dueling claims about whether the waterway was open. I could not confirm the current status of the blockade or closure for this week.\n\nThe oil moves in recent sessions suggest the market is highly sensitive to any de-escalation or escalation headline. Watch CENTCOM statements, tanker transit data, and any talks.",
+      "sector": "Geopolitics",
+      "sources": [
+        {
+          "name": "FDD Overnight Brief (citing Reuters)",
+          "url": "https://www.fdd.org/overnight-brief/december-8-2026/"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/us-iran-war-hormuz-remains-closed-as-talks-continue-1.500638033"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "Putin reportedly agrees to a holiday ceasefire in Ukraine",
+      "one_liner": "A holiday truce would be a possible opening for talks, but it is unverified here.",
+      "detail": "A Reuters headline list dated December 11 said Putin agreed to a holiday ceasefire in Ukraine. I could not retrieve the full article, so the terms, duration and Kyiv's response are unconfirmed.\n\nA separate, undated CFR item said Hungary and Slovakia blocked a loan for Ukraine of more than $100 billion at a European Council summit. I could not confirm its year.\n\nWatch whether the truce holds and whether it leads to renewed negotiations, and how EU financing for Ukraine is resolved.",
+      "sector": "Geopolitics",
+      "sources": [
+        {
+          "name": "Reuters World News Summary (Devdiscourse)",
+          "url": "https://www.devdiscourse.com/article/international/4018944-reuters-world-news-summary"
+        },
+        {
+          "name": "CFR",
+          "url": "https://www.cfr.org/article/ukraine-shifts-nato-peace-talks-resume"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": true,
+      "summary": "AI-linked equities were fragile in recent sessions. A tech rally faded on December 14 after AP reported a sell-off had paused on December 11. Year-end earnings are the next test."
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "No new developments found for this week. The December 2025 executive order creating a DOJ AI Litigation Task Force to challenge state AI laws remains the framework. California's AI law took effect in January 2026, and New York's takes effect January 1, 2027."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "A US F-16 was reportedly downed near Hormuz around December 8, and sanctions on Iran tightened. Putin reportedly agreed to a holiday ceasefire in Ukraine around December 11. Both are unconfirmed by full articles."
+    },
+    {
+      "name": "China",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "The Fed hiked 25bp on December 9 and guided to more in 2027. The 10-year was near 4.96% and the curve flattened. Brent fell about 6% to $84.77 on December 11, and the Dow's losing streak extended on December 14."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": true,
+      "summary": "Brent fell to about $84.77 on December 11 and WTI settled at $77.73 on December 14. Prices remain tied to Gulf and Hormuz risk."
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": true,
+      "summary": "A downed US F-16 near the Strait of Hormuz was reported around December 8. No fresh information was found for this week."
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Thu 17",
+      "event": "Weekly US initial jobless claims (standard Thursday release; time unverified)",
+      "tag": "data"
+    },
+    {
+      "day": "Thu 17",
+      "event": "Possible central bank decisions this week (BoE, ECB, BoJ) given the Fed's hike. Dates unverified.",
+      "tag": "policy"
+    },
+    {
+      "day": "Fri 18",
+      "event": "Quarterly options and futures expiration (quad witching), the third Friday of December. Could add volatility.",
+      "tag": "other"
+    },
+    {
+      "day": "Fri 18",
+      "event": "Watch Hormuz and Iran headlines for oil-price moves into the weekend",
+      "tag": "critical"
+    },
+    {
+      "day": "Fri 18",
+      "event": "Watch for Ukraine holiday-ceasefire developments and EU Ukraine financing",
+      "tag": "defense"
+    },
+    {
+      "day": "Fri 18",
+      "event": "Late-December US data releases (PCE inflation and others). Dates unverified.",
+      "tag": "data"
+    }
+  ],
+  "deep_dive": null,
+  "pattern_watch": [
+    {
+      "title": "The Fed Is Tightening Into an Oil Fade It Will Misread",
+      "subtitle": "Speculative: the 2027 hike guidance is priced for an inflation problem that the Gulf is about to solve for it.",
+      "categories": [
+        "Markets",
+        "Energy"
+      ],
+      "content": "Speculative take: the market is treating the Fed's December 9 hike and its 2027 guidance as a sign that inflation is stuck. I think the bond market is right about the curve and wrong about the cause. Brent fell about 6% to $84.77 on December 11 and WTI settled at $77.73 on December 14. Oil is falling on demand fear and on Hormuz headline swings, not on a clean supply recovery. If energy keeps sliding into year-end, headline inflation will ease through the first half of 2027 without any help from the hikes, and the Fed will look like it tightened into a fading shock.\n\nThe 2s10s flattening to about 0.15% is the tell. A flat curve after a hike means traders expect policy to bite, then reverse. My bet is that the 10-year, near 4.96%, rallies hard once the next soft inflation print lands, and that the Fed's own dot plot becomes the thing that gets revised rather than the economy. Gold's roughly 2% jump on the decision fits this reading: it is a hedge against a policy error, not against inflation.\n\nThe wrong-footed trade is long energy equities into 2027 on the assumption that $85 Brent is a floor. Energy names that were priced for a Hormuz premium will lose that premium as the curve flattens and demand weakens. I would rather own duration than oil equities by spring. Watch the next inflation release and whether the long end keeps rallying despite hawkish guidance. If it does, this thesis is wrong and the Fed is credible."
+    },
+    {
+      "title": "Gulf Money Is the Quiet Backstop for AI Capex, and Hormuz Is Its Pressure Point",
+      "subtitle": "Speculative: a Hormuz escalation would force Gulf sovereign investors to sell AI exposure, not oil.",
+      "categories": [
+        "Applied Tech & Industry",
+        "Geopolitics",
+        "Markets"
+      ],
+      "content": "Speculative take: the AI-stock jitters that drove the Dow's losing streak into December 14 are being framed as valuation and rate risk. I think the more dangerous channel runs through the Gulf. Gulf sovereign investors such as Mubadala, PIF and ADIA have been significant backers of large AI infrastructure and private AI rounds. The briefing has the US-Iran standoff over Hormuz still unresolved, with a downed US F-16 reported near the strait around December 8 and tighter sanctions on Iran. That makes the Gulf's own revenue and liquidity a live variable for the AI trade.\n\nIf Hormuz tensions escalate, the first effect is oil up and tech down, which looks like the familiar risk-off pattern. The second effect is what matters. Gulf funds facing shipping disruption, sanctions exposure or a need for cash to defend their own currencies have a reason to sell liquid holdings. Public AI megacaps are the most liquid place to raise cash, so they are where selling would show up first. I am speculating that the AI sell-off that paused on December 11 is partly a preview of this, and that the market has not priced it as a geopolitical flow.\n\nThe sharp call: a Hormuz escalation hurts the AI trade more than an oil spike does, because it turns a sovereign-capital backstop into a forced seller. Watch whether AI-heavy Nasdaq names fall on days when Brent rises sharply, which would point to a flow story rather than a fundamentals story. Watch also any announcement of Gulf AI commitments being paused or restructured. If that does not happen even after a real escalation, I am wrong."
+    },
+    {
+      "title": "New York's January 1 AI Law Is the Real Test of Washington's Preemption Push",
+      "subtitle": "Speculative: the DOJ task force will fight California first, then settle the fight over New York's 2027 date.",
+      "categories": [
+        "AI Regulation & Governance",
+        "US Policy & Power",
+        "Applied Tech & Industry"
+      ],
+      "content": "Speculative take: the December 2025 executive order that created the DOJ AI Litigation Task Force is being read as a broad anti-state crusade. I think it is a more targeted bet, and the target is not California. California's AI law took effect in January 2026, so it is already live and litigation there is the slower, more uncertain path. New York's law takes effect January 1, 2027. That gives Washington and the industry a fixed deadline, and I expect the real fight to concentrate there, in the weeks before the date rather than in the courts.\n\nMy prediction is that the task force files or threatens action against New York's law and uses the threat to force a federal framework, probably by pairing preemption with a set of disclosure rules the big labs already accept. The labs that have lobbied hardest for a single national standard will quietly welcome this. Smaller AI firms, which cannot absorb a patchwork of state compliance costs, will be the ones who lose the most if no federal rule arrives.\n\nThe wrong-footed call: the state laws will not be struck down wholesale. They will be narrowed by negotiation, and the result will look like a win for industry consolidation rather than for the states or for the task force. Watch for any DOJ filing or letter aimed at New York before year-end, and for big AI companies publicly endorsing a federal standard in the same window. If neither happens by the new year, the task force is a messaging device and the preemption push is stalled."
+    },
+    {
+      "title": "A Holiday Truce in Ukraine Would Be a Hormuz Trade, Not a Peace Signal",
+      "subtitle": "Speculative: Moscow wants a quiet western flank while Washington is stuck on Iran and oil stays high.",
+      "categories": [
+        "Geopolitics",
+        "Energy",
+        "Defense & Security"
+      ],
+      "content": "Speculative take, and the underlying report is unverified: a Reuters headline list dated December 11 said Putin agreed to a holiday ceasefire in Ukraine. I could not confirm the terms, duration or Kyiv's reply. Treat everything below as a hypothesis built on that headline. I think the truce is less about ending the war and more about timing. The US is absorbing a reported downed F-16 near Hormuz and a tighter sanctions posture on Iran, and Washington's bandwidth for a second front is thin. A short pause in Ukraine lets Moscow keep its own position intact while the Gulf keeps oil prices elevated, which is the variable that actually helps Russian revenue.\n\nThat logic cuts against the defense trade. If the truce holds and talks resume, European defense procurement narratives lose urgency for the first half of 2027, and the EU financing fight over Ukraine, which the briefing notes was blocked by Hungary and Slovakia in an undated CFR item, gets harder to settle quickly. Energy sits in the middle. A Russia that wants stable Gulf-driven oil prices and a quiet Europe has every reason to stay quiet on supply while Hormuz stays tense.\n\nThe bold call: the holiday truce is the least important of these three variables for markets and the most important for European defense equities. Watch whether the truce is extended past the holidays, whether the Hungary and Slovakia blockage on the Ukraine loan is resolved, and whether Brent holds above the low $80s. If the truce collapses within a week and oil does not move, I have overrated Moscow's leverage over the Gulf."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "Burry follows through on PANW, CRWD shorts while going long retail plays",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU",
+      "summary": "Secondary reports say Burry shorted Palo Alto Networks and CrowdStrike during a cybersecurity rally and went long on retail names. He also published a ranking of 60 stocks on his Substack, which put Nvidia 44th and Palantir 55th. His net positioning is unclear, because a Nov 25 post reportedly said his long allocation was the highest in some time.",
+      "connection": "Relevant to the AI-stock jitters hitting the Nasdaq and the scrutiny of Nvidia. He remains skeptical of AI valuations."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "blog",
+      "signal": "strong",
+      "latest_title": "AI Computers",
+      "url": "https://stratechery.com/2026/ai-computers/",
+      "summary": "He argues the new paradigm is one AI across many devices, replacing the old model of one device running many apps. His weekly roundup also covers what perfect chip enforcement might cost, and he wrote about the Lakers RSN deal and the MLB lockout.",
+      "connection": "The chip enforcement piece bears on the Nvidia chip-smuggling scrutiny. The AI-device framing fits the AI-stock debate."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "substack",
+      "signal": "strong",
+      "latest_title": "Ridicule is a Feature",
+      "url": "https://www.notboring.co/p/ridicule-is-a-feature",
+      "summary": "He covers Dario Amodei's horse, Intelligent Media by Perfect\u2122, and making fun as a free-market mechanism. His Weekly Dose of Optimism #223 covers the Merge Doc, NASA images and the Reta Phase III trial.",
+      "connection": "This is a cultural take on AI hype and skepticism. It bears loosely on the AI-stock jitters."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "substack",
+      "signal": "strong",
+      "latest_title": "Google is cooking: Inside DeepMind's non-stop push to win the frontier",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "summary": "A podcast on how Google went from \"cooked\" to releasing the model of the year, with Neon. He also published a How I AI episode reviewing GPT-6.3 Astra and describing how Metaview reached 90% AI adoption company-wide.",
+      "connection": "It covers frontier-lab competition, which sits behind the AI-stock volatility and Nvidia's position."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}
