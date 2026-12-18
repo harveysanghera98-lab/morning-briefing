@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Briefing — Friday, December 18, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 0 24px 80px;
+    color: #111827; background: #fff; line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Header ─────────────────────────────────────────────── */
+  .header { padding-top: 40px; margin-bottom: 32px; }
+  .header-label {
+    font-size: 10px; font-weight: 600; letter-spacing: 0.12em;
+    color: #9CA3AF; text-transform: uppercase; margin-bottom: 8px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .header h1 {
+    font-size: 30px; font-weight: 700; color: #111827;
+    font-family: 'Source Serif 4', Georgia, serif;
+    line-height: 1.2; margin-bottom: 14px;
+  }
+  .status-bar {
+    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  .status-urgent {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; font-weight: 600; color: #DC2626;
+    background: #FEE2E2; padding: 4px 12px; border-radius: 4px;
+  }
+  .pulse-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: #DC2626;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+  .status-count { font-size: 12px; color: #6B7280; }
+
+  /* ── Tabs ────────────────────────────────────────────────── */
+  .tabs {
+    display: flex; gap: 2px; border-bottom: 1px solid #E5E7EB;
+    margin-bottom: 28px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  }
+  .tab {
+    padding: 10px 16px; font-size: 13px; font-weight: 500; color: #6B7280;
+    background: none; border: none; border-bottom: 2px solid transparent;
+    cursor: pointer; font-family: inherit; margin-bottom: -1px;
+    white-space: nowrap; transition: color 0.15s ease;
+  }
+  .tab:hover { color: #374151; }
+  .tab.active { font-weight: 700; color: #111827; border-bottom-color: #111827; }
+  .arc-nav-link {
+    margin-left: auto; padding: 9px 0 9px 12px;
+    font-size: 12px; color: #6B7280; text-decoration: none;
+    white-space: nowrap; display: flex; align-items: center; gap: 5px;
+    flex-shrink: 0; transition: color 0.15s ease;
+  }
+  .arc-nav-link:hover { color: #374151; }
+  .arc-nav-link svg { width: 13px; height: 13px; }
+  .section { display: none; }
+  .section.active { display: block; }
+  .hint { font-size: 13px; color: #6B7280; margin-bottom: 20px; }
+
+  /* ── Story cards ─────────────────────────────────────────── */
+  .story {
+    border: 1.5px solid #D1D5DB; border-radius: 10px;
+    padding: 20px 24px; margin-bottom: 16px;
+    cursor: pointer; background: #FAFAFA;
+    transition: border-color 0.2s ease, background 0.2s ease;
+    overflow: hidden;
+  }
+  .story:hover { border-color: #9CA3AF; }
+  .story.expanded-urgent  { background: #FEF2F2; border-color: #DC2626; }
+  .story.expanded-high    { background: #FFFBEB; border-color: #D97706; }
+  .story.expanded-tracking{ background: #F9FAFB; border-color: #6B7280; }
+  .story-top { display: flex; align-items: flex-start; gap: 16px; }
+  .story-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    margin-top: 13px; flex-shrink: 0;
+  }
+  .dot-urgent   { background: #DC2626; }
+  .dot-high     { background: #D97706; }
+  .dot-tracking { background: #6B7280; }
+  .story-content { flex: 1; min-width: 0; }
+  .story-meta {
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 8px; flex-wrap: wrap;
+  }
+  .priority-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.08em;
+    padding: 2px 8px; border-radius: 3px; text-transform: uppercase;
+  }
+  .tag-urgent   { color: #991B1B; background: #FEE2E2; border: 1px solid #FECACA; }
+  .tag-high     { color: #92400E; background: #FEF3C7; border: 1px solid #FDE68A; }
+  .tag-tracking { color: #374151; background: #F3F4F6; border: 1px solid #D1D5DB; }
+  .sector-label {
+    font-size: 9px; font-weight: 500; color: #9CA3AF;
+    letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  .story h3 {
+    font-size: 17px; font-weight: 700; color: #111827;
+    margin: 0 0 6px; line-height: 1.3;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .story .one-liner { font-size: 13.5px; color: #4B5563; line-height: 1.5; }
+  .chevron {
+    font-size: 18px; color: #9CA3AF; margin-top: 8px; flex-shrink: 0;
+    transition: transform 0.25s ease;
+  }
+  .story.expanded .chevron { transform: rotate(180deg); }
+  .story-detail {
+    max-height: 0; overflow: hidden; transition: max-height 0.5s ease;
+  }
+  .story.expanded .story-detail { max-height: 3000px; }
+  .story-detail-inner {
+    margin-top: 20px; padding-top: 18px;
+    border-top: 1px solid rgba(0,0,0,0.07);
+  }
+  .story-detail p {
+    font-size: 14px; color: #1F2937; line-height: 1.8;
+    margin-bottom: 16px; padding-left: 24px;
+  }
+  .story-detail p:last-child { margin-bottom: 4px; }
+
+  /* ── Sector items ────────────────────────────────────────── */
+  .sector-item {
+    padding: 14px 18px; border-radius: 8px; cursor: pointer;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+    transition: border-color 0.2s ease, background 0.2s ease;
+    margin-bottom: 8px;
+  }
+  .sector-item:hover { border-color: #9CA3AF; background: #F9FAFB; }
+  .sector-item.expanded { background: #EFF6FF; border-color: #3B82F6; }
+  .sector-top { display: flex; align-items: center; gap: 14px; }
+  .sector-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+  .sector-dot.active { background: #10B981; }
+  .sector-dot.quiet  { background: transparent; border: 1.5px solid #D1D5DB; }
+  .sector-name { font-size: 13.5px; font-weight: 600; color: #1F2937; }
+  .sector-summary {
+    font-size: 13.5px; color: #374151; line-height: 1.75;
+    margin: 12px 0 2px 23px; display: none;
+  }
+  .sector-item.expanded .sector-summary { display: block; }
+
+  /* ── Week ahead ──────────────────────────────────────────── */
+  .week-item {
+    display: flex; align-items: center; gap: 20px;
+    padding: 14px 20px; border-radius: 8px; margin-bottom: 8px;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+  }
+  .week-item.critical { background: #FEF2F2; border-color: #FECACA; }
+  .week-day {
+    font-size: 12px; font-weight: 700; color: #374151;
+    font-family: 'JetBrains Mono', monospace; min-width: 72px; flex-shrink: 0;
+  }
+  .week-event { font-size: 13.5px; color: #1F2937; flex: 1; line-height: 1.4; }
+  .week-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.06em;
+    padding: 3px 10px; border-radius: 3px; text-transform: uppercase; flex-shrink: 0;
+  }
+
+  /* ── Pattern cards ───────────────────────────────────────── */
+  .pattern {
+    padding: 22px 26px; border-radius: 10px; cursor: pointer;
+    background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+    border: 1px solid #334155; margin-bottom: 16px;
+    transition: border-color 0.2s ease; overflow: hidden;
+  }
+  .pattern:hover { border-color: #475569; }
+  .pattern.expanded { border-color: #64748B; }
+  .pattern-top {
+    display: flex; align-items: flex-start;
+    justify-content: space-between; gap: 16px;
+  }
+  .pattern-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.12em;
+    color: #94A3B8; margin-bottom: 8px; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .pattern h3 {
+    font-size: 18px; font-weight: 700; margin: 0 0 6px;
+    font-family: 'Source Serif 4', Georgia, serif; color: #F1F5F9;
+  }
+  .pattern .subtitle {
+    font-size: 13.5px; color: #94A3B8; font-weight: 500;
+    margin-bottom: 10px; line-height: 1.5;
+  }
+  .pattern-cats { display: flex; gap: 6px; flex-wrap: wrap; }
+  .pattern-cat {
+    font-size: 9px; font-weight: 600; letter-spacing: 0.04em;
+    color: #CBD5E1; background: #334155; padding: 2px 8px; border-radius: 3px;
+  }
+  .pattern .chevron { color: #64748B; flex-shrink: 0; }
+  .pattern.expanded .chevron { transform: rotate(180deg); }
+  .pattern-detail {
+    max-height: 0; overflow: hidden; transition: max-height 0.5s ease;
+  }
+  .pattern.expanded .pattern-detail { max-height: 2000px; }
+  .pattern-detail-inner {
+    margin-top: 18px; border-top: 1px solid #1E293B; padding-top: 18px;
+  }
+  .pattern-detail p {
+    font-size: 14px; color: #CBD5E1; line-height: 1.8; margin-bottom: 16px;
+  }
+  .pattern-detail p:last-child { margin-bottom: 4px; }
+
+  /* ── Deep Dive ───────────────────────────────────────────── */
+  .deep-dive { padding: 4px 0 0; }
+  .deep-dive-kicker {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
+    color: #6366F1; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; margin-bottom: 16px;
+  }
+  .deep-dive-kicker-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: #6366F1;
+  }
+  .deep-dive h2 {
+    font-size: 26px; font-weight: 700; color: #111827; line-height: 1.25;
+    font-family: 'Source Serif 4', Georgia, serif; margin-bottom: 14px;
+  }
+  .deep-dive .standfirst {
+    font-size: 16px; color: #374151; line-height: 1.6; font-weight: 500;
+    margin-bottom: 24px; padding-bottom: 24px;
+    border-bottom: 1px solid #E5E7EB;
+  }
+  .deep-dive-why {
+    font-size: 12.5px; color: #6B7280; font-style: italic;
+    margin-bottom: 28px; padding: 12px 16px;
+    background: #F5F3FF; border-left: 3px solid #6366F1;
+    border-radius: 0 6px 6px 0; line-height: 1.5;
+  }
+  .deep-dive .body p {
+    font-size: 15.5px; color: #1F2937; line-height: 1.85; margin-bottom: 22px;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .deep-dive .body p:last-child { margin-bottom: 0; }
+
+  /* ── Signal Scan ─────────────────────────────────────────── */
+  .sig-card {
+    padding: 14px 18px; border-radius: 8px; margin-bottom: 8px;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+    transition: border-color 0.15s ease;
+  }
+  .sig-card:not(.sig-quiet):hover { border-color: #D1D5DB; }
+  .sig-quiet { opacity: 0.45; }
+  .sig-header {
+    display: flex; align-items: center;
+    justify-content: space-between; margin-bottom: 7px;
+  }
+  .sig-left { display: flex; align-items: center; gap: 10px; }
+  .sig-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .sig-strong { background: #10B981; }
+  .sig-light  { background: #F59E0B; }
+  .sig-none   { background: #D1D5DB; }
+  .sig-name {
+    font-size: 13.5px; font-weight: 700; color: #111827; margin-right: 5px;
+  }
+  .sig-handle {
+    font-size: 11px; color: #9CA3AF;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .sig-source-badge {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.08em;
+    color: #6B7280; background: #F3F4F6; border: 1px solid #E5E7EB;
+    padding: 2px 7px; border-radius: 3px; text-transform: uppercase;
+  }
+  .sig-title {
+    display: block; font-size: 13.5px; font-weight: 600; color: #111827;
+    text-decoration: none; margin-bottom: 5px; line-height: 1.35;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .sig-title:hover { color: #3B82F6; }
+  .sig-summary {
+    font-size: 13px; color: #374151; line-height: 1.65; margin-bottom: 5px;
+  }
+  .sig-connection { font-size: 12px; color: #6366F1; font-style: italic; }
+  .sig-quiet-section { margin-top: 20px; }
+  .sig-quiet-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.10em;
+    color: #D1D5DB; text-transform: uppercase; margin-bottom: 8px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* ── Sources ─────────────────────────────────────────────── */
+  .story-sources, .deep-dive-sources {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 16px; padding-top: 14px;
+    border-top: 1px solid rgba(0,0,0,0.06);
+  }
+  .deep-dive-sources { margin-top: 28px; padding-top: 22px; border-top: 1px solid #E5E7EB; }
+  .sources-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.10em;
+    color: #9CA3AF; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; flex-shrink: 0;
+  }
+  .sources-list { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .source-link {
+    font-size: 12px; color: #3B82F6; text-decoration: none;
+    border-bottom: 1px solid #BFDBFE; line-height: 1.3; transition: color 0.15s;
+  }
+  .source-link:hover { color: #1D4ED8; border-bottom-color: #93C5FD; }
+  .source-sep { font-size: 11px; color: #D1D5DB; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-label">DAILY INTELLIGENCE BRIEFING</div>
+  <h1>Friday, December 18, 2026</h1>
+  <div class="status-bar">
+    <span class="status-urgent"><span class="pulse-dot"></span>&nbsp;0 URGENT</span>
+    <span class="status-count">6 of 11 sectors active</span>
+  </div>
+</div>
+
+<div class="tabs">
+  <button class="tab active" onclick="showSection('stories', this)">Top Stories</button>
+  <button class="tab" onclick="showSection('sectors', this)">Sector Scan</button>
+  <button class="tab" onclick="showSection('week', this)">Week Ahead</button>
+  <button class="tab" onclick="showSection('patterns', this)">Pattern Watch</button>
+  <button class="tab" onclick="showSection('deepdive', this)">Deep Dive</button>
+  <button class="tab" onclick="showSection('signals', this)">Signal Scan</button>
+  <a class="arc-nav-link" href="./archive.html">
+    Archive
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></svg>
+  </a>
+</div>
+
+<div id="stories" class="section active">
+  <p class="hint">Click any story to expand the full analysis.</p>
+  
+    <div class="story" data-priority="high" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-high"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-high">HIGH</span>
+            <span class="sector-label">Frontier Tech / AI</span>
+          </div>
+          <h3>Nvidia surges ~12% as AI-chip demand reignites; Micron slides after a record quarter</h3>
+          <div class="one-liner">A one-day swing of hundreds of billions in AI-hardware market value shows how sensitive the trade is to financing and guidance signals.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Nvidia rose roughly 11 to 12 percent on December 17, closing near $138 a share. Aggregators estimate the move added about $348 billion in market value. The Nasdaq reportedly gained sharply as well. Coverage ties the rally to renewed AI-chip demand and to reports of Anthropic's financing efforts.</p>
+<p>Micron reported record fiscal Q1 2027 results after the close, with adjusted EPS of about $39.93 against a consensus near $38.28. The guidance was a record too, but it reportedly fell short of the most bullish expectations of around $70 billion in revenue. Shares fell by high single digits after hours. Reports conflict on the exact revenue and guidance figures. The data below comes from aggregator and blog sources, not FT, WSJ or Reuters, so treat the figures as provisional.</p>
+<p>The divergence matters. Compute demand looks intact, but the market is now punishing anything short of a beat-and-raise in memory, and a debate is running over whether the memory boom is peaking. Watch Micron's Friday trading, HBM pricing commentary and any read-through to SK Hynix and Samsung.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/" target="_blank" rel="noopener">Motley Fool</a><span class="source-sep">·</span><a class="source-link" href="https://fourweekmba.com/ai-daily-roundup-17-dec-2026-nvidia-micron/" target="_blank" rel="noopener">FourWeekMBA</a><span class="source-sep">·</span><a class="source-link" href="https://benzinga.com/markets/prediction-markets/26/12/64255035/micron-earnings-memory-boom-peak" target="_blank" rel="noopener">Benzinga</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="high" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-high"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-high">HIGH</span>
+            <span class="sector-label">Applied Tech & Industry</span>
+          </div>
+          <h3>Anthropic reportedly seeks ~$17B debt package as AI financing scrutiny grows</h3>
+          <div class="one-liner">Debt-funded data-center buildout, and who absorbs the borrowing costs, is becoming the key AI-infrastructure risk question.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Briefings from December 17 and 18 report that Anthropic is in talks with Goldman Sachs, Apollo and Blackstone on a debt package of about $17 billion. They also report that Anthropic agreed to subsidize part of the bond interest for TeraWulf, a data-center landlord. Commentary reads that as a sign that even a top frontier lab, with Google credit support, must share its landlords' financing costs to get capacity built.</p>
+<p>These details come from secondary tech-briefing sites, not primary financial outlets, so the figures need confirmation from the FT, WSJ or Reuters. The same sources mention an Anthropic IPO and a lockup expiry as upcoming catalysts, but I could not verify the dates or terms.</p>
+<p>The optimistic view is that credit markets are willing to fund AI capacity at scale. The skeptical view is that rising reliance on structured debt and vendor-style support raises systemic risk, particularly with the Fed hiking. Watch for confirmation of the deal terms and for credit spreads on data-center paper.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.thecodew.com/2026/12/daily-tech-briefing-december-18-2026.html" target="_blank" rel="noopener">The CODEW (Dec 18 briefing)</a><span class="source-sep">·</span><a class="source-link" href="https://www.thecodew.com/2026/12/daily-tech-briefing-december-17-2026.html" target="_blank" rel="noopener">The CODEW (Dec 17 briefing)</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="high" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-high"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-high">HIGH</span>
+            <span class="sector-label">Markets</span>
+          </div>
+          <h3>Fed's December hike and 2027 projections keep rate pressure on risk assets</h3>
+          <div class="one-liner">The Fed under Warsh is tightening into strong growth, and the market now has to price more hikes in 2027.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>On December 9 the FOMC voted 12 to 0 to raise the funds rate by 25 basis points to 4.00 to 4.25 percent. It was the second hike of 2026, after September. Chair Kevin Warsh said inflation remains too high even with strong growth and a labor market near full employment. He said further action was needed and declined to give forward guidance.</p>
+<p>The median projection is about 4.1 percent at the end of 2026 and 4.6 percent at the end of 2027. That implies two or more further hikes next year. Warsh said he had received no email from Trump's team pushing for cuts. Coverage from CNBC, Fox Business and Chase is consistent on the main points. I did not find FT, WSJ or Reuters pieces in my searches, and the figures should be checked against the Fed's own statement.</p>
+<p>This is a week-old decision, but it frames the backdrop for Thursday's AI-chip swings, long-dated yields and the political friction between the White House and the Fed. Watch inflation prints, Treasury 30-year yields and any Trump response.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html" target="_blank" rel="noopener">CNBC</a><span class="source-sep">·</span><a class="source-link" href="https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026" target="_blank" rel="noopener">Fox Business</a><span class="source-sep">·</span><a class="source-link" href="https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points" target="_blank" rel="noopener">Chase</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="tracking" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-tracking"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-tracking">TRACKING</span>
+            <span class="sector-label">Geopolitics</span>
+          </div>
+          <h3>Lutnick grilled by senators over AI chips reaching China; Europe presses Beijing on Ukraine</h3>
+          <div class="one-liner">Export-control enforcement and Beijing's role in Ukraine diplomacy are running in parallel.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Commerce Secretary Howard Lutnick faced a Senate hearing in which senators pressed him on advanced chips reaching China. I only found a video summary, so the specifics are unconfirmed. The hearing coincided with Nvidia's rally, which keeps export-policy risk live for the whole chip complex.</p>
+<p>Separately, European leaders have been lobbying Beijing on Ukraine. Germany and China agreed on December 7 to coordinate more closely on peace efforts. Poland's Donald Tusk met Xi Jinping in Beijing on December 8 and urged China to use its influence on Moscow for a ceasefire. China has called for resumed Russia-Ukraine dialogue and safe Black Sea shipping. Beijing continues to frame the war as a crisis requiring talks and has offered no concrete pressure on Russia.</p>
+<p>Watch for follow-up on chip-diversion enforcement, any Commerce rule changes, and whether Beijing's diplomacy produces anything beyond statements.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html" target="_blank" rel="noopener">Yahoo Finance</a><span class="source-sep">·</span><a class="source-link" href="https://united24media.com/world/germany-urges-china-to-tell-putin-war-will-not-succeed-during-high-level-talks-in-beijing-25040" target="_blank" rel="noopener">United24 Media</a><span class="source-sep">·</span><a class="source-link" href="https://united24media.com/war-in-ukraine/poland-urges-china-to-use-its-influence-on-russia-to-push-for-ukraine-ceasefire-25059" target="_blank" rel="noopener">United24 Media (Poland)</a></div></div></div>
+      </div>
+    </div>
+</div>
+
+<div id="sectors" class="section">
+  <p class="hint">Green dot = real news today. Click to expand.</p>
+  
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Frontier Tech / AI</span>
+      </div>
+      <div class="sector-summary">Nvidia jumped about 12% on renewed AI-chip demand. Micron posted record results but fell after hours on guidance that missed the highest expectations. OpenAI's in-house Jalapeño inference chip (unveiled in August) remains a long-run threat to Nvidia's share.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Applied Tech & Industry</span>
+      </div>
+      <div class="sector-summary">Anthropic is reportedly negotiating about $17B in debt with Goldman, Apollo and Blackstone. It is also subsidizing a data-center landlord's bond interest. An IPO and lockup are cited as catalysts, but I could not verify dates.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">US Policy & Power</span>
+      </div>
+      <div class="sector-summary">Lutnick faced a Senate hearing that included questions on chips reaching China. The Fed under Warsh hiked on Dec 9 and projects more hikes in 2027, which sets up a tense relationship with the White House.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">AI Regulation & Governance</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Geopolitics</span>
+      </div>
+      <div class="sector-summary">Germany and Poland have pressed Beijing on Ukraine this month. China is calling for resumed Russia-Ukraine talks and Black Sea shipping safety, and for a permanent Gaza ceasefire. I found nothing verified for Dec 17 itself.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">China</span>
+      </div>
+      <div class="sector-summary">Beijing is positioning as a mediator on Ukraine while US senators scrutinize chip leakage to China. No fresh economic data was found in this run.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Markets</span>
+      </div>
+      <div class="sector-summary">The Nasdaq rallied sharply on Nvidia. The Fed funds rate is 4.00-4.25% after the Dec 9 hike, with 2027 projections implying more tightening. Micron fell after hours despite beating estimates.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Digital Finance</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Energy</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Defense & Security</span>
+      </div>
+      
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Labor & Workforce</span>
+      </div>
+      
+    </div>
+</div>
+
+<div id="week" class="section">
+  
+    <div class="week-item">
+      <span class="week-day">Fri 18</span>
+      <span class="week-event">Micron stock reaction to record FQ1 results and next-quarter guidance</span>
+      <span class="week-tag" style="color:#fff;background:#D97706">earnings</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Fri 18</span>
+      <span class="week-event">Quarterly options expiration (triple witching), which can amplify volatility after Thursday's AI-chip swings</span>
+      <span class="week-tag" style="color:#fff;background:#059669">data</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Fri 18</span>
+      <span class="week-event">Follow-up on Anthropic's reported ~$17B debt financing and any IPO or lockup news</span>
+      <span class="week-tag" style="color:#fff;background:#0891B2">tech</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Fri 18</span>
+      <span class="week-event">Possible fallout from Lutnick's Senate testimony on chip exports to China</span>
+      <span class="week-tag" style="color:#fff;background:#6366F1">policy</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Mon 21</span>
+      <span class="week-event">Start of the holiday-shortened trading week, with thinner liquidity</span>
+      <span class="week-tag" style="color:#fff;background:#059669">data</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Thu 24</span>
+      <span class="week-event">US equity markets expected to close early ahead of Christmas</span>
+      <span class="week-tag" style="color:#fff;background:#6B7280">other</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Fri 25</span>
+      <span class="week-event">Christmas Day: US markets closed</span>
+      <span class="week-tag" style="color:#fff;background:#6B7280">other</span>
+    </div>
+</div>
+
+<div id="patterns" class="section">
+  <p class="hint">Speculative analysis connecting dots across sectors. Click to expand.</p>
+  
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Micron Is the Canary, and Nvidia Is the Last Dance</h3>
+          <div class="subtitle">The memory cycle is peaking, and the Fed's hikes will make the top arrive faster (speculative)</div>
+          <div class="pattern-cats"><span class="pattern-cat">Frontier Tech / AI</span><span class="pattern-cat">Markets</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: the Nvidia rally on December 17 is the market celebrating the demand side while Micron's after-hours drop is the market pricing the supply side. A record quarter with guidance below the $70 billion whisper is what a cycle top looks like from the inside. Memory is the most commoditized, capex-hungry layer of the AI stack, and it is the layer most exposed to the cost of capital. A Fed that has just hiked and projects two more hikes in 2027 is raising the price of every new fab, every HBM line and every expansion order that the memory makers were planning to finance off the current margins.</p>
+<p>My bold call: SK Hynix and Samsung get hit harder than Micron over the next two sessions, because Korean memory names carry more of the HBM pricing exposure and more of the hyperscaler contract concentration. Nvidia does not need memory prices to keep rising, but it does need HBM to keep shipping at volume. If HBM pricing softens in any Q1 2027 commentary, the margin story shifts from Nvidia's gross margin to the supplier's gross margin, and the market will reprice the whole stack in a single session.</p>
+<p>What would prove me wrong: Micron's Friday trade recovering its after-hours losses on upbeat HBM pricing commentary, and no read-through weakness at Hynix or Samsung. Treat this as a hypothesis about the peak, not a short recommendation.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Anthropic Is Underwriting Its Own Landlords</h3>
+          <div class="subtitle">Subsidized bond interest is a vendor guarantee in disguise, and rate hikes will test it (speculative)</div>
+          <div class="pattern-cats"><span class="pattern-cat">Applied Tech & Industry</span><span class="pattern-cat">Markets</span><span class="pattern-cat">US Policy & Power</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: when a frontier lab agrees to subsidize a data-center landlord's bond interest, that is not a customer relationship. It is a credit enhancement that sits outside the lab's balance sheet and inside the landlord's cost structure. Combined with the reported $17 billion debt talks with Goldman, Apollo and Blackstone, it looks like the AI buildout is being financed through a loop in which the lab's creditworthiness, backed by Google, underwrites the capacity that the lab itself consumes. Calling this a sign of strength misreads it. It is a sign that the capacity is not financeable on the landlord's own paper at current spreads.</p>
+<p>The Fed angle is what makes this dangerous. A December hike to 4.00 to 4.25 percent, followed by a median projection implying higher rates in 2027, means the floating or refinancing cost on these structures rises just as the leases come up for renewal. The first data-center paper that gets marked down will not be a lab's debt. It will be a landlord's bond that the lab quietly backstopped, and the losses will land on the private credit funds that bought it on the assumption that the lab's interest subsidy was permanent.</p>
+<p>Bold prediction: within two quarters, a major private credit fund discloses a data-center exposure with a vendor-support clause that analysts did not fully model. Verify the deal terms with the FT, WSJ or Reuters before relying on any of this, because the briefing figures come from secondary sites.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Chips for Ukraine Optics: Beijing Is Buying Time With Diplomacy</h3>
+          <div class="subtitle">Export-control leniency is the bargaining chip Beijing wants in return for looking like a peacemaker (speculative)</div>
+          <div class="pattern-cats"><span class="pattern-cat">US Policy & Power</span><span class="pattern-cat">China</span><span class="pattern-cat">Geopolitics</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: Beijing is spending its diplomatic capital on Ukraine at exactly the moment Washington is asking hard questions about chips leaking to China. Germany coordinated with China on peace efforts on December 7, Poland's Tusk pressed Xi on December 8, and Beijing responded with calls for resumed dialogue and Black Sea shipping safety. None of that has produced concrete pressure on Moscow. That is the point. China gets to be the indispensable interlocutor without paying any cost in Russia, and the value of that position is measured in how much Western governments are willing to soften other demands, including export enforcement.</p>
+<p>My sharp take: the Lutnick hearing will produce a lot of rhetoric and very little tightening of the rules that matter most. Washington's Ukraine diplomacy depends on Beijing's cooperation, and Nvidia's China revenue is a line item the administration does not want to be seen cutting during a rally. The likely outcome is enforcement theater against smaller diversion networks while the larger flows continue through intermediaries. Expect any Commerce rule change to target paperwork, not capability.</p>
+<p>What would prove me wrong: a named enforcement action against a major Chinese buyer, or a Beijing move on Russian energy or arms transfers that Europeans can publicly credit. Neither is in the briefing, so both would be surprises.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Warsh Tightens Into an AI Capex Boom and Trump Will Break First</h3>
+          <div class="subtitle">A 2027 hike path collides with the hyperscaler capex cycle, and the White House will not accept that quietly (speculative)</div>
+          <div class="pattern-cats"><span class="pattern-cat">US Policy & Power</span><span class="pattern-cat">Markets</span><span class="pattern-cat">Frontier Tech / AI</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: Chair Kevin Warsh is tightening into strong growth, declining to give forward guidance, and saying inflation is still too high. That is a central banker who has decided the AI boom is not his problem to manage. The hyperscalers and labs, meanwhile, are financing record capex with debt whose cost is rising. The median projection of 4.6 percent at end-2027 implies that the cheap-money window that made the AI trade possible is closing, and the market has not finished repricing that.</p>
+<p>My bold call: Trump publicly attacks Warsh over rates before the first 2027 hike, and he does it by name, citing housing or growth rather than AI. The briefing says Warsh reports receiving no email from the White House pushing for cuts, which reads less like independence and more like a standoff. Once the political fight starts, long-dated Treasury yields become a referendum on Fed credibility, and the AI infrastructure names with the most floating-rate and refinancing exposure get hit first.</p>
+<p>Watch the 30-year Treasury yield after the next inflation print and any Truth Social post naming the Fed. If yields rise while the Fed holds its line, the trade is on. If the White House stays quiet, I am wrong about the political friction.</p></div>
+      </div>
+    </div>
+</div>
+
+<div id="deepdive" class="section">
+  
+  <div class="deep-dive">
+    <div class="deep-dive-kicker">
+      <span class="deep-dive-kicker-dot"></span>TODAY'S DEEP DIVE
+    </div>
+    <h2>The Great Reflation Wave Breaks: ECB Hikes, Bank of England Blinks by One Vote</h2>
+    <div class="standfirst">Five central banks were set to tighten within ten days, but a one-vote Bank of England hold shows that the world's rate-hiking club is already splitting over supply shocks.</div>
+    <div class="deep-dive-why">The ECB hiked and the Bank of England held by a single vote on Thursday, and the Bank of Japan's decision lands today, which makes this the week the global tightening wave either hardens or fragments.</div>
+    <div class="body"><p>The last full week before the holidays brought the closest thing to a synchronized global tightening since 2022. The Federal Reserve raised its target range a quarter point to 4.00 to 4.25 percent on December 9, unanimously, with nine officials penciling in two more hikes next year. On Thursday the European Central Bank followed, lifting its deposit rate to 2.75 percent, its third increase of 2026, effective December 23. The same day, the Bank of England held Bank Rate at 4 percent by a 5-4 vote. Markets had priced a rise. The Bank of Japan, which was widely expected to move from 1.25 to 1.5 percent at its December 17-18 meeting, concludes its decision today. I could not confirm the outcome at the time of writing.</p>
+<p>The hook is the split. All four Bank of England dissenters wanted 4.25 percent, and none wanted a cut. Governor Andrew Bailey cast the deciding vote to hold, and the Bank said a further rise as soon as February is possible. It cited a lower projected inflation peak than it saw in November, when it raised from 3.75 to 4 percent. The ECB, for its part, declined to commit to a path. Some analysts, ING among them, think this could be the last hike of the cycle.</p>
+<p>The context is unusual. Two years ago the consensus was that the post-pandemic tightening had ended and that central banks were drifting toward cuts. Instead, 2026 has delivered energy-linked supply shocks, strong AI-driven investment demand, and sticky services inflation. Together these have pushed policymakers back into hiking mode. The 2026 wave is as broad as 2022's, but far shallower: a few quarter-point moves rather than the 75-basis-point lurches of that cycle. The question hanging over the week is which bank stops first.</p>
+<p>There are at least three competing readings. The hawkish one holds that inflation expectations are the real battleground. After five years of above-target prices, households and firms are primed to treat each shock as persistent, so the risk of acting late outweighs the risk of acting early. The four Bank of England dissenters embody this view, as do the Fed officials who see more hikes coming.</p>
+<p>The patient reading says that supply shocks are by nature transitory, that rate hikes cannot produce oil or shipping capacity, and that tightening into them mostly destroys demand. The Bank of England majority points to a lower inflation peak and to a UK labor market that is softening. Bailey's casting vote suggests how finely balanced the call was.</p>
+<p>A third, more structural reading focuses on divergence. The Fed is raising in the face of strong US investment and has a politically charged chair, a tension this briefing has covered before. Europe is more exposed to energy costs and weaker growth. Japan is normalizing from near zero, where each move also shifts global carry trades. Seen this way, there is no single cycle at all. There are several domestic cycles that happen to overlap in the calendar. Currency moves would then carry as much of the adjustment as the rates themselves.</p>
+<p>The stakes reach beyond central bank rooms. Higher policy rates raise financing costs for the data-center buildout, for governments with large deficits, and for leveraged equity positions that were built when cuts looked likely. A hawkish Fed, an ECB that has paused its guidance, and a Japan that is raising for the first time in a long while together tighten global dollar and yen liquidity at the margin.</p>
+<p>What to watch: first, the BoJ outcome and Ueda's press conference, especially any signal on the pace of further hikes and the yen's reaction. Second, the Bank of England's February meeting, where one more hawkish vote would likely tip the balance. Third, January data on euro-area services inflation and US core PCE, which will decide whether the ECB's mild language was a pause or an ending. Finally, the Fed's late-January meeting will show whether the nine officials who expect two more hikes are the center of the committee or its hawkish edge.</p></div>
+    <div class="deep-dive-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html" target="_blank" rel="noopener">CNBC</a><span class="source-sep">·</span><a class="source-link" href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html" target="_blank" rel="noopener">European Central Bank</a><span class="source-sep">·</span><a class="source-link" href="https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html" target="_blank" rel="noopener">CNBC</a><span class="source-sep">·</span><a class="source-link" href="https://www.bloomberg.com/news/features/2026-12-10/fed-ecb-boe-consider-rate-hikes-to-counter-inflation-supply-shocks" target="_blank" rel="noopener">Bloomberg</a><span class="source-sep">·</span><a class="source-link" href="https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike" target="_blank" rel="noopener">Nikkei Asia</a></div></div>
+  </div>
+</div>
+
+<div id="signals" class="section">
+  <p class="hint">Recent output from tracked voices. Green = substantive new piece. Amber = light post. Grey = quiet.</p>
+  
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-light"></div>
+          <div><span class="sig-name">Michael Burry</span><span class="sig-handle">@michaeljburry</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      <a class="sig-title" href="https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU" target="_blank" rel="noopener">Burry follows through on PANW, CRWD shorts while going long retail plays</a><div class="sig-summary">Secondary reports say Burry shorted Palo Alto Networks and CrowdStrike during a cybersecurity rally and went long on retail names. He also published a ranking of 60 stocks on his Substack, which put Nvidia 44th and Palantir 55th. His net positioning is unclear, because a Nov 25 post reportedly said his long allocation was the highest in some time.</div><div class="sig-connection">↳ Relevant to the AI-stock jitters hitting the Nasdaq and the scrutiny of Nvidia. He remains skeptical of AI valuations.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-strong"></div>
+          <div><span class="sig-name">Ben Thompson</span><span class="sig-handle">@stratechery</span></div>
+        </div>
+        <span class="sig-source-badge">BLOG</span>
+      </div>
+      <a class="sig-title" href="https://stratechery.com/2026/ai-computers/" target="_blank" rel="noopener">AI Computers</a><div class="sig-summary">He argues the new paradigm is one AI across many devices, replacing the old model of one device running many apps. His weekly roundup also covers what perfect chip enforcement might cost, and he wrote about the Lakers RSN deal and the MLB lockout.</div><div class="sig-connection">↳ The chip enforcement piece bears on the Nvidia chip-smuggling scrutiny. The AI-device framing fits the AI-stock debate.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-strong"></div>
+          <div><span class="sig-name">Packy McCormick</span><span class="sig-handle">@packym</span></div>
+        </div>
+        <span class="sig-source-badge">SUBSTACK</span>
+      </div>
+      <a class="sig-title" href="https://www.notboring.co/p/ridicule-is-a-feature" target="_blank" rel="noopener">Ridicule is a Feature</a><div class="sig-summary">He covers Dario Amodei's horse, Intelligent Media by Perfect™, and making fun as a free-market mechanism. His Weekly Dose of Optimism #223 covers the Merge Doc, NASA images and the Reta Phase III trial.</div><div class="sig-connection">↳ This is a cultural take on AI hype and skepticism. It bears loosely on the AI-stock jitters.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-strong"></div>
+          <div><span class="sig-name">Lenny Rachitsky</span><span class="sig-handle">@lennysan</span></div>
+        </div>
+        <span class="sig-source-badge">SUBSTACK</span>
+      </div>
+      <a class="sig-title" href="https://www.lennysnewsletter.com/p/google-is-cooking" target="_blank" rel="noopener">Google is cooking: Inside DeepMind's non-stop push to win the frontier</a><div class="sig-summary">A podcast on how Google went from "cooked" to releasing the model of the year, with Neon. He also published a How I AI episode reviewing GPT-6.3 Astra and describing how Metaview reached 90% AI adoption company-wide.</div><div class="sig-connection">↳ It covers frontier-lab competition, which sits behind the AI-stock volatility and Nvidia's position.</div>
+    </div>
+    <div class="sig-quiet-section">
+      <div class="sig-quiet-label">QUIET THIS PERIOD — 12 voices</div>
+      
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Leopold Aschenbrenner</span><span class="sig-handle">@leopoldasch</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Dan Wang</span><span class="sig-handle">@dkwang</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Nathan Benaich</span><span class="sig-handle">@nathanbenaich</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Stanley Druckenmiller</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Byrne Hobart</span><span class="sig-handle">@byrnehobart</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Paul Graham</span><span class="sig-handle">@paulg</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Benedict Evans</span><span class="sig-handle">@benedictevans</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">CJ Gustafson</span><span class="sig-handle">@cjgus</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Andrej Karpathy</span><span class="sig-handle">@karpathy</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Ilya Sutskever</span><span class="sig-handle">@ilyasut</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Noam Brown</span><span class="sig-handle">@noambrown</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">François Chollet</span><span class="sig-handle">@fchollet</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    </div>
+</div>
+
+<script>
+function showSection(id, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+function toggleStory(el) {
+  const p = el.dataset.priority;
+  if (el.classList.contains('expanded')) {
+    el.classList.remove('expanded', 'expanded-urgent', 'expanded-high', 'expanded-tracking');
+  } else {
+    el.classList.add('expanded', 'expanded-' + p);
+  }
+}
+function toggleSector(el)  { el.classList.toggle('expanded'); }
+function togglePattern(el) { el.classList.toggle('expanded'); }
+</script>
+</body>
+</html>

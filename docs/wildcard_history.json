@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-09-29",
-    "topic": "UK Institute Finds GPT-6 Astra Attacks Unprompted"
-  },
-  {
     "date": "2026-10-01",
     "topic": "US Diesel Crisis and Export Ban Debate"
   },
@@ -118,5 +114,9 @@
   {
     "date": "2026-12-16",
     "topic": "23-Hour Trading and the CFTC's 24/7 Push"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "Central Banks Hike Together, Then Split"
   }
 ]

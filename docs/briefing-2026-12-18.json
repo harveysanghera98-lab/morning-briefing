@@ -1,0 +1,410 @@
+{
+  "top_stories": [
+    {
+      "priority": "high",
+      "headline": "Nvidia surges ~12% as AI-chip demand reignites; Micron slides after a record quarter",
+      "one_liner": "A one-day swing of hundreds of billions in AI-hardware market value shows how sensitive the trade is to financing and guidance signals.",
+      "detail": "Nvidia rose roughly 11 to 12 percent on December 17, closing near $138 a share. Aggregators estimate the move added about $348 billion in market value. The Nasdaq reportedly gained sharply as well. Coverage ties the rally to renewed AI-chip demand and to reports of Anthropic's financing efforts.\n\nMicron reported record fiscal Q1 2027 results after the close, with adjusted EPS of about $39.93 against a consensus near $38.28. The guidance was a record too, but it reportedly fell short of the most bullish expectations of around $70 billion in revenue. Shares fell by high single digits after hours. Reports conflict on the exact revenue and guidance figures. The data below comes from aggregator and blog sources, not FT, WSJ or Reuters, so treat the figures as provisional.\n\nThe divergence matters. Compute demand looks intact, but the market is now punishing anything short of a beat-and-raise in memory, and a debate is running over whether the memory boom is peaking. Watch Micron's Friday trading, HBM pricing commentary and any read-through to SK Hynix and Samsung.",
+      "sector": "Frontier Tech / AI",
+      "sources": [
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+        },
+        {
+          "name": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-daily-roundup-17-dec-2026-nvidia-micron/"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://benzinga.com/markets/prediction-markets/26/12/64255035/micron-earnings-memory-boom-peak"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Anthropic reportedly seeks ~$17B debt package as AI financing scrutiny grows",
+      "one_liner": "Debt-funded data-center buildout, and who absorbs the borrowing costs, is becoming the key AI-infrastructure risk question.",
+      "detail": "Briefings from December 17 and 18 report that Anthropic is in talks with Goldman Sachs, Apollo and Blackstone on a debt package of about $17 billion. They also report that Anthropic agreed to subsidize part of the bond interest for TeraWulf, a data-center landlord. Commentary reads that as a sign that even a top frontier lab, with Google credit support, must share its landlords' financing costs to get capacity built.\n\nThese details come from secondary tech-briefing sites, not primary financial outlets, so the figures need confirmation from the FT, WSJ or Reuters. The same sources mention an Anthropic IPO and a lockup expiry as upcoming catalysts, but I could not verify the dates or terms.\n\nThe optimistic view is that credit markets are willing to fund AI capacity at scale. The skeptical view is that rising reliance on structured debt and vendor-style support raises systemic risk, particularly with the Fed hiking. Watch for confirmation of the deal terms and for credit spreads on data-center paper.",
+      "sector": "Applied Tech & Industry",
+      "sources": [
+        {
+          "name": "The CODEW (Dec 18 briefing)",
+          "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-18-2026.html"
+        },
+        {
+          "name": "The CODEW (Dec 17 briefing)",
+          "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-17-2026.html"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Fed's December hike and 2027 projections keep rate pressure on risk assets",
+      "one_liner": "The Fed under Warsh is tightening into strong growth, and the market now has to price more hikes in 2027.",
+      "detail": "On December 9 the FOMC voted 12 to 0 to raise the funds rate by 25 basis points to 4.00 to 4.25 percent. It was the second hike of 2026, after September. Chair Kevin Warsh said inflation remains too high even with strong growth and a labor market near full employment. He said further action was needed and declined to give forward guidance.\n\nThe median projection is about 4.1 percent at the end of 2026 and 4.6 percent at the end of 2027. That implies two or more further hikes next year. Warsh said he had received no email from Trump's team pushing for cuts. Coverage from CNBC, Fox Business and Chase is consistent on the main points. I did not find FT, WSJ or Reuters pieces in my searches, and the figures should be checked against the Fed's own statement.\n\nThis is a week-old decision, but it frames the backdrop for Thursday's AI-chip swings, long-dated yields and the political friction between the White House and the Fed. Watch inflation prints, Treasury 30-year yields and any Trump response.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+        },
+        {
+          "name": "Chase",
+          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "Lutnick grilled by senators over AI chips reaching China; Europe presses Beijing on Ukraine",
+      "one_liner": "Export-control enforcement and Beijing's role in Ukraine diplomacy are running in parallel.",
+      "detail": "Commerce Secretary Howard Lutnick faced a Senate hearing in which senators pressed him on advanced chips reaching China. I only found a video summary, so the specifics are unconfirmed. The hearing coincided with Nvidia's rally, which keeps export-policy risk live for the whole chip complex.\n\nSeparately, European leaders have been lobbying Beijing on Ukraine. Germany and China agreed on December 7 to coordinate more closely on peace efforts. Poland's Donald Tusk met Xi Jinping in Beijing on December 8 and urged China to use its influence on Moscow for a ceasefire. China has called for resumed Russia-Ukraine dialogue and safe Black Sea shipping. Beijing continues to frame the war as a crisis requiring talks and has offered no concrete pressure on Russia.\n\nWatch for follow-up on chip-diversion enforcement, any Commerce rule changes, and whether Beijing's diplomacy produces anything beyond statements.",
+      "sector": "Geopolitics",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html"
+        },
+        {
+          "name": "United24 Media",
+          "url": "https://united24media.com/world/germany-urges-china-to-tell-putin-war-will-not-succeed-during-high-level-talks-in-beijing-25040"
+        },
+        {
+          "name": "United24 Media (Poland)",
+          "url": "https://united24media.com/war-in-ukraine/poland-urges-china-to-use-its-influence-on-russia-to-push-for-ukraine-ceasefire-25059"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "Nvidia jumped about 12% on renewed AI-chip demand. Micron posted record results but fell after hours on guidance that missed the highest expectations. OpenAI's in-house Jalape\u00f1o inference chip (unveiled in August) remains a long-run threat to Nvidia's share."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": true,
+      "summary": "Anthropic is reportedly negotiating about $17B in debt with Goldman, Apollo and Blackstone. It is also subsidizing a data-center landlord's bond interest. An IPO and lockup are cited as catalysts, but I could not verify dates."
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": true,
+      "summary": "Lutnick faced a Senate hearing that included questions on chips reaching China. The Fed under Warsh hiked on Dec 9 and projects more hikes in 2027, which sets up a tense relationship with the White House."
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "Germany and Poland have pressed Beijing on Ukraine this month. China is calling for resumed Russia-Ukraine talks and Black Sea shipping safety, and for a permanent Gaza ceasefire. I found nothing verified for Dec 17 itself."
+    },
+    {
+      "name": "China",
+      "has_news": true,
+      "summary": "Beijing is positioning as a mediator on Ukraine while US senators scrutinize chip leakage to China. No fresh economic data was found in this run."
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "The Nasdaq rallied sharply on Nvidia. The Fed funds rate is 4.00-4.25% after the Dec 9 hike, with 2027 projections implying more tightening. Micron fell after hours despite beating estimates."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Fri 18",
+      "event": "Micron stock reaction to record FQ1 results and next-quarter guidance",
+      "tag": "earnings"
+    },
+    {
+      "day": "Fri 18",
+      "event": "Quarterly options expiration (triple witching), which can amplify volatility after Thursday's AI-chip swings",
+      "tag": "data"
+    },
+    {
+      "day": "Fri 18",
+      "event": "Follow-up on Anthropic's reported ~$17B debt financing and any IPO or lockup news",
+      "tag": "tech"
+    },
+    {
+      "day": "Fri 18",
+      "event": "Possible fallout from Lutnick's Senate testimony on chip exports to China",
+      "tag": "policy"
+    },
+    {
+      "day": "Mon 21",
+      "event": "Start of the holiday-shortened trading week, with thinner liquidity",
+      "tag": "data"
+    },
+    {
+      "day": "Thu 24",
+      "event": "US equity markets expected to close early ahead of Christmas",
+      "tag": "other"
+    },
+    {
+      "day": "Fri 25",
+      "event": "Christmas Day: US markets closed",
+      "tag": "other"
+    }
+  ],
+  "deep_dive": {
+    "topic": "Central Banks Hike Together, Then Split",
+    "headline": "The Great Reflation Wave Breaks: ECB Hikes, Bank of England Blinks by One Vote",
+    "standfirst": "Five central banks were set to tighten within ten days, but a one-vote Bank of England hold shows that the world's rate-hiking club is already splitting over supply shocks.",
+    "body": "The last full week before the holidays brought the closest thing to a synchronized global tightening since 2022. The Federal Reserve raised its target range a quarter point to 4.00 to 4.25 percent on December 9, unanimously, with nine officials penciling in two more hikes next year. On Thursday the European Central Bank followed, lifting its deposit rate to 2.75 percent, its third increase of 2026, effective December 23. The same day, the Bank of England held Bank Rate at 4 percent by a 5-4 vote. Markets had priced a rise. The Bank of Japan, which was widely expected to move from 1.25 to 1.5 percent at its December 17-18 meeting, concludes its decision today. I could not confirm the outcome at the time of writing.\n\nThe hook is the split. All four Bank of England dissenters wanted 4.25 percent, and none wanted a cut. Governor Andrew Bailey cast the deciding vote to hold, and the Bank said a further rise as soon as February is possible. It cited a lower projected inflation peak than it saw in November, when it raised from 3.75 to 4 percent. The ECB, for its part, declined to commit to a path. Some analysts, ING among them, think this could be the last hike of the cycle.\n\nThe context is unusual. Two years ago the consensus was that the post-pandemic tightening had ended and that central banks were drifting toward cuts. Instead, 2026 has delivered energy-linked supply shocks, strong AI-driven investment demand, and sticky services inflation. Together these have pushed policymakers back into hiking mode. The 2026 wave is as broad as 2022's, but far shallower: a few quarter-point moves rather than the 75-basis-point lurches of that cycle. The question hanging over the week is which bank stops first.\n\nThere are at least three competing readings. The hawkish one holds that inflation expectations are the real battleground. After five years of above-target prices, households and firms are primed to treat each shock as persistent, so the risk of acting late outweighs the risk of acting early. The four Bank of England dissenters embody this view, as do the Fed officials who see more hikes coming.\n\nThe patient reading says that supply shocks are by nature transitory, that rate hikes cannot produce oil or shipping capacity, and that tightening into them mostly destroys demand. The Bank of England majority points to a lower inflation peak and to a UK labor market that is softening. Bailey's casting vote suggests how finely balanced the call was.\n\nA third, more structural reading focuses on divergence. The Fed is raising in the face of strong US investment and has a politically charged chair, a tension this briefing has covered before. Europe is more exposed to energy costs and weaker growth. Japan is normalizing from near zero, where each move also shifts global carry trades. Seen this way, there is no single cycle at all. There are several domestic cycles that happen to overlap in the calendar. Currency moves would then carry as much of the adjustment as the rates themselves.\n\nThe stakes reach beyond central bank rooms. Higher policy rates raise financing costs for the data-center buildout, for governments with large deficits, and for leveraged equity positions that were built when cuts looked likely. A hawkish Fed, an ECB that has paused its guidance, and a Japan that is raising for the first time in a long while together tighten global dollar and yen liquidity at the margin.\n\nWhat to watch: first, the BoJ outcome and Ueda's press conference, especially any signal on the pace of further hikes and the yen's reaction. Second, the Bank of England's February meeting, where one more hawkish vote would likely tip the balance. Third, January data on euro-area services inflation and US core PCE, which will decide whether the ECB's mild language was a pause or an ending. Finally, the Fed's late-January meeting will show whether the nine officials who expect two more hikes are the center of the committee or its hawkish edge.",
+    "why_today": "The ECB hiked and the Bank of England held by a single vote on Thursday, and the Bank of Japan's decision lands today, which makes this the week the global tightening wave either hardens or fragments.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+      },
+      {
+        "name": "European Central Bank",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/features/2026-12-10/fed-ecb-boe-consider-rate-hikes-to-counter-inflation-supply-shocks"
+      },
+      {
+        "name": "Nikkei Asia",
+        "url": "https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike"
+      }
+    ]
+  },
+  "pattern_watch": [
+    {
+      "title": "Micron Is the Canary, and Nvidia Is the Last Dance",
+      "subtitle": "The memory cycle is peaking, and the Fed's hikes will make the top arrive faster (speculative)",
+      "categories": [
+        "Frontier Tech / AI",
+        "Markets"
+      ],
+      "content": "Speculative: the Nvidia rally on December 17 is the market celebrating the demand side while Micron's after-hours drop is the market pricing the supply side. A record quarter with guidance below the $70 billion whisper is what a cycle top looks like from the inside. Memory is the most commoditized, capex-hungry layer of the AI stack, and it is the layer most exposed to the cost of capital. A Fed that has just hiked and projects two more hikes in 2027 is raising the price of every new fab, every HBM line and every expansion order that the memory makers were planning to finance off the current margins.\n\nMy bold call: SK Hynix and Samsung get hit harder than Micron over the next two sessions, because Korean memory names carry more of the HBM pricing exposure and more of the hyperscaler contract concentration. Nvidia does not need memory prices to keep rising, but it does need HBM to keep shipping at volume. If HBM pricing softens in any Q1 2027 commentary, the margin story shifts from Nvidia's gross margin to the supplier's gross margin, and the market will reprice the whole stack in a single session.\n\nWhat would prove me wrong: Micron's Friday trade recovering its after-hours losses on upbeat HBM pricing commentary, and no read-through weakness at Hynix or Samsung. Treat this as a hypothesis about the peak, not a short recommendation."
+    },
+    {
+      "title": "Anthropic Is Underwriting Its Own Landlords",
+      "subtitle": "Subsidized bond interest is a vendor guarantee in disguise, and rate hikes will test it (speculative)",
+      "categories": [
+        "Applied Tech & Industry",
+        "Markets",
+        "US Policy & Power"
+      ],
+      "content": "Speculative: when a frontier lab agrees to subsidize a data-center landlord's bond interest, that is not a customer relationship. It is a credit enhancement that sits outside the lab's balance sheet and inside the landlord's cost structure. Combined with the reported $17 billion debt talks with Goldman, Apollo and Blackstone, it looks like the AI buildout is being financed through a loop in which the lab's creditworthiness, backed by Google, underwrites the capacity that the lab itself consumes. Calling this a sign of strength misreads it. It is a sign that the capacity is not financeable on the landlord's own paper at current spreads.\n\nThe Fed angle is what makes this dangerous. A December hike to 4.00 to 4.25 percent, followed by a median projection implying higher rates in 2027, means the floating or refinancing cost on these structures rises just as the leases come up for renewal. The first data-center paper that gets marked down will not be a lab's debt. It will be a landlord's bond that the lab quietly backstopped, and the losses will land on the private credit funds that bought it on the assumption that the lab's interest subsidy was permanent.\n\nBold prediction: within two quarters, a major private credit fund discloses a data-center exposure with a vendor-support clause that analysts did not fully model. Verify the deal terms with the FT, WSJ or Reuters before relying on any of this, because the briefing figures come from secondary sites."
+    },
+    {
+      "title": "Chips for Ukraine Optics: Beijing Is Buying Time With Diplomacy",
+      "subtitle": "Export-control leniency is the bargaining chip Beijing wants in return for looking like a peacemaker (speculative)",
+      "categories": [
+        "US Policy & Power",
+        "China",
+        "Geopolitics"
+      ],
+      "content": "Speculative: Beijing is spending its diplomatic capital on Ukraine at exactly the moment Washington is asking hard questions about chips leaking to China. Germany coordinated with China on peace efforts on December 7, Poland's Tusk pressed Xi on December 8, and Beijing responded with calls for resumed dialogue and Black Sea shipping safety. None of that has produced concrete pressure on Moscow. That is the point. China gets to be the indispensable interlocutor without paying any cost in Russia, and the value of that position is measured in how much Western governments are willing to soften other demands, including export enforcement.\n\nMy sharp take: the Lutnick hearing will produce a lot of rhetoric and very little tightening of the rules that matter most. Washington's Ukraine diplomacy depends on Beijing's cooperation, and Nvidia's China revenue is a line item the administration does not want to be seen cutting during a rally. The likely outcome is enforcement theater against smaller diversion networks while the larger flows continue through intermediaries. Expect any Commerce rule change to target paperwork, not capability.\n\nWhat would prove me wrong: a named enforcement action against a major Chinese buyer, or a Beijing move on Russian energy or arms transfers that Europeans can publicly credit. Neither is in the briefing, so both would be surprises."
+    },
+    {
+      "title": "Warsh Tightens Into an AI Capex Boom and Trump Will Break First",
+      "subtitle": "A 2027 hike path collides with the hyperscaler capex cycle, and the White House will not accept that quietly (speculative)",
+      "categories": [
+        "US Policy & Power",
+        "Markets",
+        "Frontier Tech / AI"
+      ],
+      "content": "Speculative: Chair Kevin Warsh is tightening into strong growth, declining to give forward guidance, and saying inflation is still too high. That is a central banker who has decided the AI boom is not his problem to manage. The hyperscalers and labs, meanwhile, are financing record capex with debt whose cost is rising. The median projection of 4.6 percent at end-2027 implies that the cheap-money window that made the AI trade possible is closing, and the market has not finished repricing that.\n\nMy bold call: Trump publicly attacks Warsh over rates before the first 2027 hike, and he does it by name, citing housing or growth rather than AI. The briefing says Warsh reports receiving no email from the White House pushing for cuts, which reads less like independence and more like a standoff. Once the political fight starts, long-dated Treasury yields become a referendum on Fed credibility, and the AI infrastructure names with the most floating-rate and refinancing exposure get hit first.\n\nWatch the 30-year Treasury yield after the next inflation print and any Truth Social post naming the Fed. If yields rise while the Fed holds its line, the trade is on. If the White House stays quiet, I am wrong about the political friction."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "newsletter",
+      "signal": "light",
+      "latest_title": "Burry follows through on PANW, CRWD shorts while going long retail plays",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU",
+      "summary": "Secondary reports say Burry shorted Palo Alto Networks and CrowdStrike during a cybersecurity rally and went long on retail names. He also published a ranking of 60 stocks on his Substack, which put Nvidia 44th and Palantir 55th. His net positioning is unclear, because a Nov 25 post reportedly said his long allocation was the highest in some time.",
+      "connection": "Relevant to the AI-stock jitters hitting the Nasdaq and the scrutiny of Nvidia. He remains skeptical of AI valuations."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "blog",
+      "signal": "strong",
+      "latest_title": "AI Computers",
+      "url": "https://stratechery.com/2026/ai-computers/",
+      "summary": "He argues the new paradigm is one AI across many devices, replacing the old model of one device running many apps. His weekly roundup also covers what perfect chip enforcement might cost, and he wrote about the Lakers RSN deal and the MLB lockout.",
+      "connection": "The chip enforcement piece bears on the Nvidia chip-smuggling scrutiny. The AI-device framing fits the AI-stock debate."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "substack",
+      "signal": "strong",
+      "latest_title": "Ridicule is a Feature",
+      "url": "https://www.notboring.co/p/ridicule-is-a-feature",
+      "summary": "He covers Dario Amodei's horse, Intelligent Media by Perfect\u2122, and making fun as a free-market mechanism. His Weekly Dose of Optimism #223 covers the Merge Doc, NASA images and the Reta Phase III trial.",
+      "connection": "This is a cultural take on AI hype and skepticism. It bears loosely on the AI-stock jitters."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "newsletter",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "substack",
+      "signal": "strong",
+      "latest_title": "Google is cooking: Inside DeepMind's non-stop push to win the frontier",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "summary": "A podcast on how Google went from \"cooked\" to releasing the model of the year, with Neon. He also published a How I AI episode reviewing GPT-6.3 Astra and describing how Metaview reached 90% AI adoption company-wide.",
+      "connection": "It covers frontier-lab competition, which sits behind the AI-stock volatility and Nvidia's position."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}
