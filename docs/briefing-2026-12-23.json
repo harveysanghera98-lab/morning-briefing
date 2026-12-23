@@ -1,0 +1,433 @@
+{
+  "top_stories": [
+    {
+      "priority": "urgent",
+      "headline": "Chip export bill lands on Trump's desk; China threatens countermeasures",
+      "one_liner": "A unanimous Congress has put AI chip policy, allied relations and the US-China truce expiring January 10 into play at once.",
+      "detail": "The House passed the Export Controls Modernization Act 331-0 on Monday after unanimous Senate approval. The package includes the Chip Security Act, AI Overwatch Act and MATCH Act. It would require chip tracking, give Congress new power over advanced chip exports and push allies to tighten chipmaking equipment controls, including on ASML's sales and servicing in China. Trump has 10 days to sign or veto and has not said which he will do. The margins are veto-proof.\n\nMarkets reacted on Tuesday. The Philadelphia semiconductor index fell 4.6% and Nvidia closed down 4.6%. S&P Global Ratings also cut Nvidia's credit rating to AA-, citing potential export-control violations, investigations and governance concerns. US rare-earth stocks rallied on retaliation bets, with MP Materials up about 14%.\n\nReaction abroad is sharp. China's commerce ministry said it would resolutely take countermeasures if Washington proceeds, but named none. The European Commission objected to the extraterritorial reach, the Dutch prime minister called the act bad news for businesses and consumers, and ASML warned it could speed development of Chinese alternatives. Taiwan says it will comply.\n\nViews differ on what Beijing does next. Raymond James analyst Ed Mills, quoted by NBC News, expects China to be forced to respond, with rare earths and tariffs as possible levers. Financialmarkets.com notes some analysts expect Beijing to wait for Trump's decision.\n\nWatch for a signature or veto, any formal Chinese sanctions list or licensing change, and whether the truce is extended. Separately, Taipei Times carries a report that Chinese buyers including ByteDance, Alibaba and Tencent have committed to more than 2 million of Intel's new AI chips, though no firm orders exist. It is unclear how the bill would affect them.",
+      "sector": "China",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+        },
+        {
+          "name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/23/2003869942"
+        },
+        {
+          "name": "FinancialMarkets.com",
+          "url": "https://www.financialmarkets.com/article/rare-earth-stocks-surged-after-beijing-threatened-to-answer-the-chip-bill-china"
+        },
+        {
+          "name": "Taipei Times (Intel)",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/23/2003869932"
+        }
+      ]
+    },
+    {
+      "priority": "urgent",
+      "headline": "Gulf shipping attacks lift oil as 10-year yield tops 5%",
+      "one_liner": "An energy shock from the Iran war is colliding with an expected January Fed hike just as key inflation data arrives this morning.",
+      "detail": "Shipping around the Strait of Hormuz came under renewed attack on Tuesday. The UK Maritime Trade Operations centre reported vessels hit by unidentified projectiles, including a liquefied natural gas carrier off the UAE, where a fire was later put out and the crew reported safe. Iran's navy said a tanker struck a mine. US Central Command described a vessel disabled in the Gulf of Oman after it tried to violate the American blockade of Iran. Iran's Revolutionary Guard also claimed a strike on a US Patriot site in Kuwait, and Kuwait condemned the attack.\n\nOil rose more than 3%, with Brent quoted between roughly $91 and $94 depending on contract and timing. The 10-year Treasury yield held just above 5% and the 30-year was about 5.41%. CNBC reports the Fed is widely expected to raise rates a quarter point in January. Gold fell for a third session to around $3,600.\n\nStocks ended a four-day rally. The S&P 500 fell 0.42% to 7,318.07, the Nasdaq lost 1.08% and the Dow was nearly flat. The damage was concentrated in chips, and most S&P 500 stocks actually rose. Consumer confidence slipped to 92.2, below expectations.\n\nAccounts of events at sea conflict. Iran's mine claims earlier this month went unconfirmed by independent agencies and were often disputed by Central Command, so treat them cautiously. On markets, BTIG's Jonathan Krinsky told CNBC the rally may have lost steam, while Horizon Investments' Scott Ladner sees a Santa Claus rally as possible but not the base case.\n\nWatch today's November PCE report and third-quarter GDP revision, further incidents at sea, and thin holiday liquidity, which could exaggerate moves.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+        },
+        {
+          "name": "Al Jazeera (Kuwait)",
+          "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Grid watchdog: stop connecting data centers without power",
+      "one_liner": "The monitor for America's largest grid says AI load is outrunning supply, a direct threat to compute buildout timelines.",
+      "detail": "PJM's independent market monitor, Monitoring Analytics, has called for an immediate halt to new data center connections, according to Bloomberg reporting relayed by other outlets. The trigger was PJM's latest capacity auction, which reportedly fell about 16.3 gigawatts short of its target for the year starting June 2029, more than twice the shortfall in the July auction.\n\nThis is a recommendation, not a rule. The monitor wants data centers to bring their own new generation, with a backstop procurement for those that do not. It estimates data center demand has added $29.4 billion to capacity costs across four auctions, which makes this a household-bill and political issue as well as an engineering one.\n\nThe disagreement is over the remedy. Before the auction, the monitor and state ratepayer advocates argued that PJM's forecast included speculative or canceled projects and asked for a delay. PJM countered that postponement could destabilize the market, that demand is growing faster than supply can be built, and that bilateral contracts, a backstop procurement and interconnection reform are the answer.\n\nThe industry is already moving toward its own generation, mostly gas. The Texas Tribune notes Chevron's planned 2.67-gigawatt plant to power a Microsoft data center.\n\nWatch for PJM's formal response, any action at FERC, and whether states in the PJM footprint adopt bring-your-own-power conditions.",
+      "sector": "Energy",
+      "sources": [
+        {
+          "name": "Investing.com (Bloomberg report)",
+          "url": "https://ca.investing.com/news/stock-market-news/pjm-grid-watchdog-urges-halt-to-new-data-center-connections-bloomberg-reports-93CH-5027174"
+        },
+        {
+          "name": "Utility Dive",
+          "url": "https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/"
+        },
+        {
+          "name": "Texas Tribune",
+          "url": "https://texastribune.org/2026/12/22/texas-water-data-centers-permian-basin-waste-water"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "White House tells agencies to police AI with existing laws",
+      "one_liner": "The memo sets the administration's enforcement posture before a Democratic Congress arrives with its own AI agenda.",
+      "detail": "The White House's Super Intelligence task force sent a memo to all agency heads on Tuesday telling them to keep enforcing existing consumer protection and federal laws against AI harms. Super Intelligence is the term the administration ordered agencies to use for AI in September.\n\nThe memo names four risk areas: harm to children and families; fraud and financial crime; cyberattacks and threats to critical infrastructure; and national security and US AI leadership. It cites tools such as the FTC's authority over unfair or deceptive practices and FDA oversight of AI-enabled medical software.\n\nIt warns against unduly burdensome rules but also asks agencies to consider modernizing regulations or adopting new ones. Coverage emphasizes different halves: Bloomberg Government highlights the openness to new rules, while other accounts stress that the memo relies on current statutes instead of proposing a new framework. Reporting has also noted that Microsoft, OpenAI and Anthropic have sought tougher rules.\n\nNo comprehensive federal AI law exists, and Nextgov notes the incoming Democratic majority is weighing more AI legislation. Watch which agencies bring the first cases, especially the FTC, and how the memo interacts with the administration's earlier effort to limit state AI laws.",
+      "sector": "AI Regulation & Governance",
+      "sources": [
+        {
+          "name": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/"
+        },
+        {
+          "name": "Bloomberg Government",
+          "url": "https://news.bgov.com/bloomberg-government-news/white-house-urges-agencies-to-enforce-weigh-updating-ai-rules"
+        },
+        {
+          "name": "Government Executive",
+          "url": "https://www.govexec.com/technology/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417964/"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "OpenAI's raise stalls as IPO pressure builds",
+      "one_liner": "OpenAI's ability to fund huge compute commitments matters for chipmakers, cloud providers and lenders across the AI trade.",
+      "detail": "OpenAI is reportedly targeting an IPO in the first half of 2027, and some bankers expect a second-quarter debut above $1 trillion, according to Wall Street Journal reporting summarized by Yahoo Finance. Its current private raise was reportedly cut from $30 billion to $20 billion after weak demand, and lenders are seeking stricter terms.\n\nThe stakes are large. Projected compute and infrastructure commitments through 2030 have reportedly reached about $750 billion, including a major Oracle agreement. Oracle reports a $638 billion backlog alongside negative free cash flow of $24.4 billion, and says its investment program is fully funded excluding refinancing of existing debt.\n\nThe contrast with Anthropic, which listed in November, is shaping the narrative, although Anthropic shares fell 7.1% on Tuesday and 11% over two days. Yahoo Finance's analysis cautions that even a trillion-dollar valuation would not by itself cover OpenAI's obligations, because valuation is not the same as cash raised.\n\nWatch mid-February. If a filing is not public by then, additional audited financial statements could delay the process.",
+      "sector": "Applied Tech & Industry",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-faces-growing-pressure-ahead-175610063.html"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+        },
+        {
+          "name": "The Bay Area Brief",
+          "url": "https://thebayareabrief.com/articles/openai-lenders-stricter-terms-chip-backed-financing-20-billion-funding-round-anthropic-ipo-financial-times-dec-2026"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "Cadence fell 13.9% and Synopsys 10.7% on Tuesday. Some reports link the drop to OpenAI's claim that its GPT-Ada model designed a CPU core, which has only been shown in simulation, and the cause is not firmly established. Chip stocks broadly sold off on the export bill."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": true,
+      "summary": "Trane agreed to buy Baltimore Aircoil for $6.75 billion, a bet on data center cooling demand. OpenAI's funding and IPO pressures are covered above."
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": true,
+      "summary": "Trump's decision on the chip export bill is the live test between the White House and a unanimous Congress. The government is funded through March 19 under the stopgap signed earlier this month."
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "The White House memo directs agencies to apply existing law to AI and to consider updating rules where needed."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "Russia-Ukraine holiday truces are set to start Thursday, with further windows around New Year and Orthodox Christmas. Black Sea coverage and Kyiv's push to extend the pause remain unsettled. Gulf hostilities with Iran continue to escalate."
+    },
+    {
+      "name": "China",
+      "has_news": true,
+      "summary": "Beijing threatened unspecified countermeasures over the chip bill. A leading Chinese chip association reportedly urged targeted sanctions, then removed its statement. The central bank held benchmark lending rates on Monday for a 19th straight month."
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "A chip-led selloff ended a four-day rally, oil and yields rose, and gold slipped. Asian chip shares also fell, with South Korea's Kospi down 2.2%. PCE inflation data is due this morning."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": true,
+      "summary": "Bitcoin jumped to about $48,000 late Tuesday and Zcash surged after Anthropic (maker of the model compiling this briefing) published rough research notes on post-quantum cryptography; the timing does not prove cause. Spot bitcoin ETFs lost about $902 million last week."
+    },
+    {
+      "name": "Energy",
+      "has_news": true,
+      "summary": "Oil gained more than 3% on Gulf supply risk. PJM's market monitor urged a halt to new data center connections after a large capacity auction shortfall."
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": true,
+      "summary": "Iran's Revolutionary Guard claimed a strike on a US Patriot site in Kuwait, and commercial shipping near Hormuz was hit again. Taiwan says it will investigate the firms added to a US trade blacklist aimed at chip smuggling."
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": true,
+      "summary": "About 25,000 Kaiser nurses in California held a 48-hour strike Monday and Tuesday, with AI safeguards a central demand. Kaiser says AI does not replace clinical judgment and called the timing irresponsible during respiratory virus season."
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Wed 23",
+      "event": "November PCE inflation and personal income, plus third estimate of Q3 GDP (8:30 a.m. ET)",
+      "tag": "critical"
+    },
+    {
+      "day": "Wed 23",
+      "event": "Weekly jobless claims and November durable goods (8:30 a.m. ET); new home sales (10 a.m. ET)",
+      "tag": "data"
+    },
+    {
+      "day": "Wed 23",
+      "event": "SpaceX Starlink launch from Vandenberg listed on third-party schedules; timing subject to change",
+      "tag": "space"
+    },
+    {
+      "day": "Thu 24",
+      "event": "First Russia-Ukraine holiday truce window begins (Dec 24-26)",
+      "tag": "defense"
+    },
+    {
+      "day": "Thu 24",
+      "event": "US stocks close at 1 p.m. ET and bonds at 2 p.m.; federal offices closed",
+      "tag": "other"
+    },
+    {
+      "day": "Fri 25",
+      "event": "Christmas Day: US and Hong Kong markets closed",
+      "tag": "other"
+    },
+    {
+      "day": "Fri 25",
+      "event": "About $9.9 billion in bitcoin options expire into thin holiday liquidity",
+      "tag": "data"
+    },
+    {
+      "day": "Sat 26",
+      "event": "First holiday truce window due to end; watch for violations or talk of extension",
+      "tag": "defense"
+    }
+  ],
+  "deep_dive": null,
+  "pattern_watch": [
+    {
+      "title": "Intel Is the Quiet Winner of the Chip Bill",
+      "subtitle": "Speculative: Washington's export crackdown hands Intel the Chinese AI market that Nvidia is losing.",
+      "categories": [
+        "China",
+        "Frontier Tech / AI",
+        "Geopolitics"
+      ],
+      "content": "Speculative. The market read the Export Controls Modernization Act as an Nvidia story, and the 4.6% drop fits that. My take is that the real beneficiary is Intel. If the bill tightens licensing for advanced accelerators and pushes allies to restrict chipmaking equipment, Beijing's buyers have to choose between sanctioned Nvidia parts, smuggled inventory and whatever is left in the approved catalog. The Taipei Times report that ByteDance, Alibaba and Tencent have committed to more than 2 million of Intel's new AI chips is the tell. Those commitments are not firm orders, and it is unclear how the bill would reach them, but Beijing does not need a trade deal to steer state-linked buyers. A quiet procurement nudge toward Intel would let China punish Washington without naming a single countermeasure.\n\nThe ASML angle is the sharper wrong take. Brussels objects to the extraterritorial reach, and the Dutch prime minister is already calling it bad news, but the bill's servicing restrictions are the piece that actually slows Chinese fabs. Expect ASML to lobby for a carve-out for maintenance and spare parts, because servicing is where its China revenue survives. If Washington grants that carve-out, the bill's teeth shrink and Intel's position in China gets better, not worse. If it refuses, China's domestic lithography push, which ASML itself says could accelerate, becomes the long-term problem for everyone.\n\nThe rare-earth rally is the trade everyone is making, and it may be the wrong one. MP Materials rose about 14% on retaliation bets, but China's historic response to tech restrictions has been to target a narrow list of defense-linked US firms, not to shut off the commodity that it sells. Watch for a licensing change on rare-earth exports and for any formal Chinese entity list before you assume the rally is justified. The truce expiring January 10 is the date that matters more than the veto clock."
+    },
+    {
+      "title": "PJM's Halt Is a Gift to Chevron and a Trap for Trane",
+      "subtitle": "Speculative: The grid's no-new-connections recommendation pushes AI load behind the meter, and the cooling giants will follow the power.",
+      "categories": [
+        "Energy",
+        "Applied Tech & Industry",
+        "US Policy & Power"
+      ],
+      "content": "Speculative. Trane agreed to buy Baltimore Aircoil for $6.75 billion as a bet on data center cooling demand. That thesis assumes data centers keep getting built where the cooling equipment is sold. PJM's market monitor is now recommending a halt to new data center connections after a capacity auction fell about 16.3 gigawatts short for the year starting June 2029. If that recommendation hardens into policy, cooling demand does not disappear, but its geography and buyer change. Developers who cannot get grid interconnection will build off-grid or with their own generation, and the first wave of that is mostly gas. Chevron's planned 2.67-gigawatt plant for a Microsoft data center is the template, not an outlier.\n\nMy wrong-but-bold call is that Trane will be forced to stop selling components and start selling bundles. A developer building its own power plant needs heat rejection designed around that plant's waste heat and water constraints, and that is a systems sale with much higher margins and much longer contracts. Baltimore Aircoil's evaporative cooling towers are a natural fit for gas-fired behind-the-meter builds. Expect Trane to pitch integrated power-and-cooling packages within 12 months, and expect the deal's valuation to be justified by that pivot rather than by the grid-connected data center boom that the spreadsheet assumed.\n\nThe policy wildcard is the ratepayer math. The monitor estimates data center demand has added $29.4 billion to capacity costs across four auctions. That number will become a campaign issue in every PJM state. States that adopt bring-your-own-power conditions will effectively require gas or nuclear builds as the price of a connection. That turns a grid problem into a permitting and gas-pipeline fight, which benefits incumbents with existing rights of way and hurts renewables-only developers. Watch FERC and the first state to write bring-your-own-power into a large-load tariff."
+    },
+    {
+      "title": "OpenAI's Chip-Backed Debt Is the Subprime Moment for AI Infrastructure",
+      "subtitle": "Speculative: Shrinking private raises, stricter lender terms and Oracle's negative free cash flow point to a credit event before any model failure does.",
+      "categories": [
+        "Applied Tech & Industry",
+        "Markets",
+        "Frontier Tech / AI"
+      ],
+      "content": "Speculative. The OpenAI raise being cut from $30 billion to $20 billion after weak demand is the most important number in this briefing, and most coverage treats it as a fundraising story. It is a credit story. Projected compute and infrastructure commitments through 2030 have reportedly reached about $750 billion, and lenders are now asking for stricter terms on chip-backed financing. Chips are collateral that depreciates faster than data center shells, and the lenders know it. When a company with $750 billion in commitments needs to raise money and the bids get tighter, the question is who ends up holding the depreciating silicon when the cycle turns.\n\nOracle is the canary, not the bystander. Its $638 billion backlog looks like proof of demand, but negative free cash flow of $24.4 billion means the backlog is being financed by debt, and its claim that the investment program is fully funded excluding refinancing is carrying a lot of weight. Nvidia's rating cut to AA- by S&P, citing governance and potential export-control violations, shows that the rating agencies are now willing to look past the chip margins. My bold take: the first real stress will show up in Oracle's debt spreads or a chip-backed loan repricing, not in OpenAI's model benchmarks, and it will arrive before the mid-February IPO deadline forces audited numbers into the open.\n\nThe Anthropic comparison is the trap. Its shares fell 7.1% Tuesday and 11% over two days, and the market is treating listed AI companies as a single trade. A trillion-dollar valuation does not cover obligations, as Yahoo Finance's analysis notes, because valuation is not cash. If the sector sells off on credit fears, it will not matter which company has the better model. Watch lender terms on chip-backed facilities and any Oracle bond issuance in the next quarter."
+    },
+    {
+      "title": "Kaiser's Nurses Will Regulate Clinical AI Before the FDA Does",
+      "subtitle": "Speculative: The White House memo's enforcement strategy leaves a gap that labor contracts will fill first.",
+      "categories": [
+        "Labor & Workforce",
+        "AI Regulation & Governance",
+        "Frontier Tech / AI"
+      ],
+      "content": "Speculative. The White House Super Intelligence task force told agencies to enforce existing consumer protection and federal law against AI harms, and cited FDA oversight of AI-enabled medical software as one of the tools. The memo's real posture is that it relies on statutes already on the books rather than proposing a new framework. In healthcare, that means the FDA's authority over clinical decision support is narrow and slow, and the FTC is a poor fit for bedside harms. Meanwhile, about 25,000 Kaiser nurses in California just struck for 48 hours with AI safeguards as a central demand. That is the first sustained labor fight where the regulatory vacuum is being negotiated directly, and the union contract, not the FDA guidance, may end up setting the operating rules for clinical AI in large systems.\n\nKaiser's line that AI does not replace clinical judgment is the sentence that matters, because it is the one a court or contract arbitrator would have to interpret. My wrong-but-bold call is that the first binding limits on clinical AI in the United States will come from collective bargaining language specifying who can override an AI triage or documentation output and who is liable when it fails, not from a federal agency. Expect other large health systems and their unions to copy that language within two contract cycles, and expect the AI vendors that sell into these systems, including the frontier labs that asked for tougher rules, to quietly support it, since a contract standard is easier to comply with than a patchwork of state laws.\n\nThe timing critique is the political angle. Kaiser calling the strike irresponsible during respiratory virus season is a bet that the public will side with staffing over AI. The incoming Democratic majority is weighing more AI legislation, and nurses' safeguards are an easy bill to write. Watch whether the FTC or FDA opens a first case involving clinical AI, and whether any state legislature cites the Kaiser dispute in drafting its own rules."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search confirmed nothing dated Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and could not confirm the handle."
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found nothing dated December 2026 and retrieved no X posts."
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "The latest remarks found were from Nov. 17. The search covered CNBC and Bloomberg; FT was not accessible."
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "substack",
+      "signal": "light",
+      "latest_title": "The Trading Post, December 16, 2026",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-flips-on-nvidia-with-long-calls-while-doubling-down-on-beaten-down-value-stocks/cNdG1YuRaTC",
+      "summary": "Secondary reporting says Burry closed their remaining Nvidia puts, bought Nvidia calls and added to beaten-down consumer stocks. The original post is partly paywalled and was not reviewed.",
+      "connection": "Markets and Frontier Tech / AI: a shift in a prominent bearish position on AI chips, as the chip export bill reaches Trump and the 10-year yield tops 5%."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "blog",
+      "signal": "light",
+      "latest_title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "summary": "Thompson published a year-in-review of 2026's top posts before a winter break. The Dec. 18 weekly roundup covered the future of devices in an AI world and Andy Jassy on Amazon, AWS and agents.",
+      "connection": "Frontier Tech / AI and Applied Tech: AI devices, agents and cloud strategy."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: the latest major work found was the Nov. 18 'AI Questions' presentation. No X posts were retrieved."
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Weekly Dose of Optimism #224",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+      "summary": "McCormick's Dec. 18 roundup covers Radiant going critical, Base reaching 1 GWh, raises by companies including Antares and Ramp, and research on Parkinson's.",
+      "connection": "Energy and Applied Tech: the nuclear and battery-storage items bear on the grid watchdog's warning about connecting data centers without enough power."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified: a podcast listing shows a Run the Numbers episode dated Dec. 15, just outside the window, with no title given. No X posts were retrieved."
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "summary": "A Dec. 22 episode with Suno CPO Jack Brody covers AI music rights, rising demand for product managers and retention flywheels. A Dec. 21 How I AI review found Opus 5.6 and Sonnet 5.6 produce great code but show poor taste.",
+      "connection": "Frontier Tech / AI, AI Regulation and Labor: AI music rights, demand for product managers and the practical limits of current models."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search surfaced mainly December 2025 material and retrieved no current X posts."
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search confirmed nothing from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no December 2026 material and retrieved no X posts."
+    }
+  ]
+}

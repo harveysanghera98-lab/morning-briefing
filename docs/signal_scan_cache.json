@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-23",
   "signals": [
     {
       "name": "Leopold Aschenbrenner",
@@ -9,7 +9,8 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "Unverified silence: one web search confirmed nothing dated Dec 16\u201323 and retrieved no X posts."
     },
     {
       "name": "Dan Wang",
@@ -19,7 +20,8 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and could not confirm the handle."
     },
     {
       "name": "Nathan Benaich",
@@ -29,7 +31,8 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "Unverified silence: one web search found nothing dated December 2026 and retrieved no X posts."
     },
     {
       "name": "Stanley Druckenmiller",
@@ -39,37 +42,39 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "The latest remarks found were from Nov. 17. The search covered CNBC and Bloomberg; FT was not accessible."
     },
     {
       "name": "Byrne Hobart",
       "handle": "@byrnehobart",
-      "source": "newsletter",
+      "source": "x",
       "signal": "none",
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
     },
     {
       "name": "Michael Burry",
       "handle": "@michaeljburry",
-      "source": "newsletter",
+      "source": "substack",
       "signal": "light",
-      "latest_title": "Burry follows through on PANW, CRWD shorts while going long retail plays",
-      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-follows-through-on-his-plan-to-short-panw-crwd-amid-cybersecurity-rally-while-going-long-on-retail-plays/cN5KTJ6R9HU",
-      "summary": "Secondary reports say Burry shorted Palo Alto Networks and CrowdStrike during a cybersecurity rally and went long on retail names. He also published a ranking of 60 stocks on his Substack, which put Nvidia 44th and Palantir 55th. His net positioning is unclear, because a Nov 25 post reportedly said his long allocation was the highest in some time.",
-      "connection": "Relevant to the AI-stock jitters hitting the Nasdaq and the scrutiny of Nvidia. He remains skeptical of AI valuations."
+      "latest_title": "The Trading Post, December 16, 2026",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-flips-on-nvidia-with-long-calls-while-doubling-down-on-beaten-down-value-stocks/cNdG1YuRaTC",
+      "summary": "Secondary reporting says Burry closed their remaining Nvidia puts, bought Nvidia calls and added to beaten-down consumer stocks. The original post is partly paywalled and was not reviewed.",
+      "connection": "Markets and Frontier Tech / AI: a shift in a prominent bearish position on AI chips, as the chip export bill reaches Trump and the 10-year yield tops 5%."
     },
     {
       "name": "Ben Thompson",
       "handle": "@stratechery",
       "source": "blog",
-      "signal": "strong",
-      "latest_title": "AI Computers",
-      "url": "https://stratechery.com/2026/ai-computers/",
-      "summary": "He argues the new paradigm is one AI across many devices, replacing the old model of one device running many apps. His weekly roundup also covers what perfect chip enforcement might cost, and he wrote about the Lakers RSN deal and the MLB lockout.",
-      "connection": "The chip enforcement piece bears on the Nvidia chip-smuggling scrutiny. The AI-device framing fits the AI-stock debate."
+      "signal": "light",
+      "latest_title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "summary": "Thompson published a year-in-review of 2026's top posts before a winter break. The Dec. 18 weekly roundup covered the future of devices in an AI world and Andy Jassy on Amazon, AWS and agents.",
+      "connection": "Frontier Tech / AI and Applied Tech: AI devices, agents and cloud strategy."
     },
     {
       "name": "Paul Graham",
@@ -79,47 +84,50 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
     },
     {
       "name": "Benedict Evans",
       "handle": "@benedictevans",
-      "source": "newsletter",
+      "source": "x",
       "signal": "none",
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "Unverified silence: the latest major work found was the Nov. 18 'AI Questions' presentation. No X posts were retrieved."
     },
     {
       "name": "Packy McCormick",
       "handle": "@packym",
-      "source": "substack",
+      "source": "newsletter",
       "signal": "strong",
-      "latest_title": "Ridicule is a Feature",
-      "url": "https://www.notboring.co/p/ridicule-is-a-feature",
-      "summary": "He covers Dario Amodei's horse, Intelligent Media by Perfect\u2122, and making fun as a free-market mechanism. His Weekly Dose of Optimism #223 covers the Merge Doc, NASA images and the Reta Phase III trial.",
-      "connection": "This is a cultural take on AI hype and skepticism. It bears loosely on the AI-stock jitters."
+      "latest_title": "Weekly Dose of Optimism #224",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+      "summary": "McCormick's Dec. 18 roundup covers Radiant going critical, Base reaching 1 GWh, raises by companies including Antares and Ramp, and research on Parkinson's.",
+      "connection": "Energy and Applied Tech: the nuclear and battery-storage items bear on the grid watchdog's warning about connecting data centers without enough power."
     },
     {
       "name": "CJ Gustafson",
       "handle": "@cjgus",
-      "source": "newsletter",
+      "source": "x",
       "signal": "none",
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "Unverified: a podcast listing shows a Run the Numbers episode dated Dec. 15, just outside the window, with no title given. No X posts were retrieved."
     },
     {
       "name": "Lenny Rachitsky",
       "handle": "@lennysan",
-      "source": "substack",
+      "source": "newsletter",
       "signal": "strong",
-      "latest_title": "Google is cooking: Inside DeepMind's non-stop push to win the frontier",
-      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
-      "summary": "A podcast on how Google went from \"cooked\" to releasing the model of the year, with Neon. He also published a How I AI episode reviewing GPT-6.3 Astra and describing how Metaview reached 90% AI adoption company-wide.",
-      "connection": "It covers frontier-lab competition, which sits behind the AI-stock volatility and Nvidia's position."
+      "latest_title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "summary": "A Dec. 22 episode with Suno CPO Jack Brody covers AI music rights, rising demand for product managers and retention flywheels. A Dec. 21 How I AI review found Opus 5.6 and Sonnet 5.6 produce great code but show poor taste.",
+      "connection": "Frontier Tech / AI, AI Regulation and Labor: AI music rights, demand for product managers and the practical limits of current models."
     },
     {
       "name": "Andrej Karpathy",
@@ -129,7 +137,8 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "Unverified silence: one web search surfaced mainly December 2025 material and retrieved no current X posts."
     },
     {
       "name": "Ilya Sutskever",
@@ -139,7 +148,8 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "Unverified silence: one web search confirmed nothing from Dec 16\u201323 and retrieved no X posts."
     },
     {
       "name": "Noam Brown",
@@ -149,7 +159,8 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
     },
     {
       "name": "Fran\u00e7ois Chollet",
@@ -159,7 +170,8 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": ""
+      "connection": "",
+      "note": "Unverified silence: one web search found no December 2026 material and retrieved no X posts."
     }
   ]
 }
