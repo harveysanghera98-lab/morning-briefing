@@ -1,0 +1,434 @@
+{
+  "top_stories": [
+    {
+      "priority": "urgent",
+      "headline": "Chip export bill puts Trump on the clock as China truce is extended",
+      "one_liner": "Trump has until January 1 to sign, veto or let pass a bill that would curb his power to approve advanced AI chip sales to China, and Beijing is threatening retaliation.",
+      "detail": "Congress has passed the Export Controls Modernization Act, clearing the House 331-0 and the Senate by unanimous consent. It would limit the administration's ability to approve advanced AI chip sales to China and press allies to restrict chipmaking equipment exports. On Wednesday, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced that the US-China trade truce, due to lapse January 10, now runs to July 10, 2027. Chinese officials had not confirmed it in the coverage reviewed.\n\nTrump has not committed to signing. He told the Wall Street Journal the bill could likely cause a large-scale trade war and later pointed to falling chip stocks. China's Commerce Ministry has threatened countermeasures, and Reuters reports Beijing is weighing broader rare earth export curbs, including a possible outright ban.\n\nThe fight also runs inside the administration. CNBC reports that Commerce Secretary Howard Lutnick told the Senate that Bessent and Greer blocked efforts to blacklist Chinese firms. Bessent countered that four agencies had pushed to list Nvidia customer Megaspeed, but Commerce holds the pen. Separately, Reuters reported on December 15 that Nvidia had paused shipments of several export-compliant chips to China.\n\nMarkets swung on it. Chip stocks sold off Tuesday after passage and rebounded Wednesday, with Nvidia up 4.4%. Reuters analysis suggests equipment makers may be more exposed than Nvidia or AMD, which are already largely shut out of China's data center market.\n\nWhat to watch: the bill becomes law without a signature if Trump does nothing by January 1. A veto can be overridden by two-thirds of both chambers, but timing matters because the new Congress arrives January 3. Also watch whether the suspended rule covering subsidiaries of blacklisted firms, which expires January 10, is extended.",
+      "sector": "China",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        },
+        {
+          "name": "AP via AOL",
+          "url": "https://www.aol.com/articles/asian-shares-mixed-chip-stocks-053049000.html"
+        },
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        }
+      ]
+    },
+    {
+      "priority": "urgent",
+      "headline": "Iran says mines set tankers ablaze near Hormuz",
+      "one_liner": "Claimed mine strikes on tankers raise the risk to Gulf oil flows just as holiday-thinned markets had been pricing in calm.",
+      "detail": "Iran's Revolutionary Guards said four oil tankers caught fire near the Strait of Hormuz after hitting mines while conducting what Tehran calls unauthorized ship-to-ship transfers. Reuters said it could not immediately verify the report. Counts differ across outlets, with some citing two vessels, and Iranian statements have also referred to further ships, including a gas carrier.\n\nThe Guards also said US military aircraft were escorting vessels when explosions occurred. That claim is Iran's alone in the material reviewed, and I found no US confirmation or denial. Iran has told shipowners to coordinate transits with its maritime control center or risk mines on what it calls unauthorized routes.\n\nThe timing matters. Oil fell on Wednesday, with AP putting Brent down 3.2% at $88.45, after Trump said after meeting Israeli Prime Minister Eisenkot that he had no immediate plan for military action against Iran. The Reuters report of the tanker fires was posted Wednesday evening, so the price reaction may not be complete.\n\nWhat to watch: independent confirmation from shipping monitors or US Central Command, any US response to the escort claim, insurance and routing decisions by tanker operators, and crude prices in thin Christmas Eve trading.",
+      "sector": "Geopolitics",
+      "sources": [
+        {
+          "name": "Reuters via Times of Israel",
+          "url": "https://timesofisrael.com/liveblog_entry/irgc-says-4-oil-tankers-on-fire-near-strait-of-hormuz-state-media-reports"
+        },
+        {
+          "name": "T\u00fcrkiye Today",
+          "url": "https://www.turkiyetoday.com/region/2-oil-tankers-explode-after-hitting-mines-in-strait-of-hormuz-iran-says-3235119"
+        },
+        {
+          "name": "Al Mayadeen",
+          "url": "https://english.almayadeen.net/news/politics/iran-reports-third-oil-tanker-hit-in-strait-of-hormuz"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/israel/trump-mar-a-lago-meeting-israel-new-prime-minister-eisenkot-iran-gaza-rcna615315"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Deadly Russian barrage precedes Christmas truce in Ukraine",
+      "one_liner": "The first of three Trump-brokered holiday ceasefires is now the live test of whether diplomacy can restart in January.",
+      "detail": "Russia hit Kyiv, Zaporizhzhia and other areas with a large missile and drone barrage hours before a US-brokered ceasefire. Tolls vary by outlet and time of reporting: Al Jazeera counted at least 14 dead, AP 17 and Reuters at least 20. Energy, water, heating and logistics sites were struck, and a key Kyiv bridge was closed.\n\nThe truce was set to begin at 12:01am Moscow time Thursday. Further pauses are planned around New Year and for Orthodox Christmas on January 6 to 8. The arrangement followed separate Trump calls with Zelenskyy and Putin. Russia's Defence Ministry said the ceasefire was in effect, while many Ukrainians doubt it will hold.\n\nPerspectives diverge on momentum. Al Jazeera notes that US-led peace efforts have otherwise faltered, with prisoner exchanges among the few concrete results. The Kremlin has said it hopes trilateral talks resume after the New Year holidays, and Zelenskyy has floated another Abu Dhabi round if Washington pushes for it.\n\nElsewhere on the war's edges, Finnish fighter jets shot down a suspected drone or missile in Finland's airspace, and NBC reports SpaceX says it slowed Starlink in Ukraine over unauthorized drone use.\n\nWhat to watch: violations over the first days, whether the pause is extended past January 8, and a date for talks.",
+      "sector": "Defense & Security",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+        },
+        {
+          "name": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "White House: police AI with existing law, not new rules",
+      "one_liner": "The memo sets up a 2027 collision with a Democratic Congress and with AI developers that are asking for binding safeguards.",
+      "detail": "A memo from the administration's Super Intelligence Force, reported Tuesday, directs federal agencies to oversee AI using existing criminal, civil and regulatory authority. It warns against poorly conceived or unduly burdensome regulation and says developers and users remain responsible when AI is used to break the law. Priorities are protecting children, fighting fraud, defending critical infrastructure from cyberattacks and keeping advanced chips from foreign adversaries.\n\nThe unusual split is that leading companies want more than this. Microsoft President Brad Smith wants Congress to give safeguards the force of law in 2027. Anthropic wants independent evaluators embedded inside frontier labs, and OpenAI wants a new federal agency able to inspect development and limit the most powerful systems. Google DeepMind's Demis Hassabis has proposed an industry standards body modeled on FINRA.\n\nDemocrats take both chambers in January, and incoming Speaker Hakeem Jeffries has endorsed mandatory independent safety testing. Trump has prioritized staying ahead of China and rejects what he calls globalist regulation, though he has said he would work in a bipartisan way with Democrats.\n\nWhat to watch: how agencies translate the memo into enforcement, early Democratic bills and hearings after January 3, and whether industry proposals converge or compete.",
+      "sector": "AI Regulation & Governance",
+      "sources": [
+        {
+          "name": "Benzinga via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/unduly-burdensome-regulation-white-house-031038508.html"
+        },
+        {
+          "name": "The National Desk",
+          "url": "https://thenationaldesk.com/news/americas-news-now/white-house-stresses-enforcement-of-existing-laws-as-congress-seeks-ai-safeguards"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "SpaceX catches both Starship stages on one flight",
+      "one_liner": "Recovering an entire orbital launch system is a major step toward full reuse and much cheaper access to space.",
+      "detail": "On Flight 16, SpaceX caught the Super Heavy booster minutes after Monday's liftoff, then caught the Ship 43 upper stage with the launch tower on Tuesday after about 14 orbits. It is the first time both stages of the vehicle have been recovered this way on the same flight, and SpaceX says no one had previously recovered an entire orbital launch system.\n\nThe mission also deployed 24 Starlink V3 satellites, so it was an operational payload flight as well as a recovery test.\n\nThe caveat is that catching hardware is not the same as reflying it. Turnaround time and refurbishment needs will determine the real cost savings. The company also faces a separate lawsuit, reported by NBC, alleging that an employee died after being pressured to work 80-hour weeks and denied medical leave.\n\nWhat to watch: inspection results, a first reflight of both stages, and the next launch, which one report says could come from Florida in January.",
+      "sector": "Frontier Tech / AI",
+      "sources": [
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/spacex-starship-flight-16-booster-ship-catch-122326"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/starship-double-catch-flight-16-full-recovery"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/spacex-employee-died-pressured-work-80-hours-week-denied-medical-leave-rcna616169"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "SpaceX recovered both Starship stages on Flight 16. In recent reporting, Huawei is said to be targeting more than 2 million AI chip shipments in 2027, and SpaceX is developing an in-house AI chip with Broadcom."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": true,
+      "summary": "AI financing remains the main thread: recent reports say Anthropic is seeking about $17 billion to buy Nvidia chips. OpenAI has reportedly signaled it hopes to complete an IPO in the first half of 2027. I found no major new deal dated to the last 24 hours."
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": true,
+      "summary": "A five-year farm bill that expands ethanol in gasoline and delays SNAP changes has become law. The chip export bill awaits Trump, and Democrats take control of both chambers in January. A major winter storm is disrupting holiday travel."
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "The White House told agencies to apply existing law to AI and avoid burdensome new rules. Microsoft, Anthropic and OpenAI are each pushing for stronger statutory or institutional safeguards."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "Iran claims mines set tankers ablaze near Hormuz, while Trump says he has no immediate plan for military action. Pakistan carried out airstrikes in eastern Afghanistan, and Israeli strikes killed at least five people in Gaza, according to Al Jazeera."
+    },
+    {
+      "name": "China",
+      "has_news": true,
+      "summary": "The trade truce was extended to July 10, 2027, but Beijing threatens retaliation over the chip bill and is reportedly weighing tighter rare earth curbs. Washington and Beijing also disputed each other's accounts last week of Trump's Taiwan remarks to Xi."
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "On Wednesday the Dow closed above 50,000 for the first time at 50,106, the S&P 500 rose 0.8% and the Nasdaq 1.1%. November PCE inflation ran at 3.8% (core 3.4%), the 10-year yield held at 5.02%, and futures priced about an 83% chance of a January Fed hike. US markets close early today."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": true,
+      "summary": "NBC reports UAE investors are donating a stake in a Trump-backed crypto venture as Democratic oversight approaches. Bitcoin rebounded to roughly $47,000 on Wednesday, though quotes vary by source."
+    },
+    {
+      "name": "Energy",
+      "has_news": true,
+      "summary": "Oil fell Wednesday on easing Iran strike fears, before the market had much time to absorb the Hormuz tanker reports. On December 21, Amazon announced a roughly 960 MW small modular reactor project with Vistra and X-energy in Pennsylvania, plus a 20-year deal for existing Beaver Valley nuclear output."
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": true,
+      "summary": "Russia's pre-truce barrage killed at least 14 people, and Finland shot down a suspected drone or missile in its airspace. NBC also reports suspected Russian sabotage behind deadly blasts at a Serbian explosives plant."
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": true,
+      "summary": "NBC reports that AI is making employers more hesitant to hire for entry-level jobs, though evidence of outright displacement remains scant. More than a quarter of unemployed workers have been searching for 27 weeks or longer."
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Thu 24",
+      "event": "US markets close early for Christmas Eve; first Russia-Ukraine holiday ceasefire takes effect",
+      "tag": "critical"
+    },
+    {
+      "day": "Fri 25",
+      "event": "US markets closed for Christmas",
+      "tag": "other"
+    },
+    {
+      "day": "Mon 28",
+      "event": "US markets reopen; Treasury note auctions expected (single secondary source)",
+      "tag": "data"
+    },
+    {
+      "day": "Tue 29",
+      "event": "Conference Board US consumer confidence for December",
+      "tag": "data"
+    },
+    {
+      "day": "Wed 30",
+      "event": "Minutes of the December 8-9 FOMC meeting, watched for January hike signals",
+      "tag": "critical"
+    },
+    {
+      "day": "Thu 31",
+      "event": "China official manufacturing and non-manufacturing PMIs",
+      "tag": "data"
+    },
+    {
+      "day": "Thu 31",
+      "event": "New Year holiday ceasefire window in Ukraine (exact timing to be confirmed)",
+      "tag": "defense"
+    },
+    {
+      "day": "Fri 1",
+      "event": "Deadline for Trump to sign or veto the chip export bill; it becomes law if he does neither. US markets closed",
+      "tag": "critical"
+    },
+    {
+      "day": "Sun 3",
+      "event": "New Congress convenes with Democrats controlling both chambers",
+      "tag": "policy"
+    }
+  ],
+  "deep_dive": null,
+  "pattern_watch": [
+    {
+      "title": "Trump Lets the Chip Bill Become Law Unsigned and Blames Congress",
+      "subtitle": "Speculative: the veto threat is theater, and the real fight moves to Commerce's blacklist pen",
+      "categories": [
+        "China",
+        "US Policy & Power",
+        "Frontier Tech / AI"
+      ],
+      "content": "Speculative: I think Trump does not veto the Export Controls Modernization Act. A veto that Congress overrides on a 331-0 vote is a loss he can't afford to take on camera, and his talk of a 'large-scale trade war' is positioning for the Beijing audience, not a real decision. The likelier outcome is that he does nothing, the bill becomes law without his signature on January 1, and the White House blames a Democratic-leaning Congress for whatever follows. That gives him deniability on the truce and keeps Beijing guessing about who is really in charge.\n\nThe more important fight is the internal one. Lutnick told the Senate that Bessent and Greer blocked blacklisting Chinese firms, and Bessent says four agencies wanted Megaspeed listed. My bold take: Bessent wins that argument, because the July 10, 2027 truce date was his and Greer's to announce, and Commerce holds the pen only on paper. Expect the January 10 expiry on the suspended subsidiary rule to be quietly extended rather than enforced against a Nvidia customer.\n\nNvidia's paused shipments are the tell. Nvidia is not a victim of this bill; it is the company most likely to lobby quietly for a licensing regime that keeps Huawei from taking the 2 million-unit market, which is the Frontier Tech summary's own number. Equipment makers, not Nvidia, are where I'd short the bounce, since the Reuters analysis already flags them as the exposed names if Beijing actually goes after rare earths."
+    },
+    {
+      "title": "Hormuz Mines Are Being Underpriced, and Iran Is Testing the 'No Plan' Line",
+      "subtitle": "Speculative: Brent at $88 assumes a calm that the tanker claims do not support",
+      "categories": [
+        "Geopolitics",
+        "Energy",
+        "Defense & Security"
+      ],
+      "content": "Speculative: the market treated Wednesday's oil drop as a verdict on Iran, but the tanker reports arrived after the close of the trading that mattered. Iran's Revolutionary Guards are not describing a random accident. They are announcing that unauthorized transits will be mined, telling shipowners to route through Tehran's maritime control center, and adding a US escort claim that Washington has neither confirmed nor denied. That is a message aimed at Trump's 'no immediate plan' remark, designed to see whether he means it when the next hull burns.\n\nMy sharp call: Brent gets back above $95 by mid-January, not because of a strike, but because war-risk insurers reprice Hormuz transits before any government does. Tanker operators will reroute or pause, and thin Christmas Eve liquidity has hidden how little physical supply is actually moving. Watch insurance notices, not Trump's statements.\n\nThe energy angle links to the rest of the board. Amazon's 960 MW small modular reactor deal with Vistra and X-energy, plus the Beaver Valley output contract, is a hyperscaler hedge against exactly this kind of volatility. Meanwhile the Russian barrage on Ukrainian energy sites and the Starlink throttling in Ukraine suggest the same satellite and energy infrastructure is becoming the battlefield. If Iran keeps testing the Gulf while Moscow hits grids, expect Washington to lean harder on domestic nuclear and fossil output and less on Gulf diplomacy."
+    },
+    {
+      "title": "OpenAI Wants a Federal Regulator Because a Regulator Is a Moat",
+      "subtitle": "Speculative: the 'safety' push from frontier labs is an IPO-timed play to make rivals' compliance expensive",
+      "categories": [
+        "AI Regulation & Governance",
+        "Labor & Workforce",
+        "Applied Tech & Industry"
+      ],
+      "content": "Speculative: the AI companies asking for binding rules are not being altruistic, and the 'existing law' memo from the Super Intelligence Force gives them the opening they need. Anthropic wants independent evaluators inside frontier labs, OpenAI wants a federal agency able to inspect development and cap the most powerful systems, and Hassabis floats a FINRA-style standards body. Each proposal looks like a safeguard, but each one is also a licensing gate that favors whoever is already big enough to pay for audits. My bold take: OpenAI's agency idea is a pre-IPO move, timed for a first-half 2027 listing, that makes a new entrant's compliance bill unaffordable while the incumbent absorbs it as a line item.\n\nThe labor thread is the political accelerant nobody in Washington wants to own. NBC reports employers are hesitating to hire entry-level workers because of AI, and more than a quarter of the unemployed have been searching for 27 weeks or longer. Evidence of outright displacement is thin, but a hiring freeze is enough for a Democratic Congress that takes both chambers in January and has already endorsed mandatory independent testing under Hakeem Jeffries. My prediction: the entry-level jobs story, not catastrophic risk, becomes the wedge that turns the White House's light-touch memo into a 2027 hearing fight.\n\nThe financing is where this gets concrete. Anthropic is reportedly seeking about $17 billion to buy Nvidia chips, which means the labs most vocal about oversight are also the most leveraged to the chip export regime just passed by Congress. Whoever controls the chip licenses also controls the cost of compute, so a safety regime and a chip regime are the same lever in different hands. Speculative, but the companies lobbying hardest for rules are the ones planning to be the rule-setters."
+    },
+    {
+      "title": "The UAE Crypto Donation Is a Chip Access Story Wearing a Crypto Costume",
+      "subtitle": "Speculative: pay-to-play around export licensing, with 5% yields and an 83% Fed hike bet as the backdrop",
+      "categories": [
+        "Digital Finance",
+        "China",
+        "Markets"
+      ],
+      "content": "Speculative: NBC reports UAE investors are donating a stake in a Trump-backed crypto venture just as Democratic oversight approaches. Read that alongside the chip export fight and the pattern is hard to miss. The Gulf is a major destination for advanced AI compute, and export licenses are exactly the kind of discretionary approval the Export Controls Modernization Act would constrain. I'm not claiming a quid pro quo. But a crypto stake is an easy channel for goodwill that later shows up as a favorable license decision, and January 3 is when the oversight window opens. My bold prediction: the UAE stake becomes the first documented example Democrats use to argue that chip approvals need an independent check, and it lands before any bill is signed or vetoed.\n\nThe macro backdrop makes the crypto rebound look fragile. Bitcoin is back near $47,000, but the 10-year yield sits at 5.02%, November PCE ran at 3.8% with core at 3.4%, and futures price an 83% chance of a January Fed hike. Crypto is the most visible asset in that setup, but it is not the systemic one. The bigger exposure is AI capex financed with debt: a $17 billion chip purchase at these rates is a bet that the revenue shows up before refinancing gets expensive.\n\nThe Dow closing above 50,000 for the first time is the market saying the AI trade is still healthy. My contrarian take is that the first crack will appear in AI financing, not in crypto or equities broadly. Watch the terms on the next large compute-backed loan and whether any Gulf capital appears alongside it. If it does, the chip export story and the crypto story will turn out to be one story."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search confirmed nothing dated Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and could not confirm the handle."
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found nothing dated December 2026 and retrieved no X posts."
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "The latest remarks found were from Nov. 17. The search covered CNBC and Bloomberg; FT was not accessible."
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "substack",
+      "signal": "light",
+      "latest_title": "The Trading Post, December 16, 2026",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-flips-on-nvidia-with-long-calls-while-doubling-down-on-beaten-down-value-stocks/cNdG1YuRaTC",
+      "summary": "Secondary reporting says Burry closed their remaining Nvidia puts, bought Nvidia calls and added to beaten-down consumer stocks. The original post is partly paywalled and was not reviewed.",
+      "connection": "Markets and Frontier Tech / AI: a shift in a prominent bearish position on AI chips, as the chip export bill reaches Trump and the 10-year yield tops 5%."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "blog",
+      "signal": "light",
+      "latest_title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "summary": "Thompson published a year-in-review of 2026's top posts before a winter break. The Dec. 18 weekly roundup covered the future of devices in an AI world and Andy Jassy on Amazon, AWS and agents.",
+      "connection": "Frontier Tech / AI and Applied Tech: AI devices, agents and cloud strategy."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: the latest major work found was the Nov. 18 'AI Questions' presentation. No X posts were retrieved."
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Weekly Dose of Optimism #224",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+      "summary": "McCormick's Dec. 18 roundup covers Radiant going critical, Base reaching 1 GWh, raises by companies including Antares and Ramp, and research on Parkinson's.",
+      "connection": "Energy and Applied Tech: the nuclear and battery-storage items bear on the grid watchdog's warning about connecting data centers without enough power."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified: a podcast listing shows a Run the Numbers episode dated Dec. 15, just outside the window, with no title given. No X posts were retrieved."
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "summary": "A Dec. 22 episode with Suno CPO Jack Brody covers AI music rights, rising demand for product managers and retention flywheels. A Dec. 21 How I AI review found Opus 5.6 and Sonnet 5.6 produce great code but show poor taste.",
+      "connection": "Frontier Tech / AI, AI Regulation and Labor: AI music rights, demand for product managers and the practical limits of current models."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search surfaced mainly December 2025 material and retrieved no current X posts."
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search confirmed nothing from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no December 2026 material and retrieved no X posts."
+    }
+  ]
+}
