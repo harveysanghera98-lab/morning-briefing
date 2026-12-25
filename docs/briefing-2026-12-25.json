@@ -1,0 +1,435 @@
+{
+  "top_stories": [
+    {
+      "priority": "urgent",
+      "headline": "Trump says he will sign chip export bill",
+      "one_liner": "Signature would test the six-month trade truce announced only a day earlier, with Beijing promising countermeasures.",
+      "detail": "Trump told NBC News on Thursday that he will sign the Export Controls Modernization Act rather than veto it, even though he said it 'can cause lots of problems'. It was not yet signed as of that report. Congress passed it unanimously this week. It limits the administration's power to approve advanced AI chip sales to China and pushes allies to restrict chipmaking equipment. Tom's Hardware reports that it includes an 18-month ban on Blackwell-class chips and smuggling detection measures.\n\nThis is a turn from earlier in the week. Axios reported strong veto hints, and CNBC reported Trump warning of a 'large-scale trade war'. The Hill reports that he now says the 'details' of implementation are up to him. How much discretion the law actually leaves him is the key question.\n\nChina's Foreign Ministry called the bill a serious departure from the two presidents' understanding and promised 'resolute countermeasures'. Reuters reporting cited by CNBC says Beijing is weighing broader rare earth restrictions, possibly an outright ban. Separately, both governments have now confirmed that the trade truce runs to July 10, 2027, instead of expiring January 10.\n\nWatch for the signature and any signing statement, China's first concrete retaliation, and whether Washington extends its suspension of the blacklisted-company subsidiaries rule, which still expires January 10. Rare earth miners fell Thursday on the truce news, so a Chinese mineral move could reverse that quickly.",
+      "sector": "China",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Christmas truce holds only partially in Ukraine",
+      "one_liner": "The first of three US-brokered 48-hour ceasefires expires at the end of today, with both sides already alleging violations.",
+      "detail": "The truce took effect Wednesday at 21:01 GMT, hours after Russian strikes that AP reporting says killed at least 17 people. It is the first of three planned pauses, with others around New Year and Orthodox Christmas. They follow Trump's separate calls with Zelenskyy and Putin on December 11.\n\nUkraine's military logged more than 100 Russian violations on Thursday, and Russia's Defence Ministry listed hundreds of Ukrainian ones. Neither account is independently verified. Zelenskyy said no large-scale missile, bombing or major drone strikes had been recorded that day, though artillery and smaller drone attacks continued. Putin called the violations minor and said the truce was largely holding.\n\nThe disagreement now is over duration. Zelenskyy wants the pauses joined into two weeks through January 7, and leaders of France, Germany, Italy, Poland and the UK, with senior EU officials, want an uninterrupted ceasefire to January 8. The Kremlin says an extension has not been discussed. Al Jazeera notes that such holiday truces have rarely held and that US-led talks have made little progress on a permanent settlement.\n\nWatch whether long-range strikes resume tonight, whether the New Year pause starts cleanly, and what US European Command, which has begun monitoring compliance, reports.",
+      "sector": "Geopolitics",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Houthis claim new strikes on Saudi energy sites",
+      "one_liner": "Attacks are reaching the refineries and Red Sea infrastructure Saudi Arabia relies on to work around Hormuz.",
+      "detail": "Yemen's Houthis claimed attacks on Thursday including a Riyadh refinery, and have also claimed hits on the Yanbu refinery, a Riyadh power station and the Shedgum gas plant. The Saudi-led coalition reported intercepting a missile aimed at the east and drones headed for the capital. Saudi authorities have not confirmed damage to the facilities.\n\nMarkets are treating the claims with caution. Brent settled Thursday at about $87.94, down slightly, and WTI at $80.81. InvestingLive's reading is that traders want proof of damage, and that a hit limited to refining would affect diesel and other products more than crude. Yanbu matters most because it is a main export route that avoids the Strait of Hormuz.\n\nThe wider region remains unstable. AP reporting describes continued Israeli strikes in Gaza despite the October 2025 ceasefire, Iranian claims of attacks on vessels in Hormuz, and Trump saying he is considering another strike on Iran but sees no urgency.\n\nWatch for satellite or Aramco confirmation of damage, any interruption to Yanbu loadings, and the Saudi military response.",
+      "sector": "Energy",
+      "sources": [
+        {
+          "name": "AP via US News",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news"
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-claim-attacks-on-saudi-oil-refinery-riyadh-financial-center/4136810"
+        },
+        {
+          "name": "InvestingLive",
+          "url": "https://investinglive.com/commodities/houthis-claim-hits-on-two-saudi-oil-refineries-but-brent-barely-moves/"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "New York enacts tough data center law",
+      "one_liner": "A major state has attached moratorium, power, tax and community-payment conditions to AI-scale infrastructure.",
+      "detail": "Governor Hochul signed the Responsible Data Center Development Act, announced December 24. Facilities of 20 MW or more lose state sales tax breaks and discounted state hydropower, and must source at least 70 percent of their electricity from renewables by 2040. A separate utility rate class is meant to keep grid upgrade costs off other ratepayers.\n\nProjects of 36 MW or more need public hearings and binding community benefit agreements, and hyperscale sites must pay at least $1 million per megawatt into a community investment fund. The existing hyperscale moratorium is extended until six months after a statewide environmental study is completed and new policies are in place.\n\nFraming differs. The governor calls it the nation's strongest set of protections, while local coverage describes a compromise: Gizmodo reports Hochul's signature was conditioned on lawmakers raising the main threshold to 36 MW next year, and FingerLakes1 notes that some projects already under construction are exempt.\n\nWatch the follow-up amendments, whether developers shift projects to other states, and whether other legislatures copy the per-megawatt fee.",
+      "sector": "Energy",
+      "sources": [
+        {
+          "name": "New York Governor's Office",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+        },
+        {
+          "name": "Gizmodo",
+          "url": "https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660"
+        },
+        {
+          "name": "FingerLakes1",
+          "url": "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "AI is starting to design the chips",
+      "one_liner": "Chinese and US labs are using frontier models to weaken hardware and software chokepoints that export policy depends on.",
+      "detail": "China's MiniMax said it is using its M4 model with four domestic chip design software firms, including Empyrean, and has validated two kinds of programmable AI chips. The push anticipates tighter US limits on design tools from Synopsys, Cadence and Siemens.\n\nIn the US, OpenAI has introduced GPT-Ada, a research model limited to select partners, which it says designed a RISC-V processor core from a written specification and helped optimize its Jalape\u00f1o inference chip. OpenAI and SemiAnalysis also report that code from the model sharply improves performance on AMD hardware, which would erode Nvidia's software advantage.\n\nTreat the claims carefully. The performance and cost figures come mainly from the vendors and SemiAnalysis, and at least some of the chip design work has been tested only in simulation. Neither announcement shows that AI can yet deliver a competitive leading-edge chip end to end.\n\nWatch for independent benchmarks, any tape-out of MiniMax designs at volume, and whether US rules move to cover AI-assisted design tools.",
+      "sector": "Frontier Tech / AI",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/"
+        },
+        {
+          "name": "SemiAnalysis",
+          "url": "https://newsletter.semianalysis.com/p/openai-jalapeno-better-than-nvidia"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "MiniMax is using its M4 model with Chinese design software to build AI chips. OpenAI's recent GPT-Ada and Jalape\u00f1o claims point the same way, though independent verification is limited."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": true,
+      "summary": "XPLR Infrastructure (XIFR) nearly doubled after agreeing to be bought by Ares for $11 per unit in cash. Costco said it is lowering prices after receiving a $489 million tariff refund."
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": true,
+      "summary": "The chip export bill awaits Trump's signature. On trade, the administration is leaning on other statutes after the Supreme Court's February ruling against emergency-powers tariffs."
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "No major federal action surfaced in the past 24 hours. Earlier this week a White House task force argued existing laws already cover many AI risks, while Sam Altman called for a new federal agency to oversee the most powerful systems."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "The Ukraine truce is partially holding amid mutual accusations, and Houthi-Saudi fighting is escalating. Washington also disputed Beijing's account of what Trump told Xi about Taiwan."
+    },
+    {
+      "name": "China",
+      "has_news": true,
+      "summary": "Beijing confirmed the truce extension to July 10 but repeated its threat to retaliate over the chip bill. Taiwan's Coast Guard rejected Chinese claims to rights east of the island as China opened a second maritime operation there."
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "In Thursday's shortened session the S&P 500 rose 0.7% to 7,431, the Dow 0.9% to 50,538 and the Nasdaq 0.6% to 25,187. The 10-year yield was 5.03% and gold futures settled near $3,647. US markets are closed today."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": true,
+      "summary": "Bitcoin rallied to nearly $50,000 on Thursday. Treasury's recent final rule under the GENIUS Act gives state-licensed stablecoin issuers up to a year of continued issuance while state regimes are assessed."
+    },
+    {
+      "name": "Energy",
+      "has_news": true,
+      "summary": "New York's data center law sets new power and cost conditions on large loads. Oil eased despite the Houthi claims, with Brent near $88. Generac rose after an analyst said a proposed DOE grid rule was milder than feared."
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": true,
+      "summary": "US European Command has begun monitoring the Ukraine truce. Iran held a funeral following an alleged US drone strike in Iraq that officials said killed a Kataib Hezbollah commander and three Iranian advisers."
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Fri 25",
+      "event": "First Ukraine-Russia 48-hour truce expires at end of day; US markets closed for Christmas",
+      "tag": "critical"
+    },
+    {
+      "day": "Sat 26",
+      "event": "SpaceX Starlink Group 15-21 launch, no earlier than 19:18 UTC (tentative)",
+      "tag": "space"
+    },
+    {
+      "day": "Mon 28",
+      "event": "US advance goods trade balance, Dallas Fed manufacturing, and 2-year and 5-year Treasury auctions",
+      "tag": "data"
+    },
+    {
+      "day": "Mon 28",
+      "event": "Vega-C launch of Italy's IRIDE satellites from French Guiana (tentative)",
+      "tag": "space"
+    },
+    {
+      "day": "Tue 29",
+      "event": "Case-Shiller home prices, Conference Board consumer confidence and 7-year Treasury auction",
+      "tag": "data"
+    },
+    {
+      "day": "Wed 30",
+      "event": "Fed minutes from the December 8-9 meeting expected at 2pm ET (calendars conflict on the date)",
+      "tag": "critical"
+    },
+    {
+      "day": "Thu 31",
+      "event": "China official December PMIs (Wednesday evening US time)",
+      "tag": "data"
+    },
+    {
+      "day": "Thu 31",
+      "event": "US weekly jobless claims",
+      "tag": "data"
+    },
+    {
+      "day": "Fri 1",
+      "event": "New Year's Day market closures; watch the second Ukraine-Russia holiday truce",
+      "tag": "defense"
+    }
+  ],
+  "deep_dive": null,
+  "pattern_watch": [
+    {
+      "title": "Beijing's Real Target Is the Design Software, Not the Chips",
+      "subtitle": "Rare earth threats are the decoy; the retaliation that matters may hit Synopsys and Cadence's China business",
+      "categories": [
+        "China",
+        "US Policy & Power",
+        "Frontier Tech / AI"
+      ],
+      "content": "SPECULATIVE. Beijing's stated retaliation menu centers on rare earths, which is the most obvious lever and therefore the one least likely to be pulled hard. Rare earth restrictions hurt Western defense and auto supply chains, but they also raise costs for Chinese magnet and battery makers who sell into the same markets. A sharper move would target the design-tool layer. The bill's pressure on allies over chipmaking equipment, plus the talk of future limits on design tools from Synopsys, Cadence and Siemens, gives Beijing a reason to make those firms hostages. Expect quiet slow-walking of licenses and procurement reviews rather than a headline ban.\n\nThe MiniMax announcement reads as pre-positioning. Running its M4 model with Empyrean and other domestic design houses is most valuable if the domestic EDA stack becomes mandatory in state-linked projects. If Washington moves on AI-assisted design tools, as the briefing suggests it might, that substitution market becomes a policy-protected captive market for Empyrean almost overnight. Our bet: within 12 months, the most consequential chip-sector action will be an EDA procurement directive out of Beijing, not another Nvidia license decision.\n\nThe truce now runs to July 10, 2027, so both sides have reason to keep the fight below the tariff level. Design software is less visible than GPUs, which makes it the logical place to escalate without visibly breaking the truce. The evidence base is thin: the briefing contains only vendor claims about tool capability and no reporting on Chinese procurement rules. Treat this as a hypothesis to test, not a forecast."
+    },
+    {
+      "title": "Yanbu Makes the Case for Gas-Fired Data Centers",
+      "subtitle": "Houthi strikes on Saudi energy and New York's renewables mandate push hyperscale load toward firm power",
+      "categories": [
+        "Energy",
+        "Geopolitics",
+        "Frontier Tech / AI"
+      ],
+      "content": "SPECULATIVE. New York's Responsible Data Center Development Act removes discounted state hydropower for facilities of 20 MW or more and requires 70 percent renewable sourcing by 2040. For always-on AI load, that is a bad fit. Developers who need firm power around the clock will have to bring their own generation, and the cheapest near-term option is gas. Watch for behind-the-meter gas announcements in neighboring states such as Pennsylvania or Texas, which would signal that the law is pushing capacity across the border. The 36 MW threshold and the per-megawatt community fee are the parts that will drive relocation decisions, not the headline 2040 target.\n\nThe Houthi claims against Saudi sites matter more for the US than the market yet admits. Yanbu is the export route that avoids Hormuz, so any sustained interruption raises the value of domestic, non-Gulf supply. Brent settling near $88 says traders want proof of damage before pricing it. Our contrarian read: the market is underpricing the refining scenario. A hit on Riyadh refining is a diesel shock first, and diesel is what keeps data center backup generators ready. Generac rising on a milder DOE grid rule fits a thesis in which backup power demand stays strong whatever happens to the grid rules.\n\nThe weak link is the causal chain from a Red Sea strike to a New York siting decision. Nothing in the briefing connects them directly, and Saudi damage is unconfirmed. Still, if both trends hold, the winners are gas-turbine and backup-generation suppliers and the losers are developers who assumed cheap hydro and a renewables-only grid would carry their load."
+    },
+    {
+      "title": "Stablecoin Reserves Become the Marginal Treasury Buyer",
+      "subtitle": "The GENIUS Act's one-year runway makes state-licensed issuers a quiet bid for short bills while the 10-year sits at 5.03%",
+      "categories": [
+        "Digital Finance",
+        "Markets",
+        "US Policy & Power"
+      ],
+      "content": "SPECULATIVE. Treasury's final rule under the GENIUS Act lets state-licensed stablecoin issuers keep issuing for up to a year while state regimes are assessed. If those issuers hold reserves in short Treasury bills, they become a steady, policy-friendly buyer of exactly the paper the administration needs to sell. That matters now because the Supreme Court's February ruling against emergency-powers tariffs pushes the administration toward other statutes, and those are unlikely to raise revenue as neatly. More revenue needs can mean more Treasury supply, which keeps long yields high. The stablecoin bid may soften the front end without touching the 10-year at 5.03%.\n\nThe Bitcoin rally toward $50,000 alongside gold futures near $3,647 looks less like a crypto story than a hedge against fiscal and monetary uncertainty. Our sharp take: in the next leg, gold will outperform bitcoin, and the part of crypto that gets institutional blessing will be stablecoin plumbing, not bitcoin as a speculative sleeve. Regulators are comfortable with dollar tokens backed by bills and uncomfortable with volatile coins, so the policy tailwind runs toward the former.\n\nThe weak point is the reserve data. The briefing does not say how issuers allocate reserves, and a single large issuer shifting into repo or bank deposits would change the picture. Treat the Treasury-buyer thesis as a hypothesis to check against reserve attestations once the state regimes are assessed."
+    },
+    {
+      "title": "Altman's Agency Is Export Control Coming Back Through the Side Door",
+      "subtitle": "The White House says existing law covers AI risk, but the chip bill and gated model releases point to regulation by access",
+      "categories": [
+        "AI Regulation & Governance",
+        "Frontier Tech / AI",
+        "US Policy & Power",
+        "China"
+      ],
+      "content": "SPECULATIVE. This week the White House task force argued existing laws already cover many AI risks, while Sam Altman called for a new federal agency to oversee the most powerful systems. These positions are less opposed than they look. A licensing body for frontier models raises entry costs for open-weight and Chinese competitors, which suits the labs that can afford compliance. OpenAI's decision to restrict GPT-Ada to select partners is an early form of that regime: access gated by a short list of named organizations. Our prediction is that the first real federal oversight of frontier AI will be built on export-control authority at Commerce rather than a new agency, and that it will cover model weights and AI-assisted design outputs.\n\nThe chip bill points the same way. Its smuggling detection measures and 18-month Blackwell-class ban are controls on who can use compute, and the MiniMax push into AI-assisted chip design shows that the control surface is moving from hardware to capability. If Trump signs the bill, the 'details' of implementation he says are up to him will decide whether this becomes a model-access regime. The sharp wrong take: GPT-Ada's restricted release is regulatory pre-emption, not a safety decision, and labs will increasingly ask to be regulated because it protects their position.\n\nThe weak link is that every piece here is an early signal, not a policy. The briefing shows the restricted release, the task force statement and the bill, but no proposed text that links them. If the next rule covers AI-assisted design tools, this thesis gains weight quickly. If it stays with chips, it fails."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search confirmed nothing dated Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and could not confirm the handle."
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found nothing dated December 2026 and retrieved no X posts."
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "The latest remarks found were from Nov. 17. The search covered CNBC and Bloomberg; FT was not accessible."
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "substack",
+      "signal": "light",
+      "latest_title": "The Trading Post, December 16, 2026",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-flips-on-nvidia-with-long-calls-while-doubling-down-on-beaten-down-value-stocks/cNdG1YuRaTC",
+      "summary": "Secondary reporting says Burry closed their remaining Nvidia puts, bought Nvidia calls and added to beaten-down consumer stocks. The original post is partly paywalled and was not reviewed.",
+      "connection": "Markets and Frontier Tech / AI: a shift in a prominent bearish position on AI chips, as the chip export bill reaches Trump and the 10-year yield tops 5%."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "blog",
+      "signal": "light",
+      "latest_title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "summary": "Thompson published a year-in-review of 2026's top posts before a winter break. The Dec. 18 weekly roundup covered the future of devices in an AI world and Andy Jassy on Amazon, AWS and agents.",
+      "connection": "Frontier Tech / AI and Applied Tech: AI devices, agents and cloud strategy."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: the latest major work found was the Nov. 18 'AI Questions' presentation. No X posts were retrieved."
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Weekly Dose of Optimism #224",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+      "summary": "McCormick's Dec. 18 roundup covers Radiant going critical, Base reaching 1 GWh, raises by companies including Antares and Ramp, and research on Parkinson's.",
+      "connection": "Energy and Applied Tech: the nuclear and battery-storage items bear on the grid watchdog's warning about connecting data centers without enough power."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified: a podcast listing shows a Run the Numbers episode dated Dec. 15, just outside the window, with no title given. No X posts were retrieved."
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "summary": "A Dec. 22 episode with Suno CPO Jack Brody covers AI music rights, rising demand for product managers and retention flywheels. A Dec. 21 How I AI review found Opus 5.6 and Sonnet 5.6 produce great code but show poor taste.",
+      "connection": "Frontier Tech / AI, AI Regulation and Labor: AI music rights, demand for product managers and the practical limits of current models."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search surfaced mainly December 2025 material and retrieved no current X posts."
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search confirmed nothing from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no December 2026 material and retrieved no X posts."
+    }
+  ]
+}
