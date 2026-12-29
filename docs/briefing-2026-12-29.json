@@ -1,0 +1,448 @@
+{
+  "top_stories": [
+    {
+      "priority": "urgent",
+      "headline": "US strikes Cuba; Havana cuts ties, UN meets today",
+      "one_liner": "A preemptive US strike with no claimed imminent threat has opened a new military front and a war powers fight days before Democrats take over Congress.",
+      "detail": "US forces struck Cuba at about 2 a.m. ET Monday, hitting what officials described as drone and missile targets, including four warehouse units. Trump said 32 precision-guided bombs were dropped. Cuba reported one person injured, severed diplomatic relations, set a deadline for US diplomats to leave and suspended migrant return flights. No US casualties were reported.\n\nThe justification is the pressure point. Officials told congressional leaders there was no evidence of an imminent Cuban attack and argued that drone capabilities so close to the US warranted acting first. Trump says Congress was told. Schumer and other Democrats say they were not properly consulted, and GOP Rep. Brian Fitzpatrick said the strikes violated the War Powers Act. Most Republicans backed the president.\n\nSignals on escalation are mixed. Trump warned 'we may go all the way' and threatened a much more powerful response to any Cuban move, but also told the Wall Street Journal he is not looking for more strikes. Sen. Chris Coons said Rubio told him no further action is planned at present. Trump also said Rubio would hold talks with Cuban leaders Monday and Tuesday; I found no confirmation from Havana.\n\nAbroad, China and Russia condemned the attack and requested a Security Council meeting set for 10 a.m. ET today. Mexico condemned it, and Secretary-General Guterres reportedly called it a violation of the UN Charter. Watch the UN session, whether any talks materialize, and the House war powers resolution expected next week.",
+      "sector": "Defense & Security",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+        },
+        {
+          "name": "Asia Business Daily",
+          "url": "https://view.asiae.co.kr/en/article/2026122907261748288"
+        },
+        {
+          "name": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/trump-attacks-cuba-cbs-says-no-further-operations-are-planned-AJMYxeyC"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Chip export curbs to become law over Trump's objections",
+      "one_liner": "Beijing has threatened countermeasures, putting rare earths and the US-China truce on the line as the bill takes effect around New Year's Day.",
+      "detail": "Trump said Sunday he will neither sign nor veto the Export Controls Modernization Act, so it becomes law automatically. The House passed it 331-0 after unanimous Senate approval. A veto would have faced very long odds given those margins.\n\nThe bill requires location verification or similar anti-diversion technology on exported AI chips, raises penalties, bars sales of Nvidia's advanced Blackwell chips to China, and requires notice to Congress for certain approved chip sales. Its MATCH Act provisions push allies to match US limits on chipmaking equipment.\n\nTrump called it unnecessary, dangerous and seriously damaging to relations with China, and earlier told the Wall Street Journal it could likely cause a large-scale trade war. China's Commerce Ministry has vowed to counter it, and Beijing was reportedly weighing broader rare earth restrictions, possibly an outright ban. The EU, Japan and European businesses have warned of supply chain damage.\n\nWatch the exact enactment date (reports say January 1 or 2), China's first concrete response, how the administration implements a law it openly opposes, and whether ASML and Japanese toolmakers come under pressure. Korean stocks fell more than 1% Monday as memory makers weakened.",
+      "sector": "China",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+        },
+        {
+          "name": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-28/As-US-chip-export-controls-head-into-law-how-might-China-respond--1TeYM5peo0w/p.html"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://www.investing.com/analysis/us-ai-chip-restrictions-advance-the-real-risk-is-future-revenue-access-200694324"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "More tankers hit in Hormuz as Iran rejects talks",
+      "one_liner": "Attacks are continuing and diplomacy is stuck, leaving oil near $90 with a thinner US emergency buffer.",
+      "detail": "The UK Maritime Trade Operations agency reported two tankers struck near Oman on Monday while transiting the Strait of Hormuz, after another strike off Khasab on Sunday. The Joint Maritime Information Center rates the threat severe and counts 16 commercial vessels struck since December 1.\n\nIran said Monday it will not negotiate with Washington unless sanctions are lifted and the US naval blockade ends. Iranian officials have also claimed tankers hit mines this month; I found no independent confirmation.\n\nBrent rose about 0.5% to $90.56 in early Asian trading today and WTI to $80.33. Brent is reported up more than 48% this year, and US Strategic Petroleum Reserve stocks are reported at 255.7 million barrels, the lowest on that series since 1982.\n\nThe market's calm reflects a split view. Attacks add a risk premium, but forecasts of ample supply next year, including an IEA surplus estimate of 2.5 million barrels a day, are capping prices. Watch for any sustained drop in transits, insurer behavior and signs of a diplomatic channel.",
+      "sector": "Energy",
+      "sources": [
+        {
+          "name": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/world/5356387-two-tankers-hit-oman-ukmto-says"
+        },
+        {
+          "name": "GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/"
+        },
+        {
+          "name": "IUX24",
+          "url": "https://www.iux24.com/news/oil-price-today-20261229/"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "OpenAI investors doubt the price and the 2027 IPO",
+      "one_liner": "Skepticism about the leading private AI lab tests the financing behind a very large share of the compute buildout.",
+      "detail": "The Financial Times reports, as relayed by other outlets, that most investors are unhappy with the $1.25 trillion valuation OpenAI is seeking in its current round and doubt it can list in the first half of 2027. They want lower costs and proof that its more than 1.2 billion consumer users, most of them unpaid, can be turned into revenue.\n\nThe pressure has been building. The Wall Street Journal reported earlier this month that annualized revenue was about $50 billion in late November, nearly 20% below the company's fourth-quarter target. The FT cites roughly $600 billion in compute and infrastructure commitments through 2030 and a $13.5 billion cash outflow last quarter. Earlier FT reporting said the round had been cut from a hoped-for $30 billion to about $20 billion.\n\nOpenAI has pointed to fast growth in enterprise and advertising. It is reportedly putting revenue ahead of user growth and leaning on efficiency, ads, cloud partners and a custom chip built with Broadcom. It declined to comment to the FT.\n\nThe contrast with Anthropic, which raised $81.3 billion in its November IPO, sharpens the comparison. Watch the round's final size and terms, SoftBank's exposure and debt, and whether suppliers' AI order books start to be discounted.",
+      "sector": "Applied Tech & Industry",
+      "sources": [
+        {
+          "name": "Oninvest (citing FT)",
+          "url": "https://en.oninvest.com/article/openai-investors-doubt-2027-ipo-ft-reports-what-worries-them"
+        },
+        {
+          "name": "The Next Web (citing WSJ)",
+          "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
+        },
+        {
+          "name": "Breitbart (citing FT)",
+          "url": "https://www.breitbart.com/tech/2026/12/28/ai-wars-openai-faces-2027-crunch-to-outpace-anthropic-and-justify-trillion-dollar-ipo/"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Kyiv warns of 70-missile strike before New Year truce",
+      "one_liner": "A large attack on power and water could land before the 48-hour pause starts late Wednesday.",
+      "detail": "Zelensky said Monday that intelligence shows Russia preparing a mass strike with about 70 missiles against energy facilities, critical infrastructure and water supply. He told Ukraine's negotiators to raise it with their US counterparts.\n\nThe US-brokered New Year pause is the second of three holiday truces, with the third set around Orthodox Christmas on January 7. During the Christmas pause, both sides reported front-line clashes and drone attacks, but no long-range strikes on distant cities. Russia then struck Kyiv after it ended.\n\nZelensky also said deliveries of US air defense interceptors have slowed, singling out a promised NASAMS package that has not arrived. Moscow has rejected a permanent ceasefire.\n\nWatch for strikes overnight tonight or Wednesday, the planned prisoner exchange, and whether the truce holds well enough to support anything longer.",
+      "sector": "Geopolitics",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/zelensky-says-russia-gearing-up-for-new-attacks-on-infrastructure"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/94109"
+        },
+        {
+          "name": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/massive-russian-attack-could-hit-ukraine-before-us-brokered-new-year-ceasefire-begins-zelensky-1841290"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "Xpeng set up a chip unit, Xenith, to sell its Turing AI processor to outside customers, including in heavy transport and industrial equipment. The new US chip export law is the bigger hardware story. I found no significant quantum, biotech or robotics developments, and my launch search turned up no firmly scheduled missions for the rest of the week."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": true,
+      "summary": "OpenAI's funding and IPO doubts lead. A year-end tally puts 2026 global M&A above $5.1 trillion, with AI deals prominent. Prysmian agreed to buy TKH's optical fibre operations at a \u20ac225 million enterprise value."
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": true,
+      "summary": "The Cuba strikes have set up an early war powers and funding confrontation with the incoming Democratic Congress, which convenes Sunday. Before the strikes, the Washington Post reported that White House staff had opened a back channel to Democrats on possible deals, including drug prices and credit card fees."
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "State rules arrive Friday, including New York's RAISE Act for large frontier developers, Colorado's replacement automated decision law (under legal challenge) and California's automated decision-making requirements. The federal preemption push has not displaced them. The EU's main high-risk AI obligations have been pushed to December 2027 and August 2028."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "The Security Council meets on Cuba today, with China and Russia leading the criticism. In Gaza, Al Jazeera reports that fuel shortages have shut generators at two main hospitals. Russia-Ukraine and Hormuz remain volatile."
+    },
+    {
+      "name": "China",
+      "has_news": true,
+      "summary": "Beijing has vowed to counter the US chip law but had not announced specific measures in the reporting I found. Taiwan's defense minister recently flagged unusual back-to-back PLA readiness patrols; the latest daily count I found, December 26, was low. Official December PMI data is due Thursday."
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "US stocks slipped modestly Monday: S&P 500 down 0.16% to 7,418.97, Nasdaq down 0.38% and Dow down about 0.1%. The Fed raised rates to 4.00-4.25% on December 9, and pricing for another hike in January is reported near 85%, making Wednesday's minutes the week's key release."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": false,
+      "summary": ""
+    },
+    {
+      "name": "Energy",
+      "has_news": true,
+      "summary": "Hormuz attacks are supporting oil, though surplus forecasts are limiting gains. On AI power demand, the latest notable item is last week's Amazon-Vistra nuclear agreement, with nothing major new in the past day."
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": true,
+      "summary": "The Cuba operation dominates, and further action is not ruled out despite signals of restraint. Ukraine is bracing for a large Russian missile strike and says US interceptor deliveries have slowed."
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": true,
+      "summary": "TechCrunch reports that AI has not produced a job apocalypse but is squeezing junior programmers. Separate reporting says new US H-1B wage policies and offshoring reviews are slowing Indian tech hiring."
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Tue 29",
+      "event": "UN Security Council emergency meeting on the US strikes on Cuba, 10 a.m. ET",
+      "tag": "critical"
+    },
+    {
+      "day": "Tue 29",
+      "event": "US October home price indexes (FHFA and Case-Shiller), 9 a.m. ET",
+      "tag": "data"
+    },
+    {
+      "day": "Wed 30",
+      "event": "FOMC minutes from the December 8-9 meeting, 2 p.m. ET",
+      "tag": "critical"
+    },
+    {
+      "day": "Wed 30",
+      "event": "Planned Russia-Ukraine prisoner exchange; 48-hour New Year truce due to begin late in the day",
+      "tag": "defense"
+    },
+    {
+      "day": "Thu 31",
+      "event": "China official December manufacturing and non-manufacturing PMIs",
+      "tag": "data"
+    },
+    {
+      "day": "Thu 31",
+      "event": "US weekly jobless claims",
+      "tag": "data"
+    },
+    {
+      "day": "Fri 1",
+      "event": "Chip export control bill due to become law without signature (some reports say January 2)",
+      "tag": "policy"
+    },
+    {
+      "day": "Fri 1",
+      "event": "New York RAISE Act, Colorado automated decision law and California automated decision-making requirements begin applying",
+      "tag": "tech"
+    },
+    {
+      "day": "Fri 1",
+      "event": "UK carbon border tax (CBAM) starts; EU CBAM extends to Norway and Iceland",
+      "tag": "policy"
+    },
+    {
+      "day": "Fri 1",
+      "event": "US markets closed for New Year's Day",
+      "tag": "other"
+    },
+    {
+      "day": "Sun 3",
+      "event": "120th Congress convenes; Democrats take control and Hakeem Jeffries is expected to be elected Speaker",
+      "tag": "critical"
+    }
+  ],
+  "deep_dive": null,
+  "pattern_watch": [
+    {
+      "title": "The Power Bill Comes Due Before the Chip Bill",
+      "subtitle": "Speculative: OpenAI's funding wobble and the Amazon-Vistra nuclear deal suggest the AI buildout is now limited by power and capital, not GPUs.",
+      "categories": [
+        "Applied Tech & Industry",
+        "Energy",
+        "Frontier Tech / AI"
+      ],
+      "content": "Speculative: the most important AI story this week is not the chip export law. It is investors refusing to pay a $1.25 trillion valuation for OpenAI. The FT reporting puts roughly $600 billion of compute and infrastructure commitments through 2030 against a $13.5 billion quarterly cash outflow, with revenue reportedly running nearly 20% below target. If the round shrinks further, the marginal buyer of AI capacity gets thinner, and the first contracts to be renegotiated will be data center and power commitments, not chip orders.\n\nPut that next to Energy. The Amazon-Vistra nuclear agreement from last week is a bet that firm power is the scarce input for the next five years. Hyperscalers signing long-dated nuclear supply are telling you the grid is the bottleneck, not Nvidia allocation. A financing squeeze hits developers who cannot wait years for a grid connection, and it hits them while oil sits near $90 Brent and gas-fired generation gets more expensive. My bold prediction: by mid-2027, at least one large AI campus announced in 2026 is quietly re-scoped to fewer megawatts, and the press calls it a phasing decision.\n\nThe sharp wrong take: the reflex read is that OpenAI's problems mark the top of the AI trade. I think the opposite. Weak private financing pushes capital toward the balance sheets that can self-fund power, which means the winners are the utilities, nuclear developers and firms like Amazon that already own generation, while the pure-play model lab and its unfunded suppliers get discounted first."
+    },
+    {
+      "title": "Cuba Is the Opening Move in a Budget and War-Powers Fight",
+      "subtitle": "Speculative: the strike is less about Havana than about testing how much war-powers resistance a White House can absorb before the Democratic Congress takes over.",
+      "categories": [
+        "Defense & Security",
+        "US Policy & Power",
+        "Markets"
+      ],
+      "content": "Speculative: the Cuba strike had no claimed imminent threat, Democrats say they were not properly consulted, and a Republican, Rep. Brian Fitzpatrick, calls it a War Powers violation. My read is that the administration is front-loading unilateral action before the incoming Democratic Congress can attach riders or funding conditions. The Washington Post reported a White House back channel to Democrats on drug prices and credit card fees before the strikes. Those are the same story: a bargain where Democrats get domestic deals and the executive keeps military latitude.\n\nMarkets are pricing the combination poorly. US stocks slipped only modestly Monday, with the S&P 500 at 7,418.97, while futures pricing for another January hike sits near 85% after the Fed moved to 4.00-4.25%. A war-powers fight layered on a Hormuz risk premium and a Strategic Petroleum Reserve at its lowest level since 1982 is a supply-side shock the Fed cannot solve with rates. Bold call: Wednesday's minutes get read through a war lens, and if Brent breaks above $100 on Hormuz escalation, the January hike is priced out within a week, not a quarter.\n\nThe sharp wrong take: Trump's 'we may go all the way' and his denial of further strikes to the Wall Street Journal are both real, and they are compatible. He wants the Cuba move to be cheap enough that nobody forces a vote with teeth. The House war powers resolution expected next week is the real test. I expect it to fail narrowly, with two or three Republican defections becoming the headline and the precedent quietly accepted."
+    },
+    {
+      "title": "Beijing's Quiet Weapon Is Memory, Not Rare Earths",
+      "subtitle": "Speculative: the rare earth ban is the loud option Beijing will probably not use; the quiet one hits Korean memory makers and the US chip narrative.",
+      "categories": [
+        "China",
+        "Frontier Tech / AI",
+        "Markets"
+      ],
+      "content": "Speculative: everyone is fixated on rare earths, and Beijing has floated an outright ban. My bold take is that a full ban is the option Beijing will not use, because it would hurt the EU, Japan and Chinese magnet exporters and would validate the decoupling story the Commerce Ministry is trying to escape. The cheaper lever is targeted: slow-walk export licenses for magnets and gallium to firms tied to US chip supply chains, and quietly steer Chinese buyers toward domestic memory and accelerator suppliers.\n\nKorea has already priced the second-order effect. Korean stocks fell more than 1% Monday as memory makers weakened, before the law has even taken effect. The Blackwell ban and location-verification requirements push Chinese AI buyers toward domestic hardware, and that hardware still needs memory that Samsung and SK Hynix sell into China. My prediction: Korean memory names, not Nvidia, take the first real hit in January, because the law's MATCH provisions pressure allies and Seoul has the least room to refuse Washington.\n\nThe wrong-on-purpose part: Xpeng's Xenith unit, which will sell its Turing AI processor to outside heavy-transport and industrial customers, looks like a sideshow. I think it is the template. Chinese automakers and industrial firms will build vertically integrated silicon to escape US controls, and Beijing will subsidize it. If that is right, the chip law's real legacy is a Chinese industrial chip market that never buys American again, which is a bigger loss for US firms than any rare earth cutoff."
+    },
+    {
+      "title": "The Junior Developer Squeeze Will Be Blamed on the Wrong Law",
+      "subtitle": "Speculative: state AI rules are about to regulate hiring software, while the bigger junior-hiring drag may be H-1B wage policy and offshoring reviews.",
+      "categories": [
+        "Labor & Workforce",
+        "AI Regulation & Governance",
+        "Applied Tech & Industry"
+      ],
+      "content": "Speculative: TechCrunch says AI has not produced a job apocalypse but is squeezing junior programmers, and separate reporting says new H-1B wage policies and offshoring reviews are slowing Indian tech hiring. My bold claim is that the junior squeeze is mostly a policy and offshoring story dressed up as an AI story. Companies are cutting the entry-level roles that were already offshored or made expensive by visa rules, and AI tools are a convenient explanation for the CFO and the press alike.\n\nOn the regulatory side, New York's RAISE Act, Colorado's replacement automated decision law and California's automated decision-making requirements all arrive Friday. Hiring screeners and interview-scoring software are automated decisions in plain English. Speculative prediction: the first serious enforcement fights will not be about frontier model safety. They will be about resume filters and candidate ranking tools sold to HR departments. That builds a compliance moat for large HR-tech and applicant-tracking vendors and a costly headache for startups that automated junior screening. Colorado's law is already under legal challenge, so expect courts to decide whether an algorithm that merely ranks candidates counts as an automated decision at all.\n\nThe Applied Tech angle: OpenAI is leaning on enterprise sales and missed its revenue target, so its enterprise product will be pitched to CFOs as a headcount-reduction tool. A company that sells both the efficiency and the audit trail wins the hiring-software market in this cycle. Bold call: a major enterprise AI vendor launches an algorithmic hiring compliance product well before the EU's high-risk obligations take effect in late 2027 and 2028."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search confirmed nothing dated Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and could not confirm the handle."
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found nothing dated December 2026 and retrieved no X posts."
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "The latest remarks found were from Nov. 17. The search covered CNBC and Bloomberg; FT was not accessible."
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "substack",
+      "signal": "light",
+      "latest_title": "The Trading Post, December 16, 2026",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-flips-on-nvidia-with-long-calls-while-doubling-down-on-beaten-down-value-stocks/cNdG1YuRaTC",
+      "summary": "Secondary reporting says Burry closed their remaining Nvidia puts, bought Nvidia calls and added to beaten-down consumer stocks. The original post is partly paywalled and was not reviewed.",
+      "connection": "Markets and Frontier Tech / AI: a shift in a prominent bearish position on AI chips, as the chip export bill reaches Trump and the 10-year yield tops 5%."
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "blog",
+      "signal": "light",
+      "latest_title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "summary": "Thompson published a year-in-review of 2026's top posts before a winter break. The Dec. 18 weekly roundup covered the future of devices in an AI world and Andy Jassy on Amazon, AWS and agents.",
+      "connection": "Frontier Tech / AI and Applied Tech: AI devices, agents and cloud strategy."
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: the latest major work found was the Nov. 18 'AI Questions' presentation. No X posts were retrieved."
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Weekly Dose of Optimism #224",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+      "summary": "McCormick's Dec. 18 roundup covers Radiant going critical, Base reaching 1 GWh, raises by companies including Antares and Ramp, and research on Parkinson's.",
+      "connection": "Energy and Applied Tech: the nuclear and battery-storage items bear on the grid watchdog's warning about connecting data centers without enough power."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified: a podcast listing shows a Run the Numbers episode dated Dec. 15, just outside the window, with no title given. No X posts were retrieved."
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "summary": "A Dec. 22 episode with Suno CPO Jack Brody covers AI music rights, rising demand for product managers and retention flywheels. A Dec. 21 How I AI review found Opus 5.6 and Sonnet 5.6 produce great code but show poor taste.",
+      "connection": "Frontier Tech / AI, AI Regulation and Labor: AI music rights, demand for product managers and the practical limits of current models."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search surfaced mainly December 2025 material and retrieved no current X posts."
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search confirmed nothing from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": "",
+      "note": "Unverified silence: one web search found no December 2026 material and retrieved no X posts."
+    }
+  ]
+}
