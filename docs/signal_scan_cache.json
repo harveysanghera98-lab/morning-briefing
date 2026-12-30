@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-30",
   "signals": [
     {
       "name": "Leopold Aschenbrenner",
@@ -9,8 +9,7 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": "",
-      "note": "Unverified silence: one web search confirmed nothing dated Dec 16\u201323 and retrieved no X posts."
+      "connection": ""
     },
     {
       "name": "Dan Wang",
@@ -20,8 +19,7 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": "",
-      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and could not confirm the handle."
+      "connection": ""
     },
     {
       "name": "Nathan Benaich",
@@ -31,19 +29,17 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": "",
-      "note": "Unverified silence: one web search found nothing dated December 2026 and retrieved no X posts."
+      "connection": ""
     },
     {
       "name": "Stanley Druckenmiller",
       "handle": "",
-      "source": "x",
+      "source": "mixed",
       "signal": "none",
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": "",
-      "note": "The latest remarks found were from Nov. 17. The search covered CNBC and Bloomberg; FT was not accessible."
+      "connection": ""
     },
     {
       "name": "Byrne Hobart",
@@ -53,28 +49,27 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": "",
-      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+      "connection": ""
     },
     {
       "name": "Michael Burry",
       "handle": "@michaeljburry",
-      "source": "substack",
-      "signal": "light",
-      "latest_title": "The Trading Post, December 16, 2026",
-      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-flips-on-nvidia-with-long-calls-while-doubling-down-on-beaten-down-value-stocks/cNdG1YuRaTC",
-      "summary": "Secondary reporting says Burry closed their remaining Nvidia puts, bought Nvidia calls and added to beaten-down consumer stocks. The original post is partly paywalled and was not reviewed.",
-      "connection": "Markets and Frontier Tech / AI: a shift in a prominent bearish position on AI chips, as the chip export bill reaches Trump and the 10-year yield tops 5%."
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
     },
     {
       "name": "Ben Thompson",
       "handle": "@stratechery",
-      "source": "blog",
-      "signal": "light",
-      "latest_title": "The 2026 Stratechery Year in Review",
-      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
-      "summary": "Thompson published a year-in-review of 2026's top posts before a winter break. The Dec. 18 weekly roundup covered the future of devices in an AI world and Andy Jassy on Amazon, AWS and agents.",
-      "connection": "Frontier Tech / AI and Applied Tech: AI devices, agents and cloud strategy."
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
     },
     {
       "name": "Paul Graham",
@@ -84,8 +79,7 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": "",
-      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+      "connection": ""
     },
     {
       "name": "Benedict Evans",
@@ -95,39 +89,37 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": "",
-      "note": "Unverified silence: the latest major work found was the Nov. 18 'AI Questions' presentation. No X posts were retrieved."
+      "connection": ""
     },
     {
       "name": "Packy McCormick",
       "handle": "@packym",
-      "source": "newsletter",
+      "source": "substack",
       "signal": "strong",
-      "latest_title": "Weekly Dose of Optimism #224",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
-      "summary": "McCormick's Dec. 18 roundup covers Radiant going critical, Base reaching 1 GWh, raises by companies including Antares and Ramp, and research on Parkinson's.",
-      "connection": "Energy and Applied Tech: the nuclear and battery-storage items bear on the grid watchdog's warning about connecting data centers without enough power."
+      "latest_title": "Weekly Dose of Optimism #225",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+      "summary": "On Dec 25 he covered SpaceX recovering both Starship stages, Neuralink Blindsight awaiting FDA approval for a first human trial, and clinical-trial reform. He also covered an mRNA cancer vaccine getting FDA Priority Review and a psilocybin drug application accepted for review.",
+      "connection": "Ties to Frontier Tech and Applied Tech & Industry, and to US Policy through FDA trial and drug-review changes. No direct link to today\u2019s top stories."
     },
     {
       "name": "CJ Gustafson",
       "handle": "@cjgus",
-      "source": "x",
-      "signal": "none",
-      "latest_title": "",
-      "url": "",
-      "summary": "",
-      "connection": "",
-      "note": "Unverified: a podcast listing shows a Run the Numbers episode dated Dec. 15, just outside the window, with no title given. No X posts were retrieved."
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Your Complete Guide to Bank Accounts and Cash Management",
+      "url": "https://www.mostlymetrics.com/p/your-complete-guide-to-bank-accounts-and-cash-management",
+      "summary": "A Dec 29 guide to which bank accounts a business should use to hold its money. A Dec 27 post asked whether a weaker gross margin percentage matters if the absolute profit opportunity is larger.",
+      "connection": "Loosely tied to Markets through the question of margin percentage versus absolute profit. No direct link to today\u2019s top stories."
     },
     {
       "name": "Lenny Rachitsky",
       "handle": "@lennysan",
       "source": "newsletter",
       "signal": "strong",
-      "latest_title": "Why AI is creating a boom of new artists | Inside the next creator economy",
-      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
-      "summary": "A Dec. 22 episode with Suno CPO Jack Brody covers AI music rights, rising demand for product managers and retention flywheels. A Dec. 21 How I AI review found Opus 5.6 and Sonnet 5.6 produce great code but show poor taste.",
-      "connection": "Frontier Tech / AI, AI Regulation and Labor: AI music rights, demand for product managers and the practical limits of current models."
+      "latest_title": "Inside Loom\u2019s AI playbook: Codex, Cursor, and tiny teams",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "summary": "A Dec 28 episode showed how Loom rebuilt its Mac app from scratch with AI in six weeks. In a Dec 23 episode, Microsoft\u2019s Jacob Andreou argued that context, more than smarter models, makes AI useful at work.",
+      "connection": "Ties to Frontier Tech / AI and Labor & Workforce: small AI-assisted teams are changing how software gets built."
     },
     {
       "name": "Andrej Karpathy",
@@ -137,8 +129,7 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": "",
-      "note": "Unverified silence: one web search surfaced mainly December 2025 material and retrieved no current X posts."
+      "connection": ""
     },
     {
       "name": "Ilya Sutskever",
@@ -148,8 +139,7 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": "",
-      "note": "Unverified silence: one web search confirmed nothing from Dec 16\u201323 and retrieved no X posts."
+      "connection": ""
     },
     {
       "name": "Noam Brown",
@@ -159,8 +149,7 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": "",
-      "note": "Unverified silence: one web search found no dated item from Dec 16\u201323 and retrieved no X posts."
+      "connection": ""
     },
     {
       "name": "Fran\u00e7ois Chollet",
@@ -170,8 +159,7 @@
       "latest_title": "",
       "url": "",
       "summary": "",
-      "connection": "",
-      "note": "Unverified silence: one web search found no December 2026 material and retrieved no X posts."
+      "connection": ""
     }
   ]
 }
