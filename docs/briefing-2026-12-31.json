@@ -1,0 +1,430 @@
+{
+  "top_stories": [
+    {
+      "priority": "urgent",
+      "headline": "US chip ban on China becomes law tomorrow",
+      "one_liner": "Congress's ban on advanced AI processor sales to China takes effect without Trump's signature, and Beijing's answer is the next variable for the tech supply chain.",
+      "detail": "The Export Controls Modernization Act is due to become law on Friday, January 1, after clearing Congress without opposition. It bars the Commerce Department from licensing advanced AI processors to entities in China and other countries of concern, including Nvidia's Blackwell chips. Less advanced parts such as the H200 remain eligible. Trump said he would let the bill proceed without signing it, calling it very dangerous and unnecessary and warning that it damages relations with China.\n\nThe follow-on deadlines matter as much as the ban. Commerce must write rules covering remote access to advanced computing, which closes off much of the cloud route, with a deadline around early March. Countrywide controls on chokepoint chipmaking equipment follow within about 150 days, and exported data center chips will need location or anti-diversion verification within a year.\n\nA near-term wrinkle: the one-year US approvals that let Samsung and SK hynix ship tools to their China memory fabs expire today. TechTimes reports that no 2027 approval had been publicly announced as of Monday, and that the new law appears to exempt existing foreign-owned memory fabs from the countrywide equipment controls without renewing the licenses. TechTimes also notes that the New York Times puts the law's effective date at January 2.\n\nViews differ on retaliation. Reuters reported, as cited by CBS News, that China is considering tighter rare earth export curbs, possibly including a total ban. Advisers cited by Bloomberg instead expect small, calibrated steps, with the heaviest economic weapons held in reserve. Chinese chipmakers are already positioning: Fortune reports Moore Threads has unveiled a new training GPU, the S6000, that it says triples its predecessor's computing power.\n\nWatch for a formal Chinese Commerce Ministry response, any rare earth licensing changes, and whether Commerce grants the Korean fab approvals.",
+      "sector": "Frontier Tech / AI",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/"
+        },
+        {
+          "name": "TechTimes",
+          "url": "https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm"
+        },
+        {
+          "name": "Storm Media (citing Bloomberg)",
+          "url": "https://world.storm.mg/articles/1196227"
+        }
+      ]
+    },
+    {
+      "priority": "urgent",
+      "headline": "Hacker steals Google's Gemini 4 code",
+      "one_liner": "A Christmas intrusion into a frontier lab raises the unanswered question of whether model weights, and not just code, are now loose.",
+      "detail": "Alphabet disclosed in an SEC filing that an attacker copied code for two recently released models, Gemini 4 Hydrogen and Gemini 4 Carbon, from a cloud testing environment on December 24 and 25 by exploiting a vulnerability involving an employee credential. Google says it has cut off access, found no sign of model tampering, insider involvement or exposure of customer or training data, and sees no indication that unreleased models were reached. Law enforcement is investigating. No attacker or motive has been identified.\n\nThe central gap is the weights. Google has not said whether they were taken. Tom's Hardware reads the company's wording about copies of code as stopping short of weight theft, while ABC News Australia quotes researcher Toby Walsh saying it is highly likely they were. Former OpenAI board member Helen Toner warned, in Al Jazeera's coverage, that stolen weights could be run without safeguards.\n\nThe stakes are unusually concrete. ABC reports that Google's own November safety report said Carbon without its external filters could give low to medium-resourced actors meaningful help toward a biological weapon, as well as help with high-impact cyberattacks. One academic quoted there also argues Google's evaluation may have understated Carbon's capabilities by carrying over checks from an earlier model.\n\nPolicy fallout is likely. Al Jazeera cites calls for an independent body to investigate such incidents, and a concern that the episode will be used to argue for confining frontier development to large firms. Markets took it as a cyber-demand signal: Okta, CrowdStrike, Zscaler and Palo Alto Networks rallied on Wednesday.\n\nWatch for an amended filing on weights, any leaked files surfacing publicly, and early interest from the incoming Congress.",
+      "sector": "AI Regulation & Governance",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+          "name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Fed signals more hikes; stocks slide",
+      "one_liner": "Minutes showing broad support for further tightening leave markets heading into the year's last session under pressure.",
+      "detail": "Minutes of the December 8-9 meeting, released Wednesday, showed officials unanimous in raising rates a quarter point to 4.00-4.25%, with almost all expecting further increases. A couple said moves larger than a quarter point could become appropriate if inflation fails to make convincing progress. Core PCE ran at 3.4% in November and headline PCE at 3.8%.\n\nThe S&P 500 fell 0.84% to 7,331, the Dow lost 0.98% to drop back below 50,000, and the Nasdaq fell 0.83%. It was the third straight decline, with roughly 86% of S&P stocks lower. The 10-year Treasury yield held near 5.06% and the 30-year near 5.47%, while the dollar index touched a 22-month high of 107.02.\n\nCommodities fell too. Brent settled at $87.03 and WTI at $76.36 after a surprise build in US crude inventories, and gold slipped to about $3,522, near a five-week low. Market pricing cited by AP put the odds of another quarter-point hike in January at about 85%.\n\nThe tension to watch is between a Fed focused on sticky inflation and a bond market that barely moved on the news, suggesting much of the hawkishness was already priced. Today's jobless claims are the last major US data of 2026, and the next rate decision is in late January.",
+      "sector": "Markets",
+      "sources": [
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
+        },
+        {
+          "name": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes"
+        }
+      ]
+    },
+    {
+      "priority": "high",
+      "headline": "Hormuz standoff: mines, blockade, stalled talks",
+      "one_liner": "Washington claims total control of the strait while tanker attacks continue and Tehran sets conditions on a US offer of direct talks.",
+      "detail": "Trump said this week that the US has total control of the Strait of Hormuz, that Iran is in its final period, and that the blockade of Iranian ports stays. Iran's Revolutionary Guard Navy said on Tuesday that three tankers struck mines and on Wednesday that two more caught fire on routes it considers unauthorized. US Central Command has often disputed such Iranian claims.\n\nIndependent signals suggest the waterway is far from secure. CNBC reports that UK Maritime Trade Operations issued four tanker attack alerts since Sunday, and that the BBC counted at least 13 vessels attacked from December 14 to 20, the highest weekly total since the war began in February.\n\nOn diplomacy, Iran's Foreign Ministry confirmed receiving a US proposal for direct talks through intermediaries. Axios reported it came from Vice President Vance and Treasury Secretary Bessent. Tehran says it will not negotiate unless sanctions and the blockade are addressed. Analysts cited by CNBC warn Iran could escalate against shipping as the squeeze on oil revenue tightens.\n\nThe conflict is pulling in others. Al Jazeera reports South Korea's parliament voted 215-14 to widen its naval unit's patrols toward the Gulf of Oman and add mine-sweeping equipment, after US pressure. Iran warned of consequences. Seoul says it will clear mines only after hostilities end and with host-country approval.\n\nWatch for Iran's formal answer on talks, further mine strikes, and whether oil starts to reprice the risk after Wednesday's inventory-driven drop.",
+      "sector": "Geopolitics",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+        }
+      ]
+    },
+    {
+      "priority": "tracking",
+      "headline": "Russia-Ukraine New Year truce takes hold",
+      "one_liner": "A US-brokered 48-hour ceasefire and a record prisoner swap test whether holiday pauses can lead to substantive talks.",
+      "detail": "The truce began at 2101 GMT on Wednesday and is due to run until the evening of January 1. It accompanies an exchange of 1,400 prisoners, 700 from each side, over Wednesday and Thursday, which CBS News calls the largest of the war. Trump said he spoke with Putin about it.\n\nThe run-up was violent. Zelensky said Russia launched about 350 drones and more than 50 missiles, leaving over 420,000 households without power, and said the attack deprived diplomacy of real meaning. Russian officials reported that Ukrainian strikes killed 18 people in Lgov and two in Belgorod.\n\nCBS notes there has been no breakthrough on the core issues blocking a settlement, and both sides accused each other of violating the previous holiday truce. A further ceasefire is set for January 6-8 around Orthodox Christmas, and Kremlin aide Yuri Ushakov has said a new round of US-coordinated talks could take place next month.",
+      "sector": "Defense & Security",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
+        },
+        {
+          "name": "Times of Israel",
+          "url": "https://timesofisrael.com/liveblog_entry/new-years-ceasefire-between-russia-and-ukraine-comes-into-effect"
+        }
+      ]
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Frontier Tech / AI",
+      "has_news": true,
+      "summary": "China's Moore Threads unveiled its S6000 training GPU just ahead of the new US export law. The Information reports, via Reuters, that Oracle is borrowing nearly $16 billion from Broadcom to buy OpenAI's custom Jalape\u00f1o inference chips, a sign of chip suppliers financing their own demand; Reuters could not verify the report."
+    },
+    {
+      "name": "Applied Tech & Industry",
+      "has_news": true,
+      "summary": "The Oracle-Broadcom structure, under which Oracle could own the chips and lease them to OpenAI, is the deal to watch for AI credit risk. Alphabet's breach disclosure lifted cybersecurity names, with Okta up about 8% and CrowdStrike about 6% on Wednesday."
+    },
+    {
+      "name": "US Policy & Power",
+      "has_news": true,
+      "summary": "The 120th Congress convenes Sunday, January 3, opening with a speaker election in which Democrat Hakeem Jeffries is expected to prevail over Republican Jim Jordan. The chip export law is set to take effect without the president's signature."
+    },
+    {
+      "name": "AI Regulation & Governance",
+      "has_news": true,
+      "summary": "A wave of state AI rules starts January 1, including New York's RAISE Act, California's automated decision-making requirements and several chatbot safety laws, though trackers conflict on some dates, notably Colorado's. The Gemini theft is likely to sharpen debate over frontier model security."
+    },
+    {
+      "name": "Geopolitics",
+      "has_news": true,
+      "summary": "Iran reports more tankers hit in Hormuz as the US blockade continues and a proposal for direct talks sits unanswered. The UN enters 2027 without a permanent Secretary-General, with Catherine Pollard of Guyana serving as caretaker from January 1 to February 28."
+    },
+    {
+      "name": "China",
+      "has_news": true,
+      "summary": "The official manufacturing PMI edged up to 49.5 in December, a third month of contraction, though high-tech manufacturing stayed above 50 and the composite rose to 50.4. A new Pentagon report says Beijing is still preparing for a possible Taiwan campaign, and Taiwan's daily tracking showed limited PLA activity."
+    },
+    {
+      "name": "Markets",
+      "has_news": true,
+      "summary": "US stocks fell for a third day on hawkish Fed minutes, with the 10-year near 5.06% and the dollar at a 22-month high. Gold is down more than 17% in 2026, on track for its worst year since 2013, and US markets are closed Friday."
+    },
+    {
+      "name": "Digital Finance",
+      "has_news": true,
+      "summary": "Bitcoin held around $48,900 midday Wednesday, while crypto funds have seen $1.7 billion in December outflows. Stablecoin issuers are also approaching the GENIUS Act's January 2027 effective date."
+    },
+    {
+      "name": "Energy",
+      "has_news": true,
+      "summary": "Brent settled at $87.03, down 2.6%, and WTI at $76.36 after a surprise US crude inventory build, despite continued disruption risk in Hormuz. Russia's latest strikes hit Ukrainian energy targets, cutting power to more than 420,000 households."
+    },
+    {
+      "name": "Defense & Security",
+      "has_news": true,
+      "summary": "The Russia-Ukraine truce is in its 48-hour window after heavy strikes on both sides. In cyber, the Google intrusion leads, and Mazda and RS Group also disclosed incidents."
+    },
+    {
+      "name": "Labor & Workforce",
+      "has_news": false,
+      "summary": ""
+    }
+  ],
+  "week_ahead": [
+    {
+      "day": "Thu 31",
+      "event": "US weekly jobless claims, the last major economic release of 2026 (consensus about 185,000)",
+      "tag": "data"
+    },
+    {
+      "day": "Thu 31",
+      "event": "Final trading session of 2026",
+      "tag": "other"
+    },
+    {
+      "day": "Thu 31",
+      "event": "Xi Jinping's annual New Year address expected; watch the Taiwan language and any signal on US chip curbs",
+      "tag": "policy"
+    },
+    {
+      "day": "Thu 31",
+      "event": "US approvals for Samsung and SK hynix tool shipments to their China fabs expire",
+      "tag": "critical"
+    },
+    {
+      "day": "Fri 1",
+      "event": "Export Controls Modernization Act becomes law (some reporting puts it at January 2); watch for China's response",
+      "tag": "critical"
+    },
+    {
+      "day": "Fri 1",
+      "event": "New state AI laws take effect, including New York's RAISE Act and California automated decision-making rules",
+      "tag": "tech"
+    },
+    {
+      "day": "Fri 1",
+      "event": "Russia-Ukraine New Year ceasefire expires in the evening",
+      "tag": "defense"
+    },
+    {
+      "day": "Fri 1",
+      "event": "US markets closed; Catherine Pollard takes office as caretaker UN Secretary-General",
+      "tag": "other"
+    },
+    {
+      "day": "Sat 2",
+      "event": "Tesla Q4 and full-year delivery figures expected around this date (not confirmed)",
+      "tag": "earnings"
+    },
+    {
+      "day": "Sun 3",
+      "event": "120th Congress convenes at noon; House speaker election and member swearing-in",
+      "tag": "critical"
+    }
+  ],
+  "deep_dive": null,
+  "pattern_watch": [
+    {
+      "title": "Oracle Is the Weak Link in the Chip Export Story",
+      "subtitle": "Stolen Gemini code and a Broadcom loan put the Oracle-OpenAI chip lease on the wrong side of model security.",
+      "categories": [
+        "AI Regulation & Governance",
+        "Applied Tech & Industry",
+        "Frontier Tech / AI"
+      ],
+      "content": "Speculative: The Gemini 4 breach is being read as a cybersecurity story, but the real exposure sits on balance sheets. The Information reports that Oracle is borrowing nearly $16 billion from Broadcom to buy OpenAI's Jalape\u00f1o inference chips, with Oracle owning the hardware and leasing it to OpenAI. Reuters could not verify that report, and I am treating it as the premise anyway.\n\nIf Google's weights are out in the wild, a custom inference stack is more contestable than the lease assumes. Open-weight copies of a frontier model shrink the premium OpenAI pays for dedicated silicon, and an Oracle asset that depends on one tenant's demand starts to look like a stranded-asset problem by 2028. My bet is that Oracle's credit gets repriced before Broadcom's does, because Broadcom holds the paper and gets paid either way.\n\nThe regulatory angle points the same direction. A Congress that takes up frontier model security in January, with the chip ban already law, will not distinguish between a leaked model and a leaked lease. Expect the first serious AI-credit story of 2027 to start with Oracle, not with a lab."
+    },
+    {
+      "title": "The Fed Doesn't Need Oil to Rise",
+      "subtitle": "A standing Hormuz risk premium does the hawks' work for them, and a January hike is already decided.",
+      "categories": [
+        "Geopolitics",
+        "Markets",
+        "Energy"
+      ],
+      "content": "Speculative: Brent settled at $87 after a surprise US inventory build, and the market is treating Hormuz as a headline rather than a price. That is the wrong read. The BBC counted at least 13 vessels attacked from December 14 to 20, the worst week since the war began in February, and the blockade of Iranian ports is still in force. Insurance and freight costs carry that risk into the inflation data even on days when crude dips.\n\nCore PCE at 3.4 percent gives the Fed an external shock to point to. The minutes already show near-unanimous support for more tightening, and a couple of officials floated moves bigger than a quarter point. My call is a January hike, and I would price it above the roughly 85 percent implied odds if Iran turns the mine strikes into a sustained campaign against shipping.\n\nThe real casualty is the equity bid, not the oil trade, which is a coin flip. A 5.06 percent 10-year and a dollar at a 22-month high mean Washington's Hormuz strategy is working as a domestic tightening tool that no one in Congress had to vote for."
+    },
+    {
+      "title": "Beijing Will Hold Rare Earths and Squeeze Seoul",
+      "subtitle": "The real hostage in the chip law is Samsung and SK hynix's China memory fabs, not the rare earth stockpile.",
+      "categories": [
+        "Frontier Tech / AI",
+        "China",
+        "US Policy & Power"
+      ],
+      "content": "Speculative: Reuters reports China is weighing tighter rare earth curbs, possibly a total ban, while Bloomberg's advisers expect small, calibrated steps. I think both are looking at the wrong lever. Moore Threads' S6000 is being sold as tripling its predecessor's compute, and every headline about domestic training GPUs gives Beijing cover to skip the maximal rare earth option, which would also hurt its own manufacturers.\n\nThe one-year US approvals for Samsung and SK hynix tool shipments expire today, and no 2027 renewal had been announced as of Monday. That gap is the bargaining chip. Beijing does not need to hit Washington directly. It can make Seoul the pressure point, signaling that the China fabs are safe only if Korea's naval deployment, which parliament approved 215 to 14 to widen patrols toward the Gulf of Oman, stays clear of US-led operations.\n\nTrump's claim that the law damages relations suggests Washington would rather trade the fab licenses than enforce them. If Commerce quietly grants the Korean renewals, the chip ban becomes a card Washington plays for Seoul, and Beijing wins the argument without firing a rare earth shot."
+    },
+    {
+      "title": "Stablecoin Reserves Become the Treasury Bid",
+      "subtitle": "Gold's worst year since 2013 and Bitcoin outflows show the war hedge failed, and GENIUS Act reserves are the next buyer of five percent paper.",
+      "categories": [
+        "Digital Finance",
+        "Markets"
+      ],
+      "content": "Speculative: Gold is down more than 17 percent in 2026, on track for its worst year since 2013, and crypto funds bled $1.7 billion in December. Investors did not reach for either as a hedge against the Hormuz war or a hawkish Fed. The hedge trade is dead for now, which leaves cash and short duration as the only refuge.\n\nThat is where stablecoins come in. Issuers approaching the GENIUS Act's January 2027 effective date will need reserves, and with the 10-year near 5.06 percent, the front end of the Treasury curve is the obvious place to park them. I expect Circle and Tether to be among the least price-sensitive buyers of short bills in 2027, which turns a crypto regulation into a Treasury demand story.\n\nThe sharp take is that reserve demand props up bill prices just as the Fed wants them to rise. If that happens, the hikes land on term premium instead of the short end, and the 30-year near 5.47 percent becomes the pressure point that breaks first, not the policy rate."
+    }
+  ],
+  "signal_scan": [
+    {
+      "name": "Leopold Aschenbrenner",
+      "handle": "@leopoldasch",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Dan Wang",
+      "handle": "@dkwang",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Nathan Benaich",
+      "handle": "@nathanbenaich",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "handle": "",
+      "source": "mixed",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Byrne Hobart",
+      "handle": "@byrnehobart",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Michael Burry",
+      "handle": "@michaeljburry",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ben Thompson",
+      "handle": "@stratechery",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Paul Graham",
+      "handle": "@paulg",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Benedict Evans",
+      "handle": "@benedictevans",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Packy McCormick",
+      "handle": "@packym",
+      "source": "substack",
+      "signal": "strong",
+      "latest_title": "Weekly Dose of Optimism #225",
+      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+      "summary": "On Dec 25 he covered SpaceX recovering both Starship stages, Neuralink Blindsight awaiting FDA approval for a first human trial, and clinical-trial reform. He also covered an mRNA cancer vaccine getting FDA Priority Review and a psilocybin drug application accepted for review.",
+      "connection": "Ties to Frontier Tech and Applied Tech & Industry, and to US Policy through FDA trial and drug-review changes. No direct link to today\u2019s top stories."
+    },
+    {
+      "name": "CJ Gustafson",
+      "handle": "@cjgus",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Your Complete Guide to Bank Accounts and Cash Management",
+      "url": "https://www.mostlymetrics.com/p/your-complete-guide-to-bank-accounts-and-cash-management",
+      "summary": "A Dec 29 guide to which bank accounts a business should use to hold its money. A Dec 27 post asked whether a weaker gross margin percentage matters if the absolute profit opportunity is larger.",
+      "connection": "Loosely tied to Markets through the question of margin percentage versus absolute profit. No direct link to today\u2019s top stories."
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "handle": "@lennysan",
+      "source": "newsletter",
+      "signal": "strong",
+      "latest_title": "Inside Loom\u2019s AI playbook: Codex, Cursor, and tiny teams",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "summary": "A Dec 28 episode showed how Loom rebuilt its Mac app from scratch with AI in six weeks. In a Dec 23 episode, Microsoft\u2019s Jacob Andreou argued that context, more than smarter models, makes AI useful at work.",
+      "connection": "Ties to Frontier Tech / AI and Labor & Workforce: small AI-assisted teams are changing how software gets built."
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "@karpathy",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Ilya Sutskever",
+      "handle": "@ilyasut",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Noam Brown",
+      "handle": "@noambrown",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    },
+    {
+      "name": "Fran\u00e7ois Chollet",
+      "handle": "@fchollet",
+      "source": "x",
+      "signal": "none",
+      "latest_title": "",
+      "url": "",
+      "summary": "",
+      "connection": ""
+    }
+  ]
+}

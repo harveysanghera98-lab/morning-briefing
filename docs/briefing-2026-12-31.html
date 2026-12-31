@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Briefing — Thursday, December 31, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 0 24px 80px;
+    color: #111827; background: #fff; line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Header ─────────────────────────────────────────────── */
+  .header { padding-top: 40px; margin-bottom: 32px; }
+  .header-label {
+    font-size: 10px; font-weight: 600; letter-spacing: 0.12em;
+    color: #9CA3AF; text-transform: uppercase; margin-bottom: 8px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .header h1 {
+    font-size: 30px; font-weight: 700; color: #111827;
+    font-family: 'Source Serif 4', Georgia, serif;
+    line-height: 1.2; margin-bottom: 14px;
+  }
+  .status-bar {
+    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  .status-urgent {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; font-weight: 600; color: #DC2626;
+    background: #FEE2E2; padding: 4px 12px; border-radius: 4px;
+  }
+  .pulse-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: #DC2626;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+  .status-count { font-size: 12px; color: #6B7280; }
+
+  /* ── Tabs ────────────────────────────────────────────────── */
+  .tabs {
+    display: flex; gap: 2px; border-bottom: 1px solid #E5E7EB;
+    margin-bottom: 28px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  }
+  .tab {
+    padding: 10px 16px; font-size: 13px; font-weight: 500; color: #6B7280;
+    background: none; border: none; border-bottom: 2px solid transparent;
+    cursor: pointer; font-family: inherit; margin-bottom: -1px;
+    white-space: nowrap; transition: color 0.15s ease;
+  }
+  .tab:hover { color: #374151; }
+  .tab.active { font-weight: 700; color: #111827; border-bottom-color: #111827; }
+  .arc-nav-link {
+    margin-left: auto; padding: 9px 0 9px 12px;
+    font-size: 12px; color: #6B7280; text-decoration: none;
+    white-space: nowrap; display: flex; align-items: center; gap: 5px;
+    flex-shrink: 0; transition: color 0.15s ease;
+  }
+  .arc-nav-link:hover { color: #374151; }
+  .arc-nav-link svg { width: 13px; height: 13px; }
+  .section { display: none; }
+  .section.active { display: block; }
+  .hint { font-size: 13px; color: #6B7280; margin-bottom: 20px; }
+
+  /* ── Story cards ─────────────────────────────────────────── */
+  .story {
+    border: 1.5px solid #D1D5DB; border-radius: 10px;
+    padding: 20px 24px; margin-bottom: 16px;
+    cursor: pointer; background: #FAFAFA;
+    transition: border-color 0.2s ease, background 0.2s ease;
+    overflow: hidden;
+  }
+  .story:hover { border-color: #9CA3AF; }
+  .story.expanded-urgent  { background: #FEF2F2; border-color: #DC2626; }
+  .story.expanded-high    { background: #FFFBEB; border-color: #D97706; }
+  .story.expanded-tracking{ background: #F9FAFB; border-color: #6B7280; }
+  .story-top { display: flex; align-items: flex-start; gap: 16px; }
+  .story-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    margin-top: 13px; flex-shrink: 0;
+  }
+  .dot-urgent   { background: #DC2626; }
+  .dot-high     { background: #D97706; }
+  .dot-tracking { background: #6B7280; }
+  .story-content { flex: 1; min-width: 0; }
+  .story-meta {
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 8px; flex-wrap: wrap;
+  }
+  .priority-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.08em;
+    padding: 2px 8px; border-radius: 3px; text-transform: uppercase;
+  }
+  .tag-urgent   { color: #991B1B; background: #FEE2E2; border: 1px solid #FECACA; }
+  .tag-high     { color: #92400E; background: #FEF3C7; border: 1px solid #FDE68A; }
+  .tag-tracking { color: #374151; background: #F3F4F6; border: 1px solid #D1D5DB; }
+  .sector-label {
+    font-size: 9px; font-weight: 500; color: #9CA3AF;
+    letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  .story h3 {
+    font-size: 17px; font-weight: 700; color: #111827;
+    margin: 0 0 6px; line-height: 1.3;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .story .one-liner { font-size: 13.5px; color: #4B5563; line-height: 1.5; }
+  .chevron {
+    font-size: 18px; color: #9CA3AF; margin-top: 8px; flex-shrink: 0;
+    transition: transform 0.25s ease;
+  }
+  .story.expanded .chevron { transform: rotate(180deg); }
+  .story-detail {
+    max-height: 0; overflow: hidden; transition: max-height 0.5s ease;
+  }
+  .story.expanded .story-detail { max-height: 3000px; }
+  .story-detail-inner {
+    margin-top: 20px; padding-top: 18px;
+    border-top: 1px solid rgba(0,0,0,0.07);
+  }
+  .story-detail p {
+    font-size: 14px; color: #1F2937; line-height: 1.8;
+    margin-bottom: 16px; padding-left: 24px;
+  }
+  .story-detail p:last-child { margin-bottom: 4px; }
+
+  /* ── Sector items ────────────────────────────────────────── */
+  .sector-item {
+    padding: 14px 18px; border-radius: 8px; cursor: pointer;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+    transition: border-color 0.2s ease, background 0.2s ease;
+    margin-bottom: 8px;
+  }
+  .sector-item:hover { border-color: #9CA3AF; background: #F9FAFB; }
+  .sector-item.expanded { background: #EFF6FF; border-color: #3B82F6; }
+  .sector-top { display: flex; align-items: center; gap: 14px; }
+  .sector-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+  .sector-dot.active { background: #10B981; }
+  .sector-dot.quiet  { background: transparent; border: 1.5px solid #D1D5DB; }
+  .sector-name { font-size: 13.5px; font-weight: 600; color: #1F2937; }
+  .sector-summary {
+    font-size: 13.5px; color: #374151; line-height: 1.75;
+    margin: 12px 0 2px 23px; display: none;
+  }
+  .sector-item.expanded .sector-summary { display: block; }
+
+  /* ── Week ahead ──────────────────────────────────────────── */
+  .week-item {
+    display: flex; align-items: center; gap: 20px;
+    padding: 14px 20px; border-radius: 8px; margin-bottom: 8px;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+  }
+  .week-item.critical { background: #FEF2F2; border-color: #FECACA; }
+  .week-day {
+    font-size: 12px; font-weight: 700; color: #374151;
+    font-family: 'JetBrains Mono', monospace; min-width: 72px; flex-shrink: 0;
+  }
+  .week-event { font-size: 13.5px; color: #1F2937; flex: 1; line-height: 1.4; }
+  .week-tag {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.06em;
+    padding: 3px 10px; border-radius: 3px; text-transform: uppercase; flex-shrink: 0;
+  }
+
+  /* ── Pattern cards ───────────────────────────────────────── */
+  .pattern {
+    padding: 22px 26px; border-radius: 10px; cursor: pointer;
+    background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+    border: 1px solid #334155; margin-bottom: 16px;
+    transition: border-color 0.2s ease; overflow: hidden;
+  }
+  .pattern:hover { border-color: #475569; }
+  .pattern.expanded { border-color: #64748B; }
+  .pattern-top {
+    display: flex; align-items: flex-start;
+    justify-content: space-between; gap: 16px;
+  }
+  .pattern-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.12em;
+    color: #94A3B8; margin-bottom: 8px; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .pattern h3 {
+    font-size: 18px; font-weight: 700; margin: 0 0 6px;
+    font-family: 'Source Serif 4', Georgia, serif; color: #F1F5F9;
+  }
+  .pattern .subtitle {
+    font-size: 13.5px; color: #94A3B8; font-weight: 500;
+    margin-bottom: 10px; line-height: 1.5;
+  }
+  .pattern-cats { display: flex; gap: 6px; flex-wrap: wrap; }
+  .pattern-cat {
+    font-size: 9px; font-weight: 600; letter-spacing: 0.04em;
+    color: #CBD5E1; background: #334155; padding: 2px 8px; border-radius: 3px;
+  }
+  .pattern .chevron { color: #64748B; flex-shrink: 0; }
+  .pattern.expanded .chevron { transform: rotate(180deg); }
+  .pattern-detail {
+    max-height: 0; overflow: hidden; transition: max-height 0.5s ease;
+  }
+  .pattern.expanded .pattern-detail { max-height: 2000px; }
+  .pattern-detail-inner {
+    margin-top: 18px; border-top: 1px solid #1E293B; padding-top: 18px;
+  }
+  .pattern-detail p {
+    font-size: 14px; color: #CBD5E1; line-height: 1.8; margin-bottom: 16px;
+  }
+  .pattern-detail p:last-child { margin-bottom: 4px; }
+
+  /* ── Deep Dive ───────────────────────────────────────────── */
+  .deep-dive { padding: 4px 0 0; }
+  .deep-dive-kicker {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 10px; font-weight: 700; letter-spacing: 0.12em;
+    color: #6366F1; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; margin-bottom: 16px;
+  }
+  .deep-dive-kicker-dot {
+    width: 6px; height: 6px; border-radius: 50%; background: #6366F1;
+  }
+  .deep-dive h2 {
+    font-size: 26px; font-weight: 700; color: #111827; line-height: 1.25;
+    font-family: 'Source Serif 4', Georgia, serif; margin-bottom: 14px;
+  }
+  .deep-dive .standfirst {
+    font-size: 16px; color: #374151; line-height: 1.6; font-weight: 500;
+    margin-bottom: 24px; padding-bottom: 24px;
+    border-bottom: 1px solid #E5E7EB;
+  }
+  .deep-dive-why {
+    font-size: 12.5px; color: #6B7280; font-style: italic;
+    margin-bottom: 28px; padding: 12px 16px;
+    background: #F5F3FF; border-left: 3px solid #6366F1;
+    border-radius: 0 6px 6px 0; line-height: 1.5;
+  }
+  .deep-dive .body p {
+    font-size: 15.5px; color: #1F2937; line-height: 1.85; margin-bottom: 22px;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .deep-dive .body p:last-child { margin-bottom: 0; }
+
+  /* ── Signal Scan ─────────────────────────────────────────── */
+  .sig-card {
+    padding: 14px 18px; border-radius: 8px; margin-bottom: 8px;
+    background: #FAFAFA; border: 1px solid #E5E7EB;
+    transition: border-color 0.15s ease;
+  }
+  .sig-card:not(.sig-quiet):hover { border-color: #D1D5DB; }
+  .sig-quiet { opacity: 0.45; }
+  .sig-header {
+    display: flex; align-items: center;
+    justify-content: space-between; margin-bottom: 7px;
+  }
+  .sig-left { display: flex; align-items: center; gap: 10px; }
+  .sig-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+  .sig-strong { background: #10B981; }
+  .sig-light  { background: #F59E0B; }
+  .sig-none   { background: #D1D5DB; }
+  .sig-name {
+    font-size: 13.5px; font-weight: 700; color: #111827; margin-right: 5px;
+  }
+  .sig-handle {
+    font-size: 11px; color: #9CA3AF;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .sig-source-badge {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.08em;
+    color: #6B7280; background: #F3F4F6; border: 1px solid #E5E7EB;
+    padding: 2px 7px; border-radius: 3px; text-transform: uppercase;
+  }
+  .sig-title {
+    display: block; font-size: 13.5px; font-weight: 600; color: #111827;
+    text-decoration: none; margin-bottom: 5px; line-height: 1.35;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .sig-title:hover { color: #3B82F6; }
+  .sig-summary {
+    font-size: 13px; color: #374151; line-height: 1.65; margin-bottom: 5px;
+  }
+  .sig-connection { font-size: 12px; color: #6366F1; font-style: italic; }
+  .sig-quiet-section { margin-top: 20px; }
+  .sig-quiet-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.10em;
+    color: #D1D5DB; text-transform: uppercase; margin-bottom: 8px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* ── Sources ─────────────────────────────────────────────── */
+  .story-sources, .deep-dive-sources {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-top: 16px; padding-top: 14px;
+    border-top: 1px solid rgba(0,0,0,0.06);
+  }
+  .deep-dive-sources { margin-top: 28px; padding-top: 22px; border-top: 1px solid #E5E7EB; }
+  .sources-label {
+    font-size: 9px; font-weight: 700; letter-spacing: 0.10em;
+    color: #9CA3AF; text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; flex-shrink: 0;
+  }
+  .sources-list { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .source-link {
+    font-size: 12px; color: #3B82F6; text-decoration: none;
+    border-bottom: 1px solid #BFDBFE; line-height: 1.3; transition: color 0.15s;
+  }
+  .source-link:hover { color: #1D4ED8; border-bottom-color: #93C5FD; }
+  .source-sep { font-size: 11px; color: #D1D5DB; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-label">DAILY INTELLIGENCE BRIEFING</div>
+  <h1>Thursday, December 31, 2026</h1>
+  <div class="status-bar">
+    <span class="status-urgent"><span class="pulse-dot"></span>&nbsp;2 URGENT</span>
+    <span class="status-count">10 of 11 sectors active</span>
+  </div>
+</div>
+
+<div class="tabs">
+  <button class="tab active" onclick="showSection('stories', this)">Top Stories</button>
+  <button class="tab" onclick="showSection('sectors', this)">Sector Scan</button>
+  <button class="tab" onclick="showSection('week', this)">Week Ahead</button>
+  <button class="tab" onclick="showSection('patterns', this)">Pattern Watch</button>
+  <button class="tab" onclick="showSection('deepdive', this)">Deep Dive</button>
+  <button class="tab" onclick="showSection('signals', this)">Signal Scan</button>
+  <a class="arc-nav-link" href="./archive.html">
+    Archive
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></svg>
+  </a>
+</div>
+
+<div id="stories" class="section active">
+  <p class="hint">Click any story to expand the full analysis.</p>
+  
+    <div class="story" data-priority="urgent" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-urgent"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-urgent">URGENT</span>
+            <span class="sector-label">Frontier Tech / AI</span>
+          </div>
+          <h3>US chip ban on China becomes law tomorrow</h3>
+          <div class="one-liner">Congress's ban on advanced AI processor sales to China takes effect without Trump's signature, and Beijing's answer is the next variable for the tech supply chain.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>The Export Controls Modernization Act is due to become law on Friday, January 1, after clearing Congress without opposition. It bars the Commerce Department from licensing advanced AI processors to entities in China and other countries of concern, including Nvidia's Blackwell chips. Less advanced parts such as the H200 remain eligible. Trump said he would let the bill proceed without signing it, calling it very dangerous and unnecessary and warning that it damages relations with China.</p>
+<p>The follow-on deadlines matter as much as the ban. Commerce must write rules covering remote access to advanced computing, which closes off much of the cloud route, with a deadline around early March. Countrywide controls on chokepoint chipmaking equipment follow within about 150 days, and exported data center chips will need location or anti-diversion verification within a year.</p>
+<p>A near-term wrinkle: the one-year US approvals that let Samsung and SK hynix ship tools to their China memory fabs expire today. TechTimes reports that no 2027 approval had been publicly announced as of Monday, and that the new law appears to exempt existing foreign-owned memory fabs from the countrywide equipment controls without renewing the licenses. TechTimes also notes that the New York Times puts the law's effective date at January 2.</p>
+<p>Views differ on retaliation. Reuters reported, as cited by CBS News, that China is considering tighter rare earth export curbs, possibly including a total ban. Advisers cited by Bloomberg instead expect small, calibrated steps, with the heaviest economic weapons held in reserve. Chinese chipmakers are already positioning: Fortune reports Moore Threads has unveiled a new training GPU, the S6000, that it says triples its predecessor's computing power.</p>
+<p>Watch for a formal Chinese Commerce Ministry response, any rare earth licensing changes, and whether Commerce grants the Korean fab approvals.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/" target="_blank" rel="noopener">CBS News</a><span class="source-sep">·</span><a class="source-link" href="https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/" target="_blank" rel="noopener">Fortune</a><span class="source-sep">·</span><a class="source-link" href="https://www.techtimes.com/articles/333086/20261228/trump-wont-sign-chip-export-law-samsung-sk-hynix-china-fab-licenses-expire-day-before-it-starts.htm" target="_blank" rel="noopener">TechTimes</a><span class="source-sep">·</span><a class="source-link" href="https://world.storm.mg/articles/1196227" target="_blank" rel="noopener">Storm Media (citing Bloomberg)</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="urgent" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-urgent"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-urgent">URGENT</span>
+            <span class="sector-label">AI Regulation & Governance</span>
+          </div>
+          <h3>Hacker steals Google's Gemini 4 code</h3>
+          <div class="one-liner">A Christmas intrusion into a frontier lab raises the unanswered question of whether model weights, and not just code, are now loose.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Alphabet disclosed in an SEC filing that an attacker copied code for two recently released models, Gemini 4 Hydrogen and Gemini 4 Carbon, from a cloud testing environment on December 24 and 25 by exploiting a vulnerability involving an employee credential. Google says it has cut off access, found no sign of model tampering, insider involvement or exposure of customer or training data, and sees no indication that unreleased models were reached. Law enforcement is investigating. No attacker or motive has been identified.</p>
+<p>The central gap is the weights. Google has not said whether they were taken. Tom's Hardware reads the company's wording about copies of code as stopping short of weight theft, while ABC News Australia quotes researcher Toby Walsh saying it is highly likely they were. Former OpenAI board member Helen Toner warned, in Al Jazeera's coverage, that stolen weights could be run without safeguards.</p>
+<p>The stakes are unusually concrete. ABC reports that Google's own November safety report said Carbon without its external filters could give low to medium-resourced actors meaningful help toward a biological weapon, as well as help with high-impact cyberattacks. One academic quoted there also argues Google's evaluation may have understated Carbon's capabilities by carrying over checks from an earlier model.</p>
+<p>Policy fallout is likely. Al Jazeera cites calls for an independent body to investigate such incidents, and a concern that the episode will be used to argue for confining frontier development to large firms. Markets took it as a cyber-demand signal: Okta, CrowdStrike, Zscaler and Palo Alto Networks rallied on Wednesday.</p>
+<p>Watch for an amended filing on weights, any leaked files surfacing publicly, and early interest from the incoming Congress.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models" target="_blank" rel="noopener">Al Jazeera</a><span class="source-sep">·</span><a class="source-link" href="https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html" target="_blank" rel="noopener">CNBC</a><span class="source-sep">·</span><a class="source-link" href="https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856" target="_blank" rel="noopener">ABC News Australia</a><span class="source-sep">·</span><a class="source-link" href="https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen" target="_blank" rel="noopener">Tom's Hardware</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="high" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-high"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-high">HIGH</span>
+            <span class="sector-label">Markets</span>
+          </div>
+          <h3>Fed signals more hikes; stocks slide</h3>
+          <div class="one-liner">Minutes showing broad support for further tightening leave markets heading into the year's last session under pressure.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Minutes of the December 8-9 meeting, released Wednesday, showed officials unanimous in raising rates a quarter point to 4.00-4.25%, with almost all expecting further increases. A couple said moves larger than a quarter point could become appropriate if inflation fails to make convincing progress. Core PCE ran at 3.4% in November and headline PCE at 3.8%.</p>
+<p>The S&P 500 fell 0.84% to 7,331, the Dow lost 0.98% to drop back below 50,000, and the Nasdaq fell 0.83%. It was the third straight decline, with roughly 86% of S&P stocks lower. The 10-year Treasury yield held near 5.06% and the 30-year near 5.47%, while the dollar index touched a 22-month high of 107.02.</p>
+<p>Commodities fell too. Brent settled at $87.03 and WTI at $76.36 after a surprise build in US crude inventories, and gold slipped to about $3,522, near a five-week low. Market pricing cited by AP put the odds of another quarter-point hike in January at about 85%.</p>
+<p>The tension to watch is between a Fed focused on sticky inflation and a bond market that barely moved on the news, suggesting much of the hawkishness was already priced. Today's jobless claims are the last major US data of 2026, and the next rate decision is in late January.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/" target="_blank" rel="noopener">Eurasia Business News</a><span class="source-sep">·</span><a class="source-link" href="https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike" target="_blank" rel="noopener">Bloomberg</a><span class="source-sep">·</span><a class="source-link" href="https://www.nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes" target="_blank" rel="noopener">Nasdaq</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="high" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-high"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-high">HIGH</span>
+            <span class="sector-label">Geopolitics</span>
+          </div>
+          <h3>Hormuz standoff: mines, blockade, stalled talks</h3>
+          <div class="one-liner">Washington claims total control of the strait while tanker attacks continue and Tehran sets conditions on a US offer of direct talks.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>Trump said this week that the US has total control of the Strait of Hormuz, that Iran is in its final period, and that the blockade of Iranian ports stays. Iran's Revolutionary Guard Navy said on Tuesday that three tankers struck mines and on Wednesday that two more caught fire on routes it considers unauthorized. US Central Command has often disputed such Iranian claims.</p>
+<p>Independent signals suggest the waterway is far from secure. CNBC reports that UK Maritime Trade Operations issued four tanker attack alerts since Sunday, and that the BBC counted at least 13 vessels attacked from December 14 to 20, the highest weekly total since the war began in February.</p>
+<p>On diplomacy, Iran's Foreign Ministry confirmed receiving a US proposal for direct talks through intermediaries. Axios reported it came from Vice President Vance and Treasury Secretary Bessent. Tehran says it will not negotiate unless sanctions and the blockade are addressed. Analysts cited by CNBC warn Iran could escalate against shipping as the squeeze on oil revenue tightens.</p>
+<p>The conflict is pulling in others. Al Jazeera reports South Korea's parliament voted 215-14 to widen its naval unit's patrols toward the Gulf of Oman and add mine-sweeping equipment, after US pressure. Iran warned of consequences. Seoul says it will clear mines only after hostilities end and with host-country approval.</p>
+<p>Watch for Iran's formal answer on talks, further mine strikes, and whether oil starts to reprice the risk after Wednesday's inventory-driven drop.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html" target="_blank" rel="noopener">CNBC</a><span class="source-sep">·</span><a class="source-link" href="https://aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz" target="_blank" rel="noopener">Al Jazeera</a><span class="source-sep">·</span><a class="source-link" href="https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/" target="_blank" rel="noopener">CBS News</a></div></div></div>
+      </div>
+    </div>
+    <div class="story" data-priority="tracking" onclick="toggleStory(this)">
+      <div class="story-top">
+        <div class="story-dot dot-tracking"></div>
+        <div class="story-content">
+          <div class="story-meta">
+            <span class="priority-tag tag-tracking">TRACKING</span>
+            <span class="sector-label">Defense & Security</span>
+          </div>
+          <h3>Russia-Ukraine New Year truce takes hold</h3>
+          <div class="one-liner">A US-brokered 48-hour ceasefire and a record prisoner swap test whether holiday pauses can lead to substantive talks.</div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="story-detail">
+        <div class="story-detail-inner"><p>The truce began at 2101 GMT on Wednesday and is due to run until the evening of January 1. It accompanies an exchange of 1,400 prisoners, 700 from each side, over Wednesday and Thursday, which CBS News calls the largest of the war. Trump said he spoke with Putin about it.</p>
+<p>The run-up was violent. Zelensky said Russia launched about 350 drones and more than 50 missiles, leaving over 420,000 households without power, and said the attack deprived diplomacy of real meaning. Russian officials reported that Ukrainian strikes killed 18 people in Lgov and two in Belgorod.</p>
+<p>CBS notes there has been no breakthrough on the core issues blocking a settlement, and both sides accused each other of violating the previous holiday truce. A further ceasefire is set for January 6-8 around Orthodox Christmas, and Kremlin aide Yuri Ushakov has said a new round of US-coordinated talks could take place next month.</p><div class="story-sources"><span class="sources-label">SOURCES</span><div class="sources-list"><a class="source-link" href="https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/" target="_blank" rel="noopener">CBS News</a><span class="source-sep">·</span><a class="source-link" href="https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire" target="_blank" rel="noopener">France 24</a><span class="source-sep">·</span><a class="source-link" href="https://timesofisrael.com/liveblog_entry/new-years-ceasefire-between-russia-and-ukraine-comes-into-effect" target="_blank" rel="noopener">Times of Israel</a></div></div></div>
+      </div>
+    </div>
+</div>
+
+<div id="sectors" class="section">
+  <p class="hint">Green dot = real news today. Click to expand.</p>
+  
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Frontier Tech / AI</span>
+      </div>
+      <div class="sector-summary">China's Moore Threads unveiled its S6000 training GPU just ahead of the new US export law. The Information reports, via Reuters, that Oracle is borrowing nearly $16 billion from Broadcom to buy OpenAI's custom Jalapeño inference chips, a sign of chip suppliers financing their own demand; Reuters could not verify the report.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Applied Tech & Industry</span>
+      </div>
+      <div class="sector-summary">The Oracle-Broadcom structure, under which Oracle could own the chips and lease them to OpenAI, is the deal to watch for AI credit risk. Alphabet's breach disclosure lifted cybersecurity names, with Okta up about 8% and CrowdStrike about 6% on Wednesday.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">US Policy & Power</span>
+      </div>
+      <div class="sector-summary">The 120th Congress convenes Sunday, January 3, opening with a speaker election in which Democrat Hakeem Jeffries is expected to prevail over Republican Jim Jordan. The chip export law is set to take effect without the president's signature.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">AI Regulation & Governance</span>
+      </div>
+      <div class="sector-summary">A wave of state AI rules starts January 1, including New York's RAISE Act, California's automated decision-making requirements and several chatbot safety laws, though trackers conflict on some dates, notably Colorado's. The Gemini theft is likely to sharpen debate over frontier model security.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Geopolitics</span>
+      </div>
+      <div class="sector-summary">Iran reports more tankers hit in Hormuz as the US blockade continues and a proposal for direct talks sits unanswered. The UN enters 2027 without a permanent Secretary-General, with Catherine Pollard of Guyana serving as caretaker from January 1 to February 28.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">China</span>
+      </div>
+      <div class="sector-summary">The official manufacturing PMI edged up to 49.5 in December, a third month of contraction, though high-tech manufacturing stayed above 50 and the composite rose to 50.4. A new Pentagon report says Beijing is still preparing for a possible Taiwan campaign, and Taiwan's daily tracking showed limited PLA activity.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Markets</span>
+      </div>
+      <div class="sector-summary">US stocks fell for a third day on hawkish Fed minutes, with the 10-year near 5.06% and the dollar at a 22-month high. Gold is down more than 17% in 2026, on track for its worst year since 2013, and US markets are closed Friday.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Digital Finance</span>
+      </div>
+      <div class="sector-summary">Bitcoin held around $48,900 midday Wednesday, while crypto funds have seen $1.7 billion in December outflows. Stablecoin issuers are also approaching the GENIUS Act's January 2027 effective date.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Energy</span>
+      </div>
+      <div class="sector-summary">Brent settled at $87.03, down 2.6%, and WTI at $76.36 after a surprise US crude inventory build, despite continued disruption risk in Hormuz. Russia's latest strikes hit Ukrainian energy targets, cutting power to more than 420,000 households.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot active"></div>
+        <span class="sector-name">Defense & Security</span>
+      </div>
+      <div class="sector-summary">The Russia-Ukraine truce is in its 48-hour window after heavy strikes on both sides. In cyber, the Google intrusion leads, and Mazda and RS Group also disclosed incidents.</div>
+    </div>
+    <div class="sector-item" onclick="toggleSector(this)">
+      <div class="sector-top">
+        <div class="sector-dot quiet"></div>
+        <span class="sector-name">Labor & Workforce</span>
+      </div>
+      
+    </div>
+</div>
+
+<div id="week" class="section">
+  
+    <div class="week-item">
+      <span class="week-day">Thu 31</span>
+      <span class="week-event">US weekly jobless claims, the last major economic release of 2026 (consensus about 185,000)</span>
+      <span class="week-tag" style="color:#fff;background:#059669">data</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Thu 31</span>
+      <span class="week-event">Final trading session of 2026</span>
+      <span class="week-tag" style="color:#fff;background:#6B7280">other</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Thu 31</span>
+      <span class="week-event">Xi Jinping's annual New Year address expected; watch the Taiwan language and any signal on US chip curbs</span>
+      <span class="week-tag" style="color:#fff;background:#6366F1">policy</span>
+    </div>
+    <div class="week-item critical">
+      <span class="week-day">Thu 31</span>
+      <span class="week-event">US approvals for Samsung and SK hynix tool shipments to their China fabs expire</span>
+      <span class="week-tag" style="color:#fff;background:#DC2626">critical</span>
+    </div>
+    <div class="week-item critical">
+      <span class="week-day">Fri 1</span>
+      <span class="week-event">Export Controls Modernization Act becomes law (some reporting puts it at January 2); watch for China's response</span>
+      <span class="week-tag" style="color:#fff;background:#DC2626">critical</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Fri 1</span>
+      <span class="week-event">New state AI laws take effect, including New York's RAISE Act and California automated decision-making rules</span>
+      <span class="week-tag" style="color:#fff;background:#0891B2">tech</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Fri 1</span>
+      <span class="week-event">Russia-Ukraine New Year ceasefire expires in the evening</span>
+      <span class="week-tag" style="color:#fff;background:#7C3AED">defense</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Fri 1</span>
+      <span class="week-event">US markets closed; Catherine Pollard takes office as caretaker UN Secretary-General</span>
+      <span class="week-tag" style="color:#fff;background:#6B7280">other</span>
+    </div>
+    <div class="week-item">
+      <span class="week-day">Sat 2</span>
+      <span class="week-event">Tesla Q4 and full-year delivery figures expected around this date (not confirmed)</span>
+      <span class="week-tag" style="color:#fff;background:#D97706">earnings</span>
+    </div>
+    <div class="week-item critical">
+      <span class="week-day">Sun 3</span>
+      <span class="week-event">120th Congress convenes at noon; House speaker election and member swearing-in</span>
+      <span class="week-tag" style="color:#fff;background:#DC2626">critical</span>
+    </div>
+</div>
+
+<div id="patterns" class="section">
+  <p class="hint">Speculative analysis connecting dots across sectors. Click to expand.</p>
+  
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Oracle Is the Weak Link in the Chip Export Story</h3>
+          <div class="subtitle">Stolen Gemini code and a Broadcom loan put the Oracle-OpenAI chip lease on the wrong side of model security.</div>
+          <div class="pattern-cats"><span class="pattern-cat">AI Regulation & Governance</span><span class="pattern-cat">Applied Tech & Industry</span><span class="pattern-cat">Frontier Tech / AI</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: The Gemini 4 breach is being read as a cybersecurity story, but the real exposure sits on balance sheets. The Information reports that Oracle is borrowing nearly $16 billion from Broadcom to buy OpenAI's Jalapeño inference chips, with Oracle owning the hardware and leasing it to OpenAI. Reuters could not verify that report, and I am treating it as the premise anyway.</p>
+<p>If Google's weights are out in the wild, a custom inference stack is more contestable than the lease assumes. Open-weight copies of a frontier model shrink the premium OpenAI pays for dedicated silicon, and an Oracle asset that depends on one tenant's demand starts to look like a stranded-asset problem by 2028. My bet is that Oracle's credit gets repriced before Broadcom's does, because Broadcom holds the paper and gets paid either way.</p>
+<p>The regulatory angle points the same direction. A Congress that takes up frontier model security in January, with the chip ban already law, will not distinguish between a leaked model and a leaked lease. Expect the first serious AI-credit story of 2027 to start with Oracle, not with a lab.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>The Fed Doesn't Need Oil to Rise</h3>
+          <div class="subtitle">A standing Hormuz risk premium does the hawks' work for them, and a January hike is already decided.</div>
+          <div class="pattern-cats"><span class="pattern-cat">Geopolitics</span><span class="pattern-cat">Markets</span><span class="pattern-cat">Energy</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: Brent settled at $87 after a surprise US inventory build, and the market is treating Hormuz as a headline rather than a price. That is the wrong read. The BBC counted at least 13 vessels attacked from December 14 to 20, the worst week since the war began in February, and the blockade of Iranian ports is still in force. Insurance and freight costs carry that risk into the inflation data even on days when crude dips.</p>
+<p>Core PCE at 3.4 percent gives the Fed an external shock to point to. The minutes already show near-unanimous support for more tightening, and a couple of officials floated moves bigger than a quarter point. My call is a January hike, and I would price it above the roughly 85 percent implied odds if Iran turns the mine strikes into a sustained campaign against shipping.</p>
+<p>The real casualty is the equity bid, not the oil trade, which is a coin flip. A 5.06 percent 10-year and a dollar at a 22-month high mean Washington's Hormuz strategy is working as a domestic tightening tool that no one in Congress had to vote for.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Beijing Will Hold Rare Earths and Squeeze Seoul</h3>
+          <div class="subtitle">The real hostage in the chip law is Samsung and SK hynix's China memory fabs, not the rare earth stockpile.</div>
+          <div class="pattern-cats"><span class="pattern-cat">Frontier Tech / AI</span><span class="pattern-cat">China</span><span class="pattern-cat">US Policy & Power</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: Reuters reports China is weighing tighter rare earth curbs, possibly a total ban, while Bloomberg's advisers expect small, calibrated steps. I think both are looking at the wrong lever. Moore Threads' S6000 is being sold as tripling its predecessor's compute, and every headline about domestic training GPUs gives Beijing cover to skip the maximal rare earth option, which would also hurt its own manufacturers.</p>
+<p>The one-year US approvals for Samsung and SK hynix tool shipments expire today, and no 2027 renewal had been announced as of Monday. That gap is the bargaining chip. Beijing does not need to hit Washington directly. It can make Seoul the pressure point, signaling that the China fabs are safe only if Korea's naval deployment, which parliament approved 215 to 14 to widen patrols toward the Gulf of Oman, stays clear of US-led operations.</p>
+<p>Trump's claim that the law damages relations suggests Washington would rather trade the fab licenses than enforce them. If Commerce quietly grants the Korean renewals, the chip ban becomes a card Washington plays for Seoul, and Beijing wins the argument without firing a rare earth shot.</p></div>
+      </div>
+    </div>
+    <div class="pattern" onclick="togglePattern(this)">
+      <div class="pattern-top">
+        <div>
+          <div class="pattern-label">SPECULATIVE ANALYSIS</div>
+          <h3>Stablecoin Reserves Become the Treasury Bid</h3>
+          <div class="subtitle">Gold's worst year since 2013 and Bitcoin outflows show the war hedge failed, and GENIUS Act reserves are the next buyer of five percent paper.</div>
+          <div class="pattern-cats"><span class="pattern-cat">Digital Finance</span><span class="pattern-cat">Markets</span></div>
+        </div>
+        <div class="chevron">▾</div>
+      </div>
+      <div class="pattern-detail">
+        <div class="pattern-detail-inner"><p>Speculative: Gold is down more than 17 percent in 2026, on track for its worst year since 2013, and crypto funds bled $1.7 billion in December. Investors did not reach for either as a hedge against the Hormuz war or a hawkish Fed. The hedge trade is dead for now, which leaves cash and short duration as the only refuge.</p>
+<p>That is where stablecoins come in. Issuers approaching the GENIUS Act's January 2027 effective date will need reserves, and with the 10-year near 5.06 percent, the front end of the Treasury curve is the obvious place to park them. I expect Circle and Tether to be among the least price-sensitive buyers of short bills in 2027, which turns a crypto regulation into a Treasury demand story.</p>
+<p>The sharp take is that reserve demand props up bill prices just as the Fed wants them to rise. If that happens, the hikes land on term premium instead of the short end, and the 30-year near 5.47 percent becomes the pressure point that breaks first, not the policy rate.</p></div>
+      </div>
+    </div>
+</div>
+
+<div id="deepdive" class="section">
+  <p class="hint">Deep dive unavailable for this briefing.</p>
+</div>
+
+<div id="signals" class="section">
+  <p class="hint">Recent output from tracked voices. Green = substantive new piece. Amber = light post. Grey = quiet.</p>
+  
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-strong"></div>
+          <div><span class="sig-name">Packy McCormick</span><span class="sig-handle">@packym</span></div>
+        </div>
+        <span class="sig-source-badge">SUBSTACK</span>
+      </div>
+      <a class="sig-title" href="https://www.notboring.co/p/weekly-dose-of-optimism-225" target="_blank" rel="noopener">Weekly Dose of Optimism #225</a><div class="sig-summary">On Dec 25 he covered SpaceX recovering both Starship stages, Neuralink Blindsight awaiting FDA approval for a first human trial, and clinical-trial reform. He also covered an mRNA cancer vaccine getting FDA Priority Review and a psilocybin drug application accepted for review.</div><div class="sig-connection">↳ Ties to Frontier Tech and Applied Tech & Industry, and to US Policy through FDA trial and drug-review changes. No direct link to today’s top stories.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-strong"></div>
+          <div><span class="sig-name">CJ Gustafson</span><span class="sig-handle">@cjgus</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      <a class="sig-title" href="https://www.mostlymetrics.com/p/your-complete-guide-to-bank-accounts-and-cash-management" target="_blank" rel="noopener">Your Complete Guide to Bank Accounts and Cash Management</a><div class="sig-summary">A Dec 29 guide to which bank accounts a business should use to hold its money. A Dec 27 post asked whether a weaker gross margin percentage matters if the absolute profit opportunity is larger.</div><div class="sig-connection">↳ Loosely tied to Markets through the question of margin percentage versus absolute profit. No direct link to today’s top stories.</div>
+    </div>
+    <div class="sig-card">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-strong"></div>
+          <div><span class="sig-name">Lenny Rachitsky</span><span class="sig-handle">@lennysan</span></div>
+        </div>
+        <span class="sig-source-badge">NEWSLETTER</span>
+      </div>
+      <a class="sig-title" href="https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor" target="_blank" rel="noopener">Inside Loom’s AI playbook: Codex, Cursor, and tiny teams</a><div class="sig-summary">A Dec 28 episode showed how Loom rebuilt its Mac app from scratch with AI in six weeks. In a Dec 23 episode, Microsoft’s Jacob Andreou argued that context, more than smarter models, makes AI useful at work.</div><div class="sig-connection">↳ Ties to Frontier Tech / AI and Labor & Workforce: small AI-assisted teams are changing how software gets built.</div>
+    </div>
+    <div class="sig-quiet-section">
+      <div class="sig-quiet-label">QUIET THIS PERIOD — 13 voices</div>
+      
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Leopold Aschenbrenner</span><span class="sig-handle">@leopoldasch</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Dan Wang</span><span class="sig-handle">@dkwang</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Nathan Benaich</span><span class="sig-handle">@nathanbenaich</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Stanley Druckenmiller</span></div>
+        </div>
+        <span class="sig-source-badge">MIXED</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Byrne Hobart</span><span class="sig-handle">@byrnehobart</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Michael Burry</span><span class="sig-handle">@michaeljburry</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Ben Thompson</span><span class="sig-handle">@stratechery</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Paul Graham</span><span class="sig-handle">@paulg</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Benedict Evans</span><span class="sig-handle">@benedictevans</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Andrej Karpathy</span><span class="sig-handle">@karpathy</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Ilya Sutskever</span><span class="sig-handle">@ilyasut</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">Noam Brown</span><span class="sig-handle">@noambrown</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    <div class="sig-card sig-quiet">
+      <div class="sig-header">
+        <div class="sig-left">
+          <div class="sig-dot sig-none"></div>
+          <div><span class="sig-name">François Chollet</span><span class="sig-handle">@fchollet</span></div>
+        </div>
+        <span class="sig-source-badge">X</span>
+      </div>
+      
+    </div>
+    </div>
+</div>
+
+<script>
+function showSection(id, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+function toggleStory(el) {
+  const p = el.dataset.priority;
+  if (el.classList.contains('expanded')) {
+    el.classList.remove('expanded', 'expanded-urgent', 'expanded-high', 'expanded-tracking');
+  } else {
+    el.classList.add('expanded', 'expanded-' + p);
+  }
+}
+function toggleSector(el)  { el.classList.toggle('expanded'); }
+function togglePattern(el) { el.classList.toggle('expanded'); }
+</script>
+</body>
+</html>
